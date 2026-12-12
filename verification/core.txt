@@ -1,0 +1,46 @@
+Lean 4.36.0 · public core · local verification, 2026-12-12
+Checked in a separate output directory with only the pinned Mathlib dependency tree.
+Only axiom reports and compiler exit codes are listed.
+
+ShortIntervalChenPrismCycle
+'ChenPrism.cycle_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenPrismDet
+'ChenPrism.collision_bound_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPrism.collision_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPrism.collision_pair_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPrism.prime_collision_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenPrismDetBase
+'ChenPrism.residue_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPrism.residue_eq_natAbs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPrism.collision_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPrism.collision_bound_of_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenPrismMinor
+'ChenPrism.minor_identity' depends on axioms: [propext, Quot.sound]
+'ChenPrism.minor_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPrism.minor_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPrism.same_row_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPrism.same_column_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenPrismPack
+'ChenPrism.pack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPrism.pack_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPrism.pack_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenPrismRecipBase
+'ChenPrism.ph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPrism.invPh' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenPrismTools
+'ChenPrism.square_cs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPrism.chop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPrism.cycle_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

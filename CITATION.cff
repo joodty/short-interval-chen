@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use these results or tools, please cite the research note and retain the MIT notice."
+title: "短区间 Chen 型下界与整数矩形上的四点相关"
+type: software
+version: "1.0.0"
+date-released: 2026-12-12
+authors:
+  - name: "joodty"
+    website: "https://github.com/joodty"
+license: MIT
+repository-code: "https://github.com/joodty/short-interval-chen"
+url: "https://github.com/joodty/short-interval-chen"
+keywords:
+  - "Lean 4"
+  - "analytic number theory"
+  - "short intervals"
+  - "four-point correlations"
+preferred-citation:
+  type: report
+  title: "短区间 Chen 型下界与整数矩形上的四点相关"
+  authors:
+    - name: "joodty"
+  year: 2026
+  version: "1.0.0"
+  url: "https://github.com/joodty/short-interval-chen/blob/v1.0.0/PAPER.zh.md"

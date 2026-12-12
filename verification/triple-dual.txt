@@ -1,0 +1,8 @@
+maximum single upper ratio         0.9995812223
+single lower demand, supply        11.2871146447 12.0068264407
+pair lower demand, supply          7.1138529440 7.1498771499
+pair lower demand, supply          6.1178183937 6.2437810945
+sieve floor ceiling, roof floor    12.0112369279 12.1412653922
+witness mass enclosed              12.0578458740 12.0663093400
+mass certificate slack             0.0466089461 0.0749560522
+All certificate comparisons hold (integer and rational arithmetic).

@@ -1,0 +1,3345 @@
+{
+  "ShortIntervalChenPrismCycle": {
+    "sha256": "e78e837da83d73c530ce1a67177a07f5612f21137fd3e40fd4f7ac285a33e699",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "cycles",
+      "one_charge",
+      "costCycle",
+      "costCycle_row",
+      "costCycle_sum",
+      "cycle_payment",
+      "cycle_bound"
+    ]
+  },
+  "ShortIntervalChenPrismDet": {
+    "sha256": "93ba35be202ebf888689ab4608e964bf10a95735b4049f3ed13013b95d752438",
+    "imports": [
+      "ShortIntervalChenPrismDetBase"
+    ],
+    "declarations": [
+      "collision_moduli",
+      "collision_pair",
+      "collision_bound_sharp",
+      "collision_bound",
+      "collision_pair_unique",
+      "prime_collision_bound"
+    ]
+  },
+  "ShortIntervalChenPrismDetBase": {
+    "sha256": "845ebb542122d7b600fdc93c3a028ad430ead9c08894e4b3bf74b54066457305",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "det",
+      "residue",
+      "residue_mul",
+      "residue_eq_iff",
+      "residue_eq_natAbs",
+      "collision_swap",
+      "collision_bound_of_pairs"
+    ]
+  },
+  "ShortIntervalChenPrismMinor": {
+    "sha256": "a85674c62bd5b68f277591e58462e791b92052c2fd40c52b845449d83b7349d0",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "minor_identity",
+      "abs_dist",
+      "minor_dvd",
+      "minor_dvd_lt",
+      "minor_lt",
+      "reflected_coprime",
+      "same_row_dvd",
+      "same_column_dvd"
+    ]
+  },
+  "ShortIntervalChenPrismPack": {
+    "sha256": "1c89853e0e9af297e6d11d043799b18bacbcb544f2ca36766ca022cdac740e56",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "pack",
+      "pack_disjoint",
+      "pack_card"
+    ]
+  },
+  "ShortIntervalChenPrismRecipBase": {
+    "sha256": "016fe3b468cbcbe1b5db7660247932dc2853e2870947e011b779e2e8cb1d8a9d",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "ph",
+      "invPh"
+    ]
+  },
+  "ShortIntervalChenPrismTools": {
+    "sha256": "aee5f01af163d6672d1f5ff36a4ea0b9db7d1957b231e27e56a5ac1ec0b974fd",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "square_linear",
+      "square_cs",
+      "chop_bound",
+      "chop",
+      "cycle_diagonal",
+      "cycle_charge"
+    ]
+  },
+  "ShortIntervalChen970Constants": {
+    "sha256": "f6e21fc5780765549ad2d8d2c6cfaffdcccfa05b711ee407b27e6ab30bba92a2",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "lowerCoefficient",
+      "markCoefficient",
+      "lower_bound",
+      "mark_bound",
+      "coefficient_margin"
+    ]
+  },
+  "ShortIntervalChen970Quadrature": {
+    "sha256": "10d81fdde96af9b875a70609d175932122bf8f23b7c9c0d537f482de72279acf",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "bits",
+      "den",
+      "ticket",
+      "rowAux",
+      "row",
+      "table",
+      "table_add",
+      "block0",
+      "block1",
+      "block2",
+      "block3",
+      "block4",
+      "block5",
+      "block6",
+      "block7",
+      "block8",
+      "block9",
+      "block10",
+      "block11",
+      "block12",
+      "block13",
+      "block14",
+      "block15",
+      "block16",
+      "block17",
+      "table_exact",
+      "ticket_ceiling"
+    ]
+  },
+  "ShortIntervalChenActualQuarterScales": {
+    "sha256": "4ef17c63a1ad11bb5483ebcadb090e8e6485b7115c5160e96608ee207f784b4b",
+    "imports": [
+      "ShortIntervalChenPanGeometry"
+    ],
+    "declarations": [
+      "fifth_width",
+      "locally_separated",
+      "scales"
+    ]
+  },
+  "ShortIntervalChenAqAnalyticCaps": {
+    "sha256": "f8b92f6ae2a14cfbd373b76fa3afc441c42c1c4b9b6786a68f8a9610c96db9c3",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "Corner",
+      "d",
+      "j",
+      "z",
+      "g",
+      "Direct",
+      "Translate",
+      "Smooth",
+      "General",
+      "terminal",
+      "expense",
+      "j_le",
+      "direct_one",
+      "direct_two",
+      "moving",
+      "outer",
+      "smooth_cost",
+      "smooth",
+      "envelope",
+      "balanced",
+      "reflected_origin",
+      "reflected_moving",
+      "smooth_mark",
+      "moving_smooth_mark",
+      "origin_smooth_mark",
+      "FrozenFits",
+      "frozen_obstruction",
+      "frozen_origin",
+      "frozen_moving",
+      "frozen_even_sqrt"
+    ]
+  },
+  "ShortIntervalChenAqAnalyticHits": {
+    "sha256": "348c52b9afb13e0e61c04bc28b32438de21ab1eb576f24f8b593cd265a1ce1fd",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "cardinal_one_class",
+      "common",
+      "unit_hit",
+      "shared_hit",
+      "same_class",
+      "hits",
+      "weighted_hits"
+    ]
+  },
+  "ShortIntervalChenAqAnalyticLayer": {
+    "sha256": "1066e31d43e5ef69f32b6d38024b06a4cba19e588f9d272a4d47ee75851b764b",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "positive_part",
+      "unweight"
+    ]
+  },
+  "ShortIntervalChenAqAnalyticRestrict": {
+    "sha256": "ecc4e8be0e710508ce999ba1bbfab3134b000bef193a32b202f1c4b3fdb81605",
+    "imports": [
+      "ShortIntervalChenAtlasRow"
+    ],
+    "declarations": [
+      "unit_mu",
+      "scaled_row",
+      "restricted"
+    ]
+  },
+  "ShortIntervalChenAqAnalyticSawBase": {
+    "sha256": "42e234f1c1a0b9682d6869e6b4db29558517c2f2a8b9bb2b39cc33a4e48b3441",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "e"
+    ]
+  },
+  "ShortIntervalChenAqAnalyticSawFreq": {
+    "sha256": "dadafdd637a3980d5df120d7e19b2ed497e4261a89078c796cfa1d0e8c5c1bbb",
+    "imports": [
+      "ShortIntervalChenAqAnalyticSawBase"
+    ],
+    "declarations": [
+      "freq",
+      "nz",
+      "neg_e",
+      "freq_neg",
+      "freq_zero",
+      "split_freq",
+      "pair_freq",
+      "insert_zero"
+    ]
+  },
+  "ShortIntervalChenAqAnalyticSawGrouped": {
+    "sha256": "3cf2c406350cff66868620a7684ef8dad672e23ad596f78cba5db2af8309479d",
+    "imports": [
+      "ShortIntervalChenAtlasGram"
+    ],
+    "declarations": [
+      "bin",
+      "bin_sum",
+      "bin_bound",
+      "bin_card",
+      "bin_l1",
+      "grouped_mass",
+      "grouped_interval",
+      "grouped",
+      "grouped_initial"
+    ]
+  },
+  "ShortIntervalChenAqAnalyticSawLog": {
+    "sha256": "d045735b2ab21762184f87cd0e0854bb47aa98e23020b75d0346d4353ba56008",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "width_log",
+      "squared_error"
+    ]
+  },
+  "ShortIntervalChenAqAnalyticSawScale": {
+    "sha256": "a791026d5327610161a09ad119169ea848d6a514d7acdb118752aca954a8607b",
+    "imports": [
+      "ShortIntervalChenAqAnalyticSawGrouped"
+    ],
+    "declarations": [
+      "choose_groups",
+      "normalize",
+      "scaled"
+    ]
+  },
+  "ShortIntervalChenAqAnalyticUnitBase": {
+    "sha256": "fc5b8937271688a28ccaf62e26727a299a4d1e0939057bb1d34bc010cb0584c4",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "row",
+      "vm"
+    ]
+  },
+  "ShortIntervalChenAqAnalyticUnitCRT": {
+    "sha256": "a9c162b6ee7f13ba56d61c5297db36659a727770b3bbccbc7a856019c6ebf0bd",
+    "imports": [
+      "ShortIntervalChenAqAnalyticUnitFiber"
+    ],
+    "declarations": [
+      "repr",
+      "mapped",
+      "combined",
+      "alone"
+    ]
+  },
+  "ShortIntervalChenAqAnalyticUnitCancel": {
+    "sha256": "9508dbda5ae9da7f156a21f2a44e6298d68841cc16fa53d06d0d61e9c10b5611",
+    "imports": [
+      "ShortIntervalChenAqAnalyticUnitOrth",
+      "ShortIntervalChenAqAnalyticUnitZero"
+    ],
+    "declarations": [
+      "high_vanish",
+      "high_unit",
+      "orth_both",
+      "high_cancel",
+      "both_cancel"
+    ]
+  },
+  "ShortIntervalChenAqAnalyticUnitCorrelate": {
+    "sha256": "526055bdca9481b2dfd81108ad71f6674a43ff3a2f33611d7b033c6f5f1de375",
+    "imports": [
+      "ShortIntervalChenAqAnalyticUnitCRT"
+    ],
+    "declarations": [
+      "joint",
+      "center",
+      "algebra",
+      "correlate"
+    ]
+  },
+  "ShortIntervalChenAqAnalyticUnitCounting": {
+    "sha256": "271a0c6a6f8e91d09cbb8c60edbe5636136d6965214f5a280aa8ff6b45ef5f07",
+    "imports": [
+      "ShortIntervalChenAqAnalyticRestrict"
+    ],
+    "declarations": [
+      "position",
+      "congruences"
+    ]
+  },
+  "ShortIntervalChenAqAnalyticUnitDensity": {
+    "sha256": "6d907338f763fff495a193ad9ed9a3518f917513bec9a574c3c600ca2d6505d6",
+    "imports": [
+      "ShortIntervalChenAqAnalyticRestrict"
+    ],
+    "declarations": [
+      "zeros",
+      "density"
+    ]
+  },
+  "ShortIntervalChenAqAnalyticUnitEndpoint": {
+    "sha256": "131269097250590762594037904c1061f71a8a12a903d80598a38f32bd7f99b1",
+    "imports": [
+      "ShortIntervalChenAqAnalyticUnitIncomplete"
+    ],
+    "declarations": [
+      "floor_cast",
+      "rounded",
+      "oscillation",
+      "endpoint_error"
+    ]
+  },
+  "ShortIntervalChenAqAnalyticUnitFiber": {
+    "sha256": "5ceb43af93e096b961edffc5249ba1acaf0bf5fff486e89b2bae46e0b8bbe9d9",
+    "imports": [
+      "ShortIntervalChenAqAnalyticUnitBase"
+    ],
+    "declarations": [
+      "fibers",
+      "indicator",
+      "reduced",
+      "cardinal"
+    ]
+  },
+  "ShortIntervalChenAqAnalyticUnitFrame": {
+    "sha256": "6e5ee66a7a22f258a59a446942895c3a414143413cb38db288b06fe607455f2b",
+    "imports": [
+      "ShortIntervalChenAqAnalyticUnitHits"
+    ],
+    "declarations": [
+      "Frame",
+      "Frame.fits",
+      "Frame.mass",
+      "pad",
+      "Frame.count",
+      "Frame.pair"
+    ]
+  },
+  "ShortIntervalChenAqAnalyticUnitHigh": {
+    "sha256": "c9e0c8b3805712589ddc1568710cd76ad9761ad9951cd2f28dfe7cf51833e983",
+    "imports": [
+      "ShortIntervalChenAqAnalyticUnitBase"
+    ],
+    "declarations": [
+      "high",
+      "high_expand"
+    ]
+  },
+  "ShortIntervalChenAqAnalyticUnitHits": {
+    "sha256": "0ff70d0b6801361f8434b167c0f9cd02952c0ceae748accf902ebd5aba5e1cca",
+    "imports": [
+      "ShortIntervalChenAqAnalyticUnitBase",
+      "ShortIntervalChenAqAnalyticHits"
+    ],
+    "declarations": [
+      "atom",
+      "atom_one",
+      "atom_nn",
+      "atom_support",
+      "product_count",
+      "exact_hit",
+      "shift_count"
+    ]
+  },
+  "ShortIntervalChenAqAnalyticUnitIncidence": {
+    "sha256": "d9c9b05e8c0683246651dc74347d0024195ebb5ddc4e4f643970552eda681fec",
+    "imports": [
+      "ShortIntervalChenAqAnalyticUnitBase"
+    ],
+    "declarations": [
+      "incidences"
+    ]
+  },
+  "ShortIntervalChenAqAnalyticUnitIncomplete": {
+    "sha256": "05560a37e0d45330e8be616ea16eb6335ebafab312fc7146951ca40b6de63b77",
+    "imports": [
+      "ShortIntervalChenAqAnalyticUnitSmallTerms"
+    ],
+    "declarations": [
+      "joint_shift",
+      "assemble",
+      "incomplete"
+    ]
+  },
+  "ShortIntervalChenAqAnalyticUnitLift": {
+    "sha256": "70c1c512b266a3c740c532e6cc4c1216a6cdf31596ddf673d92f3706117a016f",
+    "imports": [
+      "ShortIntervalChenAqAnalyticUnitCorrelate",
+      "ShortIntervalChenAqAnalyticUnitRoot"
+    ],
+    "declarations": [
+      "push",
+      "project",
+      "project_root"
+    ]
+  },
+  "ShortIntervalChenAqAnalyticUnitMixed": {
+    "sha256": "564c3216a3e592b306c1aafee5bc2b4d16a7788f9e9f89092cbbee2b013ed107",
+    "imports": [
+      "ShortIntervalChenAqAnalyticUnitCounting",
+      "ShortIntervalChenAqAnalyticUnitDensity"
+    ],
+    "declarations": [
+      "mixed_count",
+      "unit_count"
+    ]
+  },
+  "ShortIntervalChenAqAnalyticUnitOrth": {
+    "sha256": "fd45e30650ed960fc4cf42a2d119c913d0df25bbbd4035b2a5a9b4683a3bac8c",
+    "imports": [
+      "ShortIntervalChenAqAnalyticUnitLift",
+      "ShortIntervalChenAqAnalyticUnitHigh"
+    ],
+    "declarations": [
+      "common_div",
+      "slice",
+      "subtract",
+      "orth"
+    ]
+  },
+  "ShortIntervalChenAqAnalyticUnitProgression": {
+    "sha256": "6c1034556c5c99bdc6c2b369db41d65a04f9c3de74888a179dd64a4568d9af19",
+    "imports": [
+      "ShortIntervalChenAqAnalyticUnitBase"
+    ],
+    "declarations": [
+      "progression",
+      "vanish"
+    ]
+  },
+  "ShortIntervalChenAqAnalyticUnitRoot": {
+    "sha256": "5375c8350abd99440621d202d4e2cd712cb77eace1ccfc0ea4535b25fffea313",
+    "imports": [
+      "ShortIntervalChenAqAnalyticUnitCRT"
+    ],
+    "declarations": [
+      "root",
+      "solution",
+      "compatible",
+      "row_unit"
+    ]
+  },
+  "ShortIntervalChenAqAnalyticUnitSmallTerms": {
+    "sha256": "842fa50bc137867e3c691d5e9d4ef6be9bb596da07a3ed93775961af129e3e51",
+    "imports": [
+      "ShortIntervalChenAqAnalyticUnitMixed",
+      "ShortIntervalChenAqAnalyticUnitZero"
+    ],
+    "declarations": [
+      "hit",
+      "main",
+      "price",
+      "row_target",
+      "mixed_error",
+      "main_error"
+    ]
+  },
+  "ShortIntervalChenAqAnalyticUnitZero": {
+    "sha256": "06107776900f838e8e49c5f1a7c2c70fd5de246aac756697f0e69bdd7d0fa496",
+    "imports": [
+      "ShortIntervalChenAqAnalyticUnitRoot",
+      "ShortIntervalChenAqAnalyticUnitCorrelate",
+      "ShortIntervalChenAqAnalyticUnitProgression"
+    ],
+    "declarations": [
+      "period"
+    ]
+  },
+  "ShortIntervalChenAqSwitchAbel": {
+    "sha256": "36cf134803a57bf50d6b1f3ed98bf1032dec93d8a8349606e8ee9c9f5b1d34c4",
+    "imports": [
+      "ShortIntervalChenAqSwitchRecipAnyRows"
+    ],
+    "declarations": [
+      "mob",
+      "mobLog",
+      "physical_log",
+      "suffix_factor",
+      "abel_factor",
+      "log_box_abel"
+    ]
+  },
+  "ShortIntervalChenAqSwitchBarrier": {
+    "sha256": "9645089bf06daddf762af9191bb6e3e884748daa76fb442a7278f3b38e280fc7",
+    "imports": [
+      "ShortIntervalChenAqSwitchBarrierDirect",
+      "ShortIntervalChenAqSwitchBarrierTail"
+    ],
+    "declarations": [
+      "price",
+      "t₀",
+      "t₁",
+      "inner",
+      "log_identity",
+      "density_eq",
+      "obstruction",
+      "anchored",
+      "moving",
+      "before_switch",
+      "moving_at_current_level"
+    ]
+  },
+  "ShortIntervalChenAqSwitchBarrierDirect": {
+    "sha256": "641eb57bb67a375f29781eadb01b9151f431270e0823e6b1f85760e1e0eb733f",
+    "imports": [
+      "ShortIntervalChenAqSwitchBarrierLogs"
+    ],
+    "declarations": [
+      "upper",
+      "kernel",
+      "directInt",
+      "markInt",
+      "arg",
+      "direct",
+      "kernel_cont",
+      "point",
+      "correction",
+      "arg_logs",
+      "direct_le"
+    ]
+  },
+  "ShortIntervalChenAqSwitchBarrierLogs": {
+    "sha256": "1f05048369723fe4da1ca5829df1433a9abc483656066e086095a429bb857696",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "a",
+      "b",
+      "c",
+      "left",
+      "right",
+      "width",
+      "ratio",
+      "a_pos",
+      "a_lt_b",
+      "b_lt_c",
+      "b_pos",
+      "c_pos",
+      "lr",
+      "ratio_pos",
+      "log_top",
+      "area",
+      "ratio_le",
+      "budget"
+    ]
+  },
+  "ShortIntervalChenAqSwitchBarrierTail": {
+    "sha256": "2de31f9e1cc8ce9bba7f5b3a94c388dbf6148eba817bcd1c8e9fd1716af5c689",
+    "imports": [
+      "ShortIntervalChenAqSwitchBarrierLogs"
+    ],
+    "declarations": [
+      "line",
+      "both",
+      "density",
+      "tail",
+      "line_nonneg",
+      "line_cont",
+      "line_area",
+      "both_area",
+      "density_ge",
+      "tail_ge"
+    ]
+  },
+  "ShortIntervalChenAqSwitchBoxes": {
+    "sha256": "fc84d769d03847e64c7c7d08d48a524d24619ab10ba35fc492eea83454b242be",
+    "imports": [
+      "ShortIntervalChenAqSwitchQuantile"
+    ],
+    "declarations": [
+      "keys",
+      "cols",
+      "lines",
+      "keep",
+      "paired",
+      "number",
+      "number_pos",
+      "location",
+      "complete",
+      "col_sum",
+      "regroup",
+      "product_mass",
+      "product_le"
+    ]
+  },
+  "ShortIntervalChenAqSwitchBridge": {
+    "sha256": "3d89d544a776974057676d8bd5d48a9e0ae445897740e71f743f1594a9461c98",
+    "imports": [
+      "ShortIntervalChenAqSwitchCut",
+      "ShortIntervalChenLPLog"
+    ],
+    "declarations": [
+      "split_batch",
+      "second_bound",
+      "bridge_window",
+      "bridge_opt",
+      "bridge"
+    ]
+  },
+  "ShortIntervalChenAqSwitchCut": {
+    "sha256": "ea7902cf5973a11d7d933d0a16a1b3648b7a8ac2b0364507b1219ffbf2f4a344",
+    "imports": [
+      "ShortIntervalChenAqSwitchCutBase"
+    ],
+    "declarations": [
+      "linearize",
+      "selected",
+      "cut_alpha",
+      "scaled_bound",
+      "cut_one"
+    ]
+  },
+  "ShortIntervalChenAqSwitchCutBase": {
+    "sha256": "337260c40666a0b46353819c9efdd78da88687ebcc99671d11e7c87f5d4db7b9",
+    "imports": [
+      "ShortIntervalChenAtlasBits",
+      "ShortIntervalChenNovaVaughan"
+    ],
+    "declarations": [
+      "cost",
+      "column_decompose",
+      "column_max",
+      "priced",
+      "priced_bound"
+    ]
+  },
+  "ShortIntervalChenAqSwitchEdge": {
+    "sha256": "ca9c66d84c5c07db2a81e0205dd5bf79b493d785bcbc5e96881161833590b61b",
+    "imports": [
+      "ShortIntervalChenAqSwitchTripleCollapse"
+    ],
+    "declarations": [
+      "splitLog_edge"
+    ]
+  },
+  "ShortIntervalChenAqSwitchGeneral": {
+    "sha256": "9ba3da8aab759d6118543b3ee85ca39992c7dd80e064da5ca18cb21c9118393d",
+    "imports": [
+      "ShortIntervalChenAqSwitchGeneralBase"
+    ],
+    "declarations": [
+      "packed_vm",
+      "general_identity",
+      "general_error"
+    ]
+  },
+  "ShortIntervalChenAqSwitchGeneralBase": {
+    "sha256": "c4aa6ca4fe30d2adc2fdfea5603c5f483276a51fca6b3f7d48b5299a1f6310dc",
+    "imports": [
+      "ShortIntervalChenAqSwitchTripleCollapse"
+    ],
+    "declarations": [
+      "facet",
+      "log_facets",
+      "packed",
+      "pack"
+    ]
+  },
+  "ShortIntervalChenAqSwitchIdentity": {
+    "sha256": "fe6f2034c15291633365f37d256abca0a007c653c4f81666e04f731914455679",
+    "imports": [
+      "ShortIntervalChenHalfMark"
+    ],
+    "declarations": [
+      "marks",
+      "marks_le",
+      "unmarked_power",
+      "refund",
+      "refund_nonneg",
+      "classify",
+      "list_identity",
+      "cutoff",
+      "cutoff_ceil",
+      "cutoff_lt",
+      "size"
+    ]
+  },
+  "ShortIntervalChenAqSwitchMixed": {
+    "sha256": "9b5831e8c4c58ce995cb1f7e5287fe74e2c913ee881f2ddd80fa2cbd07443f55",
+    "imports": [
+      "ShortIntervalChenAtlasRow"
+    ],
+    "declarations": [
+      "hit",
+      "mean",
+      "compatible",
+      "residue_mass",
+      "mixed_mean"
+    ]
+  },
+  "ShortIntervalChenAqSwitchQuantile": {
+    "sha256": "57f9845094168e11bc21ac7a9780426022a06376b7ff5b895c9b4e31b3af9c77",
+    "imports": [
+      "ShortIntervalChenAtlasMass"
+    ],
+    "declarations": [
+      "below",
+      "bin",
+      "missed",
+      "below_mono",
+      "bin_mono",
+      "recover",
+      "bin_bound",
+      "missed_bound",
+      "Label",
+      "below3",
+      "quant",
+      "recover3",
+      "boundary"
+    ]
+  },
+  "ShortIntervalChenAqSwitchQuantileCost": {
+    "sha256": "f86e3644c321febc17cad8b2e8e128f40aa35b2b45fe5d6d64a0e57fd188d501",
+    "imports": [
+      "ShortIntervalChenAqSwitchBoxes"
+    ],
+    "declarations": [
+      "required",
+      "boundary_price",
+      "total_trivial",
+      "single_price",
+      "estimate"
+    ]
+  },
+  "ShortIntervalChenAqSwitchRecip": {
+    "sha256": "877080e2c41631c5dcce487428c08949f2b430999d7c5a4647f1653c3caa4cec",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "inv",
+      "phase",
+      "inv_eq",
+      "inv_cast"
+    ]
+  },
+  "ShortIntervalChenAqSwitchRecipAnyRows": {
+    "sha256": "eda4dc7cc95abed958db377608e8f4039c5d3e1ec40930c47bde95237a49b37b",
+    "imports": [
+      "ShortIntervalChenAqSwitchRecipTranspose"
+    ],
+    "declarations": [
+      "batch",
+      "log_error",
+      "extend_batch",
+      "alpha_le",
+      "missing",
+      "omitted_card"
+    ]
+  },
+  "ShortIntervalChenAqSwitchRecipEndpoints": {
+    "sha256": "6e766418f2b0f2c3eb054cd07be55371a55154b927dc245fc1aa5b65e6bcf20e",
+    "imports": [
+      "ShortIntervalChenAqSwitchRecip",
+      "ShortIntervalChenNovaProgression"
+    ],
+    "declarations": [
+      "shift_exists",
+      "shift_test",
+      "phase_shift",
+      "floor_shift",
+      "endpoints"
+    ]
+  },
+  "ShortIntervalChenAqSwitchRecipMoebius": {
+    "sha256": "ffeea276248468f4f8aa19103d9cf8309b0a1dd4ce27892c37b7318fb9dc0312",
+    "imports": [
+      "ShortIntervalChenNovaProgression"
+    ],
+    "declarations": [
+      "indicator",
+      "expand",
+      "one_period",
+      "phi_expansion",
+      "interval"
+    ]
+  },
+  "ShortIntervalChenAqSwitchRecipPrimeError": {
+    "sha256": "5b5bfa1c6e5ed74b67997fdebc749e3c0fefdd2d4e90cfe520541934ad146d62",
+    "imports": [
+      "ShortIntervalChenAqSwitchRecipPrimes"
+    ],
+    "declarations": [
+      "fract_diff",
+      "powers",
+      "primes_of_N",
+      "mangoldt_le",
+      "clean",
+      "prime_error_sharp",
+      "prime_error"
+    ]
+  },
+  "ShortIntervalChenAqSwitchRecipPrimes": {
+    "sha256": "9d638e946876e27f38ac43217a6ee62e230df4272e4e99d43832e0e5c06566b5",
+    "imports": [
+      "ShortIntervalChenAqSwitchRecipTranspose"
+    ],
+    "declarations": [
+      "primeBand"
+    ]
+  },
+  "ShortIntervalChenAqSwitchRecipRow": {
+    "sha256": "164289f2ad7b25a2af71de75e3388b1721ef16d6cd1845f5418dc3787267a54d",
+    "imports": [
+      "ShortIntervalChenAqSwitchRecipEndpoints",
+      "ShortIntervalChenAqSwitchRecipMoebius",
+      "ShortIntervalChenAqAnalyticUnitBase",
+      "ShortIntervalChenNovaVaughan"
+    ],
+    "declarations": [
+      "unit_error",
+      "row_error",
+      "row_zero",
+      "row_zero_sum"
+    ]
+  },
+  "ShortIntervalChenAqSwitchRecipTranspose": {
+    "sha256": "ea352343b10c3eb48520327f7c9a27dbf597b9ad10d40c95f49d49ace4d07bca",
+    "imports": [
+      "ShortIntervalChenAqSwitchRecipRow",
+      "ShortIntervalChenAtlasRow"
+    ],
+    "declarations": [
+      "beta_one",
+      "segment",
+      "fractBand",
+      "transpose",
+      "typeII_segment",
+      "segment_error",
+      "typeII_error"
+    ]
+  },
+  "ShortIntervalChenAqSwitchTripleCollapse": {
+    "sha256": "b4a27af6611dd5a39f63a522caa02ad05ff615881c66cbebaee1af75d11d48e6",
+    "imports": [
+      "ShortIntervalChenAqSwitchTripleShape"
+    ],
+    "declarations": [
+      "splitLog",
+      "splitLog_bound",
+      "splitLog_prime",
+      "grid2",
+      "collapse"
+    ]
+  },
+  "ShortIntervalChenAqSwitchTripleGrid": {
+    "sha256": "70958c3ccd38c07b11ecdf2439b72b33a818de84263737bbdf50fdc7e7f511d7",
+    "imports": [
+      "ShortIntervalChenAqSwitchRecipAnyRows"
+    ],
+    "declarations": [
+      "grid_row",
+      "grid3",
+      "beta_antidiagonal",
+      "alpha_antidiagonal",
+      "long_one"
+    ]
+  },
+  "ShortIntervalChenAqSwitchTriplePair": {
+    "sha256": "08a2c460215a9f43ba6a230074a7faad33810ccc43534f84b79b912f84fbc1b8",
+    "imports": [
+      "ShortIntervalChenAqSwitchTripleGrid"
+    ],
+    "declarations": [
+      "form",
+      "typeII_form",
+      "batch_form",
+      "facets",
+      "split_form"
+    ]
+  },
+  "ShortIntervalChenAqSwitchTripleShape": {
+    "sha256": "3bf621197b7871e53a9fa28d33e7acd40eb1cf478a2df7e47b9d9b3275ce2aab",
+    "imports": [
+      "ShortIntervalChenAqSwitchTriplePair"
+    ],
+    "declarations": [
+      "active",
+      "atom",
+      "tri",
+      "active_small",
+      "shrink",
+      "form_tri",
+      "typeII_tri"
+    ]
+  },
+  "ShortIntervalChenAtlasAbel": {
+    "sha256": "2b52d492b7f876a735abab3d1c8bd431c57ba227d878daab830974329f476719",
+    "imports": [
+      "ShortIntervalChenAqAnalyticSawBase"
+    ],
+    "declarations": [
+      "unit_e",
+      "e_add",
+      "lip_e",
+      "abel"
+    ]
+  },
+  "ShortIntervalChenAtlasBend": {
+    "sha256": "ad254bd709790bdc7948c68a2614af47ab1172541cb0f60a2196fffa901fe3de",
+    "imports": [
+      "ShortIntervalChenAqAnalyticSawBase"
+    ],
+    "declarations": [
+      "bend",
+      "rounded"
+    ]
+  },
+  "ShortIntervalChenAtlasBill": {
+    "sha256": "c7c8e5859a345d55c5a734d55d1cec20ad8ccba65f6f83810438d76d5e874539",
+    "imports": [
+      "ShortIntervalChenAtlasPrice",
+      "ShortIntervalChenAtlasPower"
+    ],
+    "declarations": [
+      "dominate",
+      "three"
+    ]
+  },
+  "ShortIntervalChenAtlasBits": {
+    "sha256": "06e9913d52130dc5b8df15ca378c11721d19a0d997188a4247287f2a7e437913",
+    "imports": [
+      "ShortIntervalChenAtlasTensor"
+    ],
+    "declarations": [
+      "bounded.bits",
+      "rank",
+      "rank_lt",
+      "bounded.lt",
+      "bounded.transpose",
+      "bounded.gt"
+    ]
+  },
+  "ShortIntervalChenAtlasCells": {
+    "sha256": "4ee81155d197dbba59c361efa7f2b2ff0c25c833c1d26e62f2fbb8e23f765e90",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "tag",
+      "tag_mono",
+      "tag_span",
+      "cell_cost"
+    ]
+  },
+  "ShortIntervalChenAtlasColor": {
+    "sha256": "5d3e62d455c25704791191b3773216e68b49a0abcee2e43759a718ec53bbb085",
+    "imports": [
+      "ShortIntervalChenAtlasMass"
+    ],
+    "declarations": [
+      "part",
+      "part_sum",
+      "part_total",
+      "part_fee",
+      "monoLabel",
+      "colors"
+    ]
+  },
+  "ShortIntervalChenAtlasCore": {
+    "sha256": "8bcbae769ca3a556a410fa1a55c69dcaa3a955bb2606771bcf67a6dbdaf86e02",
+    "imports": [
+      "ShortIntervalChenAtlasColor",
+      "ShortIntervalChenAtlasPeel"
+    ],
+    "declarations": [
+      "thick",
+      "thicken"
+    ]
+  },
+  "ShortIntervalChenAtlasCross": {
+    "sha256": "cf9752f5a21acd62c2ca85450b2490eef4616c7334cfc89d16c080ec356eab3e",
+    "imports": [
+      "ShortIntervalChenAtlasPeel"
+    ],
+    "declarations": [
+      "rectCost.frame",
+      "rectCost.two"
+    ]
+  },
+  "ShortIntervalChenAtlasCurve": {
+    "sha256": "f7400d2e87b8a485fd89b35db94905a1798d04a166d5f7d06318bba4d19b6f1d",
+    "imports": [
+      "ShortIntervalChenAqAnalyticSawBase"
+    ],
+    "declarations": [
+      "osc",
+      "osc_bound",
+      "curvature"
+    ]
+  },
+  "ShortIntervalChenAtlasExtend": {
+    "sha256": "280f4af58d0816ebbda772a94f54ba11a571522a5a487049fcc0e0cf5a762789",
+    "imports": [
+      "ShortIntervalChenAtlasWide"
+    ],
+    "declarations": [
+      "saving2",
+      "Shape",
+      "near_shape",
+      "wide_shape",
+      "eventual_wide"
+    ]
+  },
+  "ShortIntervalChenAtlasFit": {
+    "sha256": "aed5671730ded8255293904fd442d9e0bee21e0a9b36eac61815b4530b18ee25",
+    "imports": [
+      "ShortIntervalChenAtlasCurve"
+    ],
+    "declarations": [
+      "Fit",
+      "pos",
+      "cut",
+      "partition"
+    ]
+  },
+  "ShortIntervalChenAtlasFrame": {
+    "sha256": "8c996d33d98829f786d51ca40dd19af14896ba5ae4f69e31b093e54d78fde490",
+    "imports": [
+      "ShortIntervalChenAtlasBits"
+    ],
+    "declarations": [
+      "frame",
+      "bounded.frame",
+      "bounded.restrict",
+      "zero"
+    ]
+  },
+  "ShortIntervalChenAtlasGram": {
+    "sha256": "235080054677419869ed797355fde21c01624462115a68a97b1e602cd7394dce",
+    "imports": [
+      "ShortIntervalChenAqAnalyticSawBase"
+    ],
+    "declarations": [
+      "pair",
+      "gram",
+      "sum_diagonal",
+      "l1"
+    ]
+  },
+  "ShortIntervalChenAtlasMass": {
+    "sha256": "d397b364cee2edb16267d46e6d5044a983da2b057824ffff76c5e2710ddd7954",
+    "imports": [
+      "ShortIntervalChenAtlasFrame"
+    ],
+    "declarations": [
+      "total",
+      "mass",
+      "fee",
+      "within",
+      "rectCost",
+      "mass_nonneg",
+      "mass_mono",
+      "splitMass",
+      "splitRow",
+      "splitCol",
+      "total_congr",
+      "mask_full",
+      "mask_empty",
+      "rectCost.sub"
+    ]
+  },
+  "ShortIntervalChenAtlasPaint": {
+    "sha256": "89899e36ecc17b9024dab94bde5ce0cd0a20b338fb2fb12b26c00bab2e50191b",
+    "imports": [
+      "ShortIntervalChenAtlasRed"
+    ],
+    "declarations": [
+      "cost_weaken",
+      "partition"
+    ]
+  },
+  "ShortIntervalChenAtlasPeel": {
+    "sha256": "65d34ed72bb2d877d8eea182ee3350bdf71d4fb276c384a9d4ae8f26486001e1",
+    "imports": [
+      "ShortIntervalChenAtlasTree"
+    ],
+    "declarations": [
+      "staircase_lt",
+      "swap_total",
+      "staircase_gt",
+      "peel_gt"
+    ]
+  },
+  "ShortIntervalChenAtlasPower": {
+    "sha256": "321e0bce3a0d2c6ba72be0ef7853b8784077405302d5d265d84dc7aac9a5426d",
+    "imports": [
+      "ShortIntervalChenAtlasFit"
+    ],
+    "declarations": [
+      "lo",
+      "bot",
+      "top",
+      "saving",
+      "gap",
+      "lo_le",
+      "le_lo",
+      "top_hi",
+      "bot_hi",
+      "Scope",
+      "near_scope",
+      "wide_scope"
+    ]
+  },
+  "ShortIntervalChenAtlasPrice": {
+    "sha256": "1aad7af381f586c11d684fa3e11fce955b4260367df4b85840dc4b20060ee868",
+    "imports": [
+      "ShortIntervalChenAtlasFit"
+    ],
+    "declarations": [
+      "errorCost",
+      "fit_sqrt",
+      "price",
+      "rounding"
+    ]
+  },
+  "ShortIntervalChenAtlasRed": {
+    "sha256": "a2de1a318836bba8e0df99113ab715b8e454fddf61daf368f36a65d33977c520",
+    "imports": [
+      "ShortIntervalChenAqAnalyticLayer"
+    ],
+    "declarations": [
+      "tintCost",
+      "crossTest",
+      "colored",
+      "colorLaw",
+      "average_color",
+      "select_color",
+      "red_blue"
+    ]
+  },
+  "ShortIntervalChenAtlasRich": {
+    "sha256": "7aaf44817c2b77f4aac6884ab2cb920ad731bd545d39b39f62ed972dd8e0f131",
+    "imports": [
+      "ShortIntervalChenAtlasSpan"
+    ],
+    "declarations": [
+      "Rich",
+      "Rich.pieces",
+      "curved"
+    ]
+  },
+  "ShortIntervalChenAtlasRichSpan": {
+    "sha256": "2beaa45eff701143fa53020e66f8e6e25122cd25adcd567d7ec75fe3591acaeb",
+    "imports": [
+      "ShortIntervalChenAtlasRich"
+    ],
+    "declarations": [
+      "slack",
+      "eventually_rich"
+    ]
+  },
+  "ShortIntervalChenAtlasRow": {
+    "sha256": "ad4fdfcfaf75d9f8846078bd29ba21af38b41f1de60e24d24f56916aaa0becac",
+    "imports": [
+      "ShortIntervalChenAtlasUnit"
+    ],
+    "declarations": [
+      "uniform_row",
+      "typeIIq",
+      "local_vaughan"
+    ]
+  },
+  "ShortIntervalChenAtlasSlow": {
+    "sha256": "e4af839d24776c79927322e4a9e91d6296b9c8f2adb338b0bd50b1d56d1436ab",
+    "imports": [
+      "ShortIntervalChenAtlasAbel",
+      "ShortIntervalChenAtlasBend"
+    ],
+    "declarations": [
+      "rem",
+      "slow"
+    ]
+  },
+  "ShortIntervalChenAtlasSpan": {
+    "sha256": "594e26e00ea7387811117db0147d2c7f552c6d0de316701f34995bbcb040fa02",
+    "imports": [
+      "ShortIntervalChenAtlasPower"
+    ],
+    "declarations": [
+      "eventual_fit"
+    ]
+  },
+  "ShortIntervalChenAtlasTensor": {
+    "sha256": "ed8620b8cfa97dc2851f44974ee53902d0286cd42ce067c1d380f635af6db4f2",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "MatrixR",
+      "test",
+      "bounded",
+      "mask",
+      "bounded.congr",
+      "bounded.add",
+      "bounded.mult",
+      "bounded.rect",
+      "bounded.match_one",
+      "bounded.equal"
+    ]
+  },
+  "ShortIntervalChenAtlasTree": {
+    "sha256": "df2806cb5ee26c6f2c25db2a26d31b371516f624de7fff470abcd6e3c9756caa",
+    "imports": [
+      "ShortIntervalChenAtlasMass"
+    ],
+    "declarations": [
+      "staircase"
+    ]
+  },
+  "ShortIntervalChenAtlasUnit": {
+    "sha256": "7418df7133872998629da2be0128324c6f278f4b35abd3e967d754abcef5325e",
+    "imports": [
+      "ShortIntervalChenNovaProgression",
+      "ShortIntervalChenNovaVaughanSuffix",
+      "ShortIntervalChenAqAnalyticUnitBase"
+    ],
+    "declarations": [
+      "residue",
+      "unit_indicator",
+      "unit_mean"
+    ]
+  },
+  "ShortIntervalChenAtlasWide": {
+    "sha256": "e9f9f76954ba556cc625cb0ae54dbd7649a1afb48a47848845c94c1671e1ae7e",
+    "imports": [
+      "ShortIntervalChenAtlasPower"
+    ],
+    "declarations": [
+      "Wide",
+      "pos",
+      "cut",
+      "partition",
+      "curvature6"
+    ]
+  },
+  "ShortIntervalChenDecQuadFineTable": {
+    "sha256": "b512ed425449e337def01fec4e948aef6cc6225fde85e93c67a8545a8868fc10",
+    "imports": [
+      "ShortIntervalChenDecQuadFineTableMiddle"
+    ],
+    "declarations": [
+      "block90",
+      "block91",
+      "block92",
+      "block93",
+      "block94",
+      "block95",
+      "block96",
+      "block97",
+      "block98",
+      "block99",
+      "block100",
+      "block101",
+      "block102",
+      "block103",
+      "block104",
+      "block105",
+      "block106",
+      "block107",
+      "block108",
+      "block109",
+      "block110",
+      "block111",
+      "block112",
+      "block113",
+      "block114",
+      "block115",
+      "block116",
+      "block117",
+      "block118",
+      "block119",
+      "block120",
+      "block121",
+      "block122",
+      "block123",
+      "block124",
+      "block125",
+      "block126",
+      "block127",
+      "block128",
+      "block129",
+      "block130",
+      "block131",
+      "block132",
+      "block133",
+      "block134",
+      "block135",
+      "block136",
+      "block137",
+      "block138",
+      "block139",
+      "block140",
+      "block141",
+      "block142",
+      "block143",
+      "block144",
+      "block145",
+      "block146",
+      "block147",
+      "block148",
+      "block149",
+      "block150",
+      "block151",
+      "block152",
+      "block153",
+      "block154",
+      "block155",
+      "block156",
+      "block157",
+      "block158",
+      "block159",
+      "block160",
+      "block161",
+      "block162",
+      "block163",
+      "block164",
+      "block165",
+      "block166",
+      "block167",
+      "block168",
+      "block169",
+      "block170",
+      "block171",
+      "block172",
+      "block173",
+      "block174",
+      "block175",
+      "block176",
+      "table_exact"
+    ]
+  },
+  "ShortIntervalChenDecQuadFineTableMiddle": {
+    "sha256": "360597a4b929ca21cacae90737fe92f41b1de0a182f7d42145f37a76a7793910",
+    "imports": [
+      "ShortIntervalChenDecQuadFineTablePrefix"
+    ],
+    "declarations": [
+      "block40",
+      "block41",
+      "block42",
+      "block43",
+      "block44",
+      "block45",
+      "block46",
+      "block47",
+      "block48",
+      "block49",
+      "block50",
+      "block51",
+      "block52",
+      "block53",
+      "block54",
+      "block55",
+      "block56",
+      "block57",
+      "block58",
+      "block59",
+      "block60",
+      "block61",
+      "block62",
+      "block63",
+      "block64",
+      "block65",
+      "block66",
+      "block67",
+      "block68",
+      "block69",
+      "block70",
+      "block71",
+      "block72",
+      "block73",
+      "block74",
+      "block75",
+      "block76",
+      "block77",
+      "block78",
+      "block79",
+      "block80",
+      "block81",
+      "block82",
+      "block83",
+      "block84",
+      "block85",
+      "block86",
+      "block87",
+      "block88",
+      "block89",
+      "table_middle"
+    ]
+  },
+  "ShortIntervalChenDecQuadFineTablePrefix": {
+    "sha256": "4b37dcbe77d5101084079be4daadc39bfcc72faa4a37bf0f798faf769a7e4a30",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "bits",
+      "den",
+      "ticket",
+      "rowAux",
+      "row",
+      "table",
+      "table_add",
+      "block0",
+      "block1",
+      "block2",
+      "block3",
+      "block4",
+      "block5",
+      "block6",
+      "block7",
+      "block8",
+      "block9",
+      "block10",
+      "block11",
+      "block12",
+      "block13",
+      "block14",
+      "block15",
+      "block16",
+      "block17",
+      "block18",
+      "block19",
+      "block20",
+      "block21",
+      "block22",
+      "block23",
+      "block24",
+      "block25",
+      "block26",
+      "block27",
+      "block28",
+      "block29",
+      "block30",
+      "block31",
+      "block32",
+      "block33",
+      "block34",
+      "block35",
+      "block36",
+      "block37",
+      "block38",
+      "block39",
+      "table_prefix"
+    ]
+  },
+  "ShortIntervalChenDecQuadTable": {
+    "sha256": "74dfea1bb891a7cf9fe349ee50145e715abe7f32a0d616a64a3aee3ed675123a",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "bits",
+      "den",
+      "ticket",
+      "rowAux",
+      "row",
+      "table",
+      "table_add",
+      "block0",
+      "block1",
+      "block2",
+      "block3",
+      "block4",
+      "block5",
+      "block6",
+      "block7",
+      "block8",
+      "block9",
+      "block10",
+      "block11",
+      "block12",
+      "block13",
+      "block14",
+      "block15",
+      "block16",
+      "block17",
+      "block18",
+      "block19",
+      "block20",
+      "block21",
+      "block22",
+      "block23",
+      "block24",
+      "block25",
+      "block26",
+      "block27",
+      "block28",
+      "block29",
+      "block30",
+      "block31",
+      "block32",
+      "block33",
+      "block34",
+      "block35",
+      "block36",
+      "block37",
+      "block38",
+      "block39",
+      "block40",
+      "block41",
+      "block42",
+      "block43",
+      "block44",
+      "block45",
+      "block46",
+      "block47",
+      "block48",
+      "block49",
+      "block50",
+      "block51",
+      "block52",
+      "block53",
+      "table_exact"
+    ]
+  },
+  "ShortIntervalChenDivisorRetention": {
+    "sha256": "545948f24f6b91f201f2ed92fda74a029b563285cac3a61af0b07acfe362daf9",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "mass",
+      "score",
+      "total",
+      "mass_total",
+      "first_moment",
+      "retained"
+    ]
+  },
+  "ShortIntervalChenElementaryOmega": {
+    "sha256": "181fe639e218460a6dd4ddb279f8b9e1a36a8ea86790b295925e0c749e4de676",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "weight_any_power"
+    ]
+  },
+  "ShortIntervalChenFluxDyad": {
+    "sha256": "de7a986ec63b10aed2ee6be1eab762c8d4fa4bc4b5d7d3272959ca5caed182ef",
+    "imports": [
+      "ShortIntervalChenFluxDyadBase"
+    ],
+    "declarations": [
+      "dyadLimit",
+      "dyad_prefix",
+      "dyad_difference",
+      "dyad_log",
+      "dyad_est"
+    ]
+  },
+  "ShortIntervalChenFluxDyadBase": {
+    "sha256": "5ceb6b2667d91766c4947b76b6b0d25d4702fc92f8f8b1d248dad6aebb9825be",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "bucketSize",
+      "lane",
+      "lane_size"
+    ]
+  },
+  "ShortIntervalChenFluxSparseGcd": {
+    "sha256": "d81eb65b91f299dc8c92117a0c3549d2e638b67ac22f38d3eeb9152899894f62",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "rough",
+      "rough_card_sharp",
+      "rough_card"
+    ]
+  },
+  "ShortIntervalChenHalfMark": {
+    "sha256": "1b570c474635e62745e11f824042e50a5133272ac521f4758ec4fb011bce0db5",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "score",
+      "triple",
+      "four",
+      "list_bound",
+      "factor_bound"
+    ]
+  },
+  "ShortIntervalChenHalfQuadrature": {
+    "sha256": "36293b3e57fae49f95cac36bc236f3816fe049de4be69167f4ce644eca85035c",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "bits",
+      "den",
+      "ticket",
+      "rowAux",
+      "row",
+      "table",
+      "table_add",
+      "block0",
+      "block1",
+      "block2",
+      "block3",
+      "block4",
+      "block5",
+      "block6",
+      "block7",
+      "block8",
+      "block9",
+      "block10",
+      "block11",
+      "block12",
+      "block13",
+      "block14",
+      "block15",
+      "block16",
+      "table_exact",
+      "ticket_ceiling",
+      "coefficient_margin"
+    ]
+  },
+  "ShortIntervalChenLPDual": {
+    "sha256": "49f6f8bfada27114a9a1ce875eea6c4c8294a918c98d111ff4a50470a0bd4cad",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "price",
+      "price_le",
+      "score",
+      "budget",
+      "no_go",
+      "Triple",
+      "steps",
+      "reward",
+      "layers",
+      "density",
+      "reward_le",
+      "layer_range",
+      "low_reward",
+      "envelope",
+      "origin",
+      "moving"
+    ]
+  },
+  "ShortIntervalChenLPLog": {
+    "sha256": "6be303daebcb1cd22edaf05e91166055bfbfe91e1332d63b83df9af13d240764",
+    "imports": [
+      "ShortIntervalChenLPLogBase"
+    ],
+    "declarations": [
+      "averaged",
+      "first_opt",
+      "first"
+    ]
+  },
+  "ShortIntervalChenLPLogBase": {
+    "sha256": "5d8e66982b7901a5a3be6878b530baca4f3dae67a66799f178dbe494a76ea2b1",
+    "imports": [
+      "ShortIntervalChenAqSwitchRecipAnyRows"
+    ],
+    "declarations": [
+      "coeff",
+      "coeff_le",
+      "log_interval",
+      "entry",
+      "row_expand",
+      "large",
+      "expand",
+      "split_box"
+    ]
+  },
+  "ShortIntervalChenLiftAffineCount": {
+    "sha256": "84b1e961c9aaff99c3d90c035c26c77758d020ebbac88f0ffa46ae8978502381",
+    "imports": [
+      "ShortIntervalChenAqAnalyticUnitCounting"
+    ],
+    "declarations": [
+      "plus_one_sum",
+      "affine_unit_count",
+      "affine_count"
+    ]
+  },
+  "ShortIntervalChenLiftPairClean": {
+    "sha256": "8ca9357696d4e21dfd48dd3963fcf0172bf21df89614108010e1cee8f85eda21",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "clean",
+      "common_charge",
+      "removed_charge",
+      "clean_bound"
+    ]
+  },
+  "ShortIntervalChenLiftPowerSupport": {
+    "sha256": "573e64d43b115a9cff77cc0ba72e5c1e6fb26ddcdf73c6ff8ed51cc470cf4599",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "power_support",
+      "power_support_sqrt"
+    ]
+  },
+  "ShortIntervalChenLiftSplit": {
+    "sha256": "48c23eabb4f2e5c17de3cda4a6e45524c89002eabfd455f73724fc6d3b52d75b",
+    "imports": [
+      "ShortIntervalChenAqSwitchTripleCollapse"
+    ],
+    "declarations": [
+      "smallPart",
+      "primePart",
+      "small_nonneg",
+      "prime_nonneg",
+      "cut_divisors",
+      "small_antidiag",
+      "prime_antidiag",
+      "split_exact",
+      "part_bounds"
+    ]
+  },
+  "ShortIntervalChenLiftSplitCount": {
+    "sha256": "af6b79d1760c681bc005067b374417329e564826d67d485475e98baa2b57767e",
+    "imports": [
+      "ShortIntervalChenLiftSplitSum"
+    ],
+    "declarations": [
+      "properSet",
+      "bad",
+      "mem_bad",
+      "count_weight",
+      "bad_union",
+      "bad_count"
+    ]
+  },
+  "ShortIntervalChenLiftSplitMass": {
+    "sha256": "567af55f83621c66425023d42ef0d6104754bfc5923a2c4fbce2b21c64d52989",
+    "imports": [
+      "ShortIntervalChenLiftSplitPower",
+      "ShortIntervalChenAqSwitchRecipPrimeError"
+    ],
+    "declarations": [
+      "properLoad",
+      "root_step",
+      "root_strip",
+      "properLoad_le",
+      "properLoad_sum",
+      "properLoad_fiber"
+    ]
+  },
+  "ShortIntervalChenLiftSplitPower": {
+    "sha256": "ecac55517e72b6beb77bbc45381555ec5da8c430aa33bb7cec31bc5b6b24397d",
+    "imports": [
+      "ShortIntervalChenLiftSplit"
+    ],
+    "declarations": [
+      "onlyPrime",
+      "powerError",
+      "onlyPrime_nonneg",
+      "powerError_nonneg",
+      "prime_exact",
+      "split_primes",
+      "powerError_le",
+      "power_factor",
+      "exceptional",
+      "power_exceptional"
+    ]
+  },
+  "ShortIntervalChenLiftSplitSum": {
+    "sha256": "32b3846ae6172fc08f312364616197345ce7fc8ee84980565691a4e4474612d8",
+    "imports": [
+      "ShortIntervalChenLiftSplitMass"
+    ],
+    "declarations": [
+      "one_power",
+      "power_fiber",
+      "power_mass",
+      "power_window"
+    ]
+  },
+  "ShortIntervalChenLiftSplitUnique": {
+    "sha256": "b886829773bf369fe981d261e6a4b47018e0898d98b264a85c56807c0c2584bf",
+    "imports": [
+      "ShortIntervalChenLiftSplitPower"
+    ],
+    "declarations": [
+      "large_of_product",
+      "lift_unique",
+      "prime_source",
+      "onlyPrime_of_large",
+      "onlyPrime_fixed"
+    ]
+  },
+  "ShortIntervalChenLiftSquareTail": {
+    "sha256": "132b28731cfc40ab1c766dbf153d2651686ffa2542ce3672417266322dfbd637",
+    "imports": [
+      "ShortIntervalChenNovaProgression"
+    ],
+    "declarations": [
+      "square_reciprocal",
+      "square_tail_one",
+      "square_tail_aux",
+      "square_tail"
+    ]
+  },
+  "ShortIntervalChenMacroIntegral": {
+    "sha256": "df47e25b59ebf7f46b05af82b5ff9c2cc86f1f728f4210331820817a47a62e88",
+    "imports": [
+      "ShortIntervalChenMacroQuadrature"
+    ],
+    "declarations": [
+      "lengthJ",
+      "unitMass",
+      "square",
+      "measurable_square",
+      "cell",
+      "measurable_cell",
+      "strip",
+      "strip_measurable",
+      "cell_integral",
+      "rowAux_sum",
+      "table_sum",
+      "strip_integral",
+      "mesh_integral_upper"
+    ]
+  },
+  "ShortIntervalChenMacroQuadrature": {
+    "sha256": "e88739a67508a0b99d54d2f6616d483d9ce85620a73f4532cc4c5be862794004",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "ticket",
+      "rowAux",
+      "row",
+      "table",
+      "table_exact",
+      "log_budget",
+      "table_margin"
+    ]
+  },
+  "ShortIntervalChenNovaCenterResidues": {
+    "sha256": "95d4e55013d7fd870fb4fa69df70e7986e31e4326f14512be431460e0b01e6cf",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "bad",
+      "bad_self",
+      "solutions",
+      "solution_mem",
+      "solution_card",
+      "union_bound",
+      "bad_cover"
+    ]
+  },
+  "ShortIntervalChenNovaFineHarmonic": {
+    "sha256": "f6469ea56c59e4c8df2dc1f682726fc6ef2eff95f3a0839a96af9471e8445c8a",
+    "imports": [
+      "ShortIntervalChenNovaFineTable",
+      "ShortIntervalChenNovaHalfHarmonic"
+    ],
+    "declarations": [
+      "ticket",
+      "ticket_nonneg",
+      "scale",
+      "F",
+      "base_bounds",
+      "kernel_step",
+      "increment",
+      "row_integral"
+    ]
+  },
+  "ShortIntervalChenNovaFinePoly": {
+    "sha256": "a9d202d8f0e4e40a3b1849b91bfb87adccdf99ddefbdb594f58414c95e8a271d",
+    "imports": [
+      "ShortIntervalChenNovaFineHarmonic"
+    ],
+    "declarations": [
+      "series",
+      "poly_bound",
+      "log_cap",
+      "ceiling",
+      "sum_row"
+    ]
+  },
+  "ShortIntervalChenNovaFineTable": {
+    "sha256": "54b33595dfa9ee1890fd499b8055561fe5141e59c771fdadadd2dfa3a18d9537",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "marks",
+      "base",
+      "poly",
+      "num",
+      "den",
+      "row",
+      "table",
+      "table_add",
+      "block0",
+      "block1",
+      "block2",
+      "block3",
+      "block4",
+      "block5",
+      "block6",
+      "block7",
+      "block8",
+      "block9",
+      "block10",
+      "block11",
+      "block12",
+      "block13",
+      "block14",
+      "block15",
+      "block16",
+      "block17",
+      "block18",
+      "block19",
+      "block20",
+      "block21",
+      "block22",
+      "block23",
+      "block24",
+      "block25",
+      "block26",
+      "block27",
+      "block28",
+      "block29",
+      "block30",
+      "block31",
+      "block32",
+      "block33",
+      "block34",
+      "block35",
+      "block36",
+      "block37",
+      "block38",
+      "block39",
+      "block40",
+      "block41",
+      "block42",
+      "block43",
+      "block44",
+      "block45",
+      "block46",
+      "block47",
+      "block48",
+      "block49",
+      "block50",
+      "block51",
+      "block52",
+      "block53",
+      "block54",
+      "block55",
+      "block56",
+      "block57",
+      "block58",
+      "block59",
+      "block60",
+      "block61",
+      "block62",
+      "block63",
+      "block64",
+      "block65",
+      "block66",
+      "block67",
+      "block68",
+      "block69",
+      "block70",
+      "block71",
+      "total0",
+      "total1",
+      "total2",
+      "total3",
+      "total4",
+      "total5",
+      "total6",
+      "total7",
+      "total8",
+      "total9",
+      "total10",
+      "total11",
+      "total12",
+      "total13",
+      "total14",
+      "total15",
+      "total16",
+      "total17",
+      "total18",
+      "total19",
+      "total20",
+      "total21",
+      "total22",
+      "total23",
+      "total24",
+      "total25",
+      "total26",
+      "total27",
+      "total28",
+      "total29",
+      "total30",
+      "total31",
+      "total32",
+      "total33",
+      "total34",
+      "total35",
+      "total36",
+      "total37",
+      "total38",
+      "total39",
+      "total40",
+      "total41",
+      "total42",
+      "total43",
+      "total44",
+      "total45",
+      "total46",
+      "total47",
+      "total48",
+      "total49",
+      "total50",
+      "total51",
+      "total52",
+      "total53",
+      "total54",
+      "total55",
+      "total56",
+      "total57",
+      "total58",
+      "total59",
+      "total60",
+      "total61",
+      "total62",
+      "total63",
+      "total64",
+      "total65",
+      "total66",
+      "total67",
+      "total68",
+      "total69",
+      "total70",
+      "total71",
+      "total72",
+      "table_exact"
+    ]
+  },
+  "ShortIntervalChenNovaHalfHarmonic": {
+    "sha256": "20b32ea66467236f0d7efea94c74c85690fda1fe991f773eb6ad701d51437983",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "ticket",
+      "ticket_nonneg",
+      "scale",
+      "F",
+      "log_step",
+      "kernel_step",
+      "increment",
+      "row_integral"
+    ]
+  },
+  "ShortIntervalChenNovaHalfPoly": {
+    "sha256": "1bcd64881dc47480ef63d96d342e2b28d75c760279934505e29af2ca14c42e2e",
+    "imports": [
+      "ShortIntervalChenNovaHalfTable"
+    ],
+    "declarations": [
+      "series",
+      "poly_bound",
+      "log_cap",
+      "ceiling"
+    ]
+  },
+  "ShortIntervalChenNovaHalfTable": {
+    "sha256": "c4c8675df270fa511931edf97f703efc86ef19775e06f910bfa8d90c419de53f",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "poly",
+      "num",
+      "den",
+      "row",
+      "table",
+      "table_add",
+      "block0",
+      "block1",
+      "block2",
+      "block3",
+      "block4",
+      "block5",
+      "block6",
+      "block7",
+      "block8",
+      "block9",
+      "block10",
+      "block11",
+      "block12",
+      "block13",
+      "block14",
+      "block15",
+      "block16",
+      "block17",
+      "block18",
+      "block19",
+      "block20",
+      "block21",
+      "block22",
+      "block23",
+      "block24",
+      "block25",
+      "block26",
+      "block27",
+      "block28",
+      "block29",
+      "block30",
+      "block31",
+      "block32",
+      "block33",
+      "block34",
+      "block35",
+      "block36",
+      "block37",
+      "block38",
+      "block39",
+      "block40",
+      "block41",
+      "block42",
+      "block43",
+      "block44",
+      "block45",
+      "block46",
+      "block47",
+      "block48",
+      "block49",
+      "block50",
+      "block51",
+      "block52",
+      "block53",
+      "block54",
+      "block55",
+      "block56",
+      "block57",
+      "block58",
+      "block59",
+      "block60",
+      "block61",
+      "block62",
+      "block63",
+      "block64",
+      "block65",
+      "block66",
+      "block67",
+      "block68",
+      "block69",
+      "block70",
+      "total0",
+      "total1",
+      "total2",
+      "total3",
+      "total4",
+      "total5",
+      "total6",
+      "total7",
+      "total8",
+      "total9",
+      "total10",
+      "total11",
+      "total12",
+      "total13",
+      "total14",
+      "total15",
+      "total16",
+      "total17",
+      "total18",
+      "total19",
+      "total20",
+      "total21",
+      "total22",
+      "total23",
+      "total24",
+      "total25",
+      "total26",
+      "total27",
+      "total28",
+      "total29",
+      "total30",
+      "total31",
+      "total32",
+      "total33",
+      "total34",
+      "total35",
+      "total36",
+      "total37",
+      "total38",
+      "total39",
+      "total40",
+      "total41",
+      "total42",
+      "total43",
+      "total44",
+      "total45",
+      "total46",
+      "total47",
+      "total48",
+      "total49",
+      "total50",
+      "total51",
+      "total52",
+      "total53",
+      "total54",
+      "total55",
+      "total56",
+      "total57",
+      "total58",
+      "total59",
+      "total60",
+      "total61",
+      "total62",
+      "total63",
+      "total64",
+      "total65",
+      "total66",
+      "total67",
+      "total68",
+      "total69",
+      "total70",
+      "table_exact"
+    ]
+  },
+  "ShortIntervalChenNovaNear": {
+    "sha256": "9f9c818a82b6930bb6297f67e1917f141c03d6c0f4b27bb793ebe72bd9c7fc3f",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "near",
+      "side",
+      "single"
+    ]
+  },
+  "ShortIntervalChenNovaNearPair": {
+    "sha256": "4becfd9c5a369b309b4d78ec3c6511d3696605429181275fc6e228a6ac8b8cc3",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "num",
+      "pairNear",
+      "recover",
+      "in_box",
+      "step_dvd",
+      "recover_pair",
+      "side_pair",
+      "pair"
+    ]
+  },
+  "ShortIntervalChenNovaNearUnion": {
+    "sha256": "78df392523feb31bff77c4bb58a49a6bc6fd38ba6c7b76efb0a1b4a27ae163d4",
+    "imports": [
+      "ShortIntervalChenNovaNearPair"
+    ],
+    "declarations": [
+      "pair_union",
+      "pairBad",
+      "union_bound"
+    ]
+  },
+  "ShortIntervalChenNovaPrimeBandNear": {
+    "sha256": "14b2c43931366fb9b47a95b76d881bbcab4fd308c4f7b1f39af11dede7012238",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "near",
+      "near_self",
+      "fixed_card",
+      "near_card"
+    ]
+  },
+  "ShortIntervalChenNovaProgression": {
+    "sha256": "15f7121047e10356bbe52533e61fe2e7a6726f76edf029c6507cbde429ef8071",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "translate",
+      "counts",
+      "shifted",
+      "count_err",
+      "progression_err"
+    ]
+  },
+  "ShortIntervalChenNovaRectCS": {
+    "sha256": "a85fa96b489533ea2b21d98e35750080e666e02bd0ba2370d9bb5d77c6fb8fbd",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "matSum",
+      "gram",
+      "trace4",
+      "first",
+      "fourth"
+    ]
+  },
+  "ShortIntervalChenNovaRectOrbit": {
+    "sha256": "2d5110ee3b36de8edace5526077c0ce756c3b57893d1b083eab55e485c445e87",
+    "imports": [
+      "ShortIntervalChenNovaRectPrune"
+    ],
+    "declarations": [
+      "full",
+      "products",
+      "weighted",
+      "safe",
+      "full_congr",
+      "full_mono",
+      "full_add",
+      "full_rotate",
+      "full_rows",
+      "full_cols",
+      "full_transpose",
+      "weighted_rows",
+      "weighted_cols",
+      "weighted_transpose",
+      "products_card_four",
+      "products_card_iff",
+      "erase_as_if",
+      "clean_eq_full",
+      "orbit_reduce",
+      "unsafe_pair",
+      "charge",
+      "charge_nonneg",
+      "charge_eq",
+      "charge_six",
+      "charge_pointwise",
+      "full_sub",
+      "abs_full_le",
+      "clean_abs_orbits",
+      "clean_le_orbits"
+    ]
+  },
+  "ShortIntervalChenNovaRectPrune": {
+    "sha256": "d5b81f56a9e9d3236c6682395f1c108fba7687e55c204852760f3c332a2dd15c",
+    "imports": [
+      "ShortIntervalChenNovaRectSplit"
+    ],
+    "declarations": [
+      "clean",
+      "collision",
+      "erase_ite",
+      "erase_transpose",
+      "degree_sq",
+      "bad_energy",
+      "pair_prune",
+      "off_prune",
+      "diag_minus_overlap",
+      "prune_strong",
+      "prune",
+      "singleton_factor",
+      "collision_symm",
+      "collision_degree",
+      "prune_collision_strong",
+      "prune_collision",
+      "collision_distinct",
+      "collision_card"
+    ]
+  },
+  "ShortIntervalChenNovaRectShared": {
+    "sha256": "238178f053ff7c36bcbcf6e0371471b1d792fab9ff33e254b2c44bd06324bb3d",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "shared",
+      "shared_symm",
+      "shared_coprime",
+      "shared_row",
+      "shared_count_core",
+      "shared_count"
+    ]
+  },
+  "ShortIntervalChenNovaRectSplit": {
+    "sha256": "0a957835aa5e29b5abf818734fee143c01e0b7d1591287b7a2f20779b0180bc5",
+    "imports": [
+      "ShortIntervalChenNovaRectCS"
+    ],
+    "declarations": [
+      "diag",
+      "off",
+      "entry",
+      "diagRect",
+      "offRect",
+      "overlap",
+      "overlap_nonneg",
+      "column_expansion",
+      "row_expansion",
+      "split_columns",
+      "split_rows",
+      "row_overlap",
+      "rect_split",
+      "trace4_split",
+      "trace4_le"
+    ]
+  },
+  "ShortIntervalChenNovaSeparated": {
+    "sha256": "5d703ad9f0fff913421a1622fe8e560abbcb38c7a010960d9f681c1cc5fa8543",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "dvd_prod_gcd",
+      "clear_denominators",
+      "coefficient_dvd",
+      "bound_product",
+      "bound",
+      "bound_real",
+      "zero_of_gap",
+      "zero_of_small",
+      "zero_of_small_G"
+    ]
+  },
+  "ShortIntervalChenNovaSix": {
+    "sha256": "39bfe0a6ad41de23ebb08a100b5e0001e54e5e21c65952bbd5185bec165d3e4c",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "P",
+      "action",
+      "dual",
+      "energy",
+      "energy_nonneg",
+      "adjoint",
+      "triple_action",
+      "first_step",
+      "second_step",
+      "matrix_cs",
+      "step_cube",
+      "action_cube",
+      "action_trace",
+      "sixth"
+    ]
+  },
+  "ShortIntervalChenNovaSixCenter": {
+    "sha256": "c12998190327be15e250007b4810da27c92355d3c918ca93b0a43a352e60cb5b",
+    "imports": [
+      "ShortIntervalChenNovaSix"
+    ],
+    "declarations": [
+      "center",
+      "row",
+      "col",
+      "mass",
+      "gram",
+      "P_gram",
+      "gram_sum",
+      "gram_center",
+      "P_center",
+      "Regular",
+      "row_center",
+      "col_center",
+      "regular_center",
+      "regular_mass",
+      "P_regular",
+      "regular_of_square",
+      "P_square"
+    ]
+  },
+  "ShortIntervalChenNovaSixTrace": {
+    "sha256": "72dc30d89f87b7816884b96b7e3394d5c4753fa246431158125ea0ca63ae34b3",
+    "imports": [
+      "ShortIntervalChenNovaSixCenter"
+    ],
+    "declarations": [
+      "trace6",
+      "row_P",
+      "mass_center_P",
+      "trace6_regular",
+      "trace6_square"
+    ]
+  },
+  "ShortIntervalChenNovaTable": {
+    "sha256": "77ca325a4c5ca386f4f0018d4c26b7b58da24d5d8f2f8e329c951f61b8df622b",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "bits",
+      "den",
+      "ticket",
+      "rowAux",
+      "row",
+      "table",
+      "table_add",
+      "block0",
+      "block1",
+      "block2",
+      "block3",
+      "block4",
+      "block5",
+      "block6",
+      "block7",
+      "block8",
+      "block9",
+      "block10",
+      "block11",
+      "block12",
+      "block13",
+      "block14",
+      "block15",
+      "block16",
+      "block17",
+      "block18",
+      "block19",
+      "block20",
+      "block21",
+      "block22",
+      "block23",
+      "block24",
+      "block25",
+      "block26",
+      "block27",
+      "block28",
+      "block29",
+      "block30",
+      "block31",
+      "block32",
+      "block33",
+      "block34",
+      "block35",
+      "block36",
+      "block37",
+      "block38",
+      "block39",
+      "block40",
+      "block41",
+      "block42",
+      "block43",
+      "block44",
+      "block45",
+      "block46",
+      "block47",
+      "block48",
+      "block49",
+      "block50",
+      "block51",
+      "block52",
+      "block53",
+      "block54",
+      "block55",
+      "block56",
+      "block57",
+      "block58",
+      "block59",
+      "block60",
+      "block61",
+      "block62",
+      "block63",
+      "block64",
+      "block65",
+      "block66",
+      "block67",
+      "block68",
+      "block69",
+      "block70",
+      "block71",
+      "block72",
+      "block73",
+      "block74",
+      "block75",
+      "block76",
+      "block77",
+      "block78",
+      "block79",
+      "block80",
+      "block81",
+      "block82",
+      "block83",
+      "block84",
+      "block85",
+      "block86",
+      "block87",
+      "block88",
+      "block89",
+      "block90",
+      "block91",
+      "block92",
+      "block93",
+      "block94",
+      "block95",
+      "block96",
+      "block97",
+      "block98",
+      "block99",
+      "block100",
+      "block101",
+      "block102",
+      "block103",
+      "block104",
+      "block105",
+      "block106",
+      "block107",
+      "block108",
+      "block109",
+      "block110",
+      "block111",
+      "block112",
+      "block113",
+      "block114",
+      "block115",
+      "block116",
+      "block117",
+      "block118",
+      "block119",
+      "block120",
+      "block121",
+      "block122",
+      "block123",
+      "block124",
+      "block125",
+      "block126",
+      "block127",
+      "block128",
+      "block129",
+      "block130",
+      "block131",
+      "block132",
+      "block133",
+      "block134",
+      "block135",
+      "block136",
+      "block137",
+      "block138",
+      "block139",
+      "block140",
+      "block141",
+      "block142",
+      "block143",
+      "block144",
+      "block145",
+      "block146",
+      "block147",
+      "block148",
+      "block149",
+      "block150",
+      "block151",
+      "block152",
+      "block153",
+      "block154",
+      "block155",
+      "block156",
+      "block157",
+      "block158",
+      "block159",
+      "block160",
+      "block161",
+      "block162",
+      "block163",
+      "block164",
+      "block165",
+      "block166",
+      "block167",
+      "block168",
+      "block169",
+      "block170",
+      "block171",
+      "block172",
+      "block173",
+      "block174",
+      "block175",
+      "block176",
+      "block177",
+      "block178",
+      "block179",
+      "block180",
+      "block181",
+      "block182",
+      "block183",
+      "block184",
+      "block185",
+      "block186",
+      "block187",
+      "block188",
+      "block189",
+      "block190",
+      "sumStep0",
+      "sumStep1",
+      "sumStep2",
+      "sumStep3",
+      "sumStep4",
+      "sumStep5",
+      "table_exact"
+    ]
+  },
+  "ShortIntervalChenNovaVaughan": {
+    "sha256": "d5c3b3b8a756364c1457a1712b191cb92280b75bc6e91a7821068e057b0af0f4",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "short",
+      "long",
+      "short_apply",
+      "long_apply",
+      "alpha",
+      "beta",
+      "identity",
+      "pointwise",
+      "mu_le",
+      "alpha_zero",
+      "alpha_bound",
+      "beta_sum",
+      "beta_zero",
+      "beta_count",
+      "beta_bound",
+      "beta_right",
+      "beta_left",
+      "box",
+      "row_iff",
+      "box_mem",
+      "row_filter",
+      "unpair",
+      "convolution",
+      "restrict_box",
+      "small_main",
+      "typeI_log",
+      "typeI_unit",
+      "typeII",
+      "decompose",
+      "decompose_of_le"
+    ]
+  },
+  "ShortIntervalChenNovaVaughanSuffix": {
+    "sha256": "9ceb7cbe037633671051601d40faf3cad94326864c4466d88096effce9dfa6ac",
+    "imports": [
+      "ShortIntervalChenNovaVaughan"
+    ],
+    "declarations": [
+      "increment",
+      "increment_nonneg",
+      "increment_total",
+      "suffix_expansion",
+      "log_suffix_bound",
+      "log_row_bound",
+      "log_add_div_le",
+      "unit_row_bound",
+      "typeI_bound",
+      "typeI_reduction"
+    ]
+  },
+  "ShortIntervalChenNovaWaveCartesian": {
+    "sha256": "dd9a4fa1786089bd39ae5a3d34b27868d1585a7f45e3c12a0c82bbd33dbd87c9",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "grid",
+      "sliceMass",
+      "pairCost",
+      "slice_le",
+      "pair_le",
+      "all_slices"
+    ]
+  },
+  "ShortIntervalChenNovaWideHarmonic": {
+    "sha256": "579f3d848e73f33d28c74a70d6664163ae65cbc8edeae61253ee06ce29c94db0",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "ticket",
+      "ticket_nonneg",
+      "scale",
+      "F",
+      "log_step",
+      "kernel_step",
+      "increment",
+      "row_ticket_zero",
+      "row_integral"
+    ]
+  },
+  "ShortIntervalChenNovaWidePoly": {
+    "sha256": "ed191b6f4e1f8e64b7e276081f9b8099316fe52ec33b785f4f9e8a96dc480615",
+    "imports": [
+      "ShortIntervalChenNovaWideTable"
+    ],
+    "declarations": [
+      "series",
+      "poly_bound",
+      "log_cap",
+      "ceiling"
+    ]
+  },
+  "ShortIntervalChenNovaWideTable": {
+    "sha256": "45fb897a0c11eb51ae89d3b488ca608f28114444bb906e1012ec33bafa2d912c",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "poly",
+      "num",
+      "den",
+      "row",
+      "row_zero",
+      "table",
+      "table_add",
+      "block0",
+      "block1",
+      "block2",
+      "block3",
+      "block4",
+      "block5",
+      "block6",
+      "block7",
+      "block8",
+      "block9",
+      "block10",
+      "block11",
+      "block12",
+      "block13",
+      "block14",
+      "block15",
+      "block16",
+      "block17",
+      "block18",
+      "block19",
+      "block20",
+      "block21",
+      "block22",
+      "block23",
+      "block24",
+      "block25",
+      "block26",
+      "block27",
+      "block28",
+      "block29",
+      "block30",
+      "block31",
+      "block32",
+      "block33",
+      "block34",
+      "block35",
+      "block36",
+      "block37",
+      "block38",
+      "block39",
+      "block40",
+      "block41",
+      "block42",
+      "block43",
+      "block44",
+      "block45",
+      "block46",
+      "block47",
+      "block48",
+      "block49",
+      "block50",
+      "block51",
+      "block52",
+      "block53",
+      "block54",
+      "block55",
+      "block56",
+      "block57",
+      "block58",
+      "block59",
+      "block60",
+      "block61",
+      "block62",
+      "block63",
+      "block64",
+      "block65",
+      "block66",
+      "block67",
+      "block68",
+      "block69",
+      "block70",
+      "total0",
+      "total1",
+      "total2",
+      "total3",
+      "total4",
+      "total5",
+      "total6",
+      "total7",
+      "total8",
+      "total9",
+      "total10",
+      "total11",
+      "total12",
+      "total13",
+      "total14",
+      "total15",
+      "total16",
+      "total17",
+      "total18",
+      "total19",
+      "total20",
+      "total21",
+      "total22",
+      "total23",
+      "total24",
+      "total25",
+      "total26",
+      "total27",
+      "total28",
+      "total29",
+      "total30",
+      "total31",
+      "total32",
+      "total33",
+      "total34",
+      "total35",
+      "total36",
+      "total37",
+      "total38",
+      "total39",
+      "total40",
+      "total41",
+      "total42",
+      "total43",
+      "total44",
+      "total45",
+      "total46",
+      "total47",
+      "total48",
+      "total49",
+      "total50",
+      "total51",
+      "total52",
+      "total53",
+      "total54",
+      "total55",
+      "total56",
+      "total57",
+      "total58",
+      "total59",
+      "total60",
+      "total61",
+      "total62",
+      "total63",
+      "total64",
+      "total65",
+      "total66",
+      "total67",
+      "total68",
+      "total69",
+      "total70",
+      "table_exact"
+    ]
+  },
+  "ShortIntervalChenOrbitAbel": {
+    "sha256": "6ca1f59cd52a7242e1209d89c0793925fc43db8fc9fd13d19205704f3b14a828",
+    "imports": [
+      "ShortIntervalChenAqSwitchTripleCollapse"
+    ],
+    "declarations": [
+      "layers",
+      "monotone_tail",
+      "split_mono",
+      "cost",
+      "factor",
+      "cost_mono",
+      "cost_le",
+      "common_tail_limit",
+      "common_tail"
+    ]
+  },
+  "ShortIntervalChenOrbitAbelCRT": {
+    "sha256": "95284ec0812b0c841956664a4a10b719862c96d029f6dcabc2737237014e2954",
+    "imports": [
+      "ShortIntervalChenOrbitAbelCRTMixed"
+    ],
+    "declarations": [
+      "target_equation",
+      "row_phase",
+      "row_empty",
+      "exact_range"
+    ]
+  },
+  "ShortIntervalChenOrbitAbelCRTCore": {
+    "sha256": "b3ffa1d6ce6adb249d297197a757154e8d46cc7bf0c578bdffde720d61b56d26",
+    "imports": [
+      "ShortIntervalChenAqAnalyticUnitEndpoint"
+    ],
+    "declarations": [
+      "target",
+      "combine",
+      "shift",
+      "wave",
+      "mixedPhase",
+      "exactPhase",
+      "shift_iff",
+      "pair_iff",
+      "joint"
+    ]
+  },
+  "ShortIntervalChenOrbitAbelCRTCover": {
+    "sha256": "6e318700a2ff86506571cffd08f74a67ebea3aa10484570bb2440389a075c6c8",
+    "imports": [
+      "ShortIntervalChenOrbitAbelCRTShort"
+    ],
+    "declarations": [
+      "cover",
+      "cover_le",
+      "cover_cost",
+      "mass_bound",
+      "amp_bound",
+      "mass_plain"
+    ]
+  },
+  "ShortIntervalChenOrbitAbelCRTDouble": {
+    "sha256": "54577876a7cc1c917601479f3b5eff2c7a7c2a4490bf62d2763e2231a62b0d7f",
+    "imports": [
+      "ShortIntervalChenOrbitAbelCRTSpectrum"
+    ],
+    "declarations": [
+      "tone",
+      "kernel",
+      "harmonic",
+      "character_shift",
+      "kernel_expand",
+      "row_product",
+      "full",
+      "phase_spectrum"
+    ]
+  },
+  "ShortIntervalChenOrbitAbelCRTFourier": {
+    "sha256": "9bdbd6956364bf36efca7a1f2141fb147963c739c5b2bea4468d86de8871e2db",
+    "imports": [
+      "ShortIntervalChenOrbitAbelCRT"
+    ],
+    "declarations": [
+      "signal",
+      "coeff",
+      "sum_units",
+      "transform",
+      "coeff_zero",
+      "char_norm",
+      "coeff_bound",
+      "reconstruct"
+    ]
+  },
+  "ShortIntervalChenOrbitAbelCRTHalf": {
+    "sha256": "46df8a7334d7be4ac8800951a1427e08439f1c840894f7387f112038f7be22e2",
+    "imports": [
+      "ShortIntervalChenOrbitAbelCRTPeriodic"
+    ],
+    "declarations": [
+      "half_mass",
+      "half_phase"
+    ]
+  },
+  "ShortIntervalChenOrbitAbelCRTMass": {
+    "sha256": "bc16baf0c1a5d6a258a327f7665a891dc0f969fdaf06cf2b699fece0f1f0b457",
+    "imports": [
+      "ShortIntervalChenOrbitAbelCRTSpectrum"
+    ],
+    "declarations": [
+      "signal_mass",
+      "magnitude",
+      "magnitude_nn",
+      "product_mass",
+      "trace",
+      "trace_inj",
+      "mass_sub"
+    ]
+  },
+  "ShortIntervalChenOrbitAbelCRTMean": {
+    "sha256": "35c8b317b43fbba0f3118c025da10082f168010f828b14ac8968738ec2a5ea10",
+    "imports": [
+      "ShortIntervalChenOrbitAbelCRTSignal"
+    ],
+    "declarations": [
+      "one_window",
+      "origin_injection",
+      "shift_l1",
+      "shift_l2"
+    ]
+  },
+  "ShortIntervalChenOrbitAbelCRTMixed": {
+    "sha256": "e1263b09df694f4694b87f5e720ae8a3ccfc44d3c41ea39f23a9c1444eff00f5",
+    "imports": [
+      "ShortIntervalChenOrbitAbelCRTCore"
+    ],
+    "declarations": [
+      "expand_main",
+      "mixed",
+      "principal"
+    ]
+  },
+  "ShortIntervalChenOrbitAbelCRTPeriodic": {
+    "sha256": "7429fdc87217be5bcc9a7b401203754f020d4e0f06885777d169aa218a55bc0b",
+    "imports": [
+      "ShortIntervalChenOrbitAbelCRTTones",
+      "ShortIntervalChenOrbitAbelCRTSignal"
+    ],
+    "declarations": [
+      "signal_pair",
+      "spectrum_global",
+      "power_period",
+      "phase_period"
+    ]
+  },
+  "ShortIntervalChenOrbitAbelCRTShort": {
+    "sha256": "6d01a53e65b6ff8a417755f1d7d0597f9a8f37578921d51b70ea66f7209d829d",
+    "imports": [
+      "ShortIntervalChenOrbitAbelCRTMass",
+      "ShortIntervalChenAqAnalyticSawGrouped"
+    ],
+    "declarations": [
+      "amp",
+      "amp_val",
+      "mass",
+      "amp_nn",
+      "mass_nn",
+      "amp_eq",
+      "amp_le",
+      "amp_unit",
+      "inject_selected",
+      "short_mass"
+    ]
+  },
+  "ShortIntervalChenOrbitAbelCRTSignal": {
+    "sha256": "05b0f220884352d1ef531aa1292b593a08922a39f35a97945312982ccca980bd",
+    "imports": [
+      "ShortIntervalChenOrbitAbelCRTMass"
+    ],
+    "declarations": [
+      "total",
+      "total_bound",
+      "exact_signal",
+      "exact_majorant"
+    ]
+  },
+  "ShortIntervalChenOrbitAbelCRTSpectrum": {
+    "sha256": "ddbb612c2d0a9687b4d6e8dccebef5db796d4532a3b8cbb5ac140f2202ba4bde",
+    "imports": [
+      "ShortIntervalChenOrbitAbelCRTFourier"
+    ],
+    "declarations": [
+      "active",
+      "spectrum",
+      "spectrum_zero",
+      "spectrum_bound",
+      "signal_nat",
+      "row_reconstruct"
+    ]
+  },
+  "ShortIntervalChenOrbitAbelCRTTones": {
+    "sha256": "0d5cdf19d521f13b057de1567655691f657cf2dc6e7edd5c57feb0d6e989cdc5",
+    "imports": [
+      "ShortIntervalChenOrbitAbelCRTDouble"
+    ],
+    "declarations": [
+      "tone_norm",
+      "power_right",
+      "first_injective",
+      "tone_injective",
+      "nontrivial",
+      "kernel_bound",
+      "kernel_ratio",
+      "harmonic_bound"
+    ]
+  },
+  "ShortIntervalChenOrbitHarvest": {
+    "sha256": "10626887420fd7a15bc4c6511a38432f8e00acbc29f369f1bdf894afad13ffe0",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "bottom",
+      "ceiling",
+      "band",
+      "ceiling_gt",
+      "band_eq",
+      "band_sum",
+      "harvest"
+    ]
+  },
+  "ShortIntervalChenOrbitTranspose": {
+    "sha256": "b315ec67d6bc8619bffcd8b5369c22767e4dfe98b5dd67e23a0617a32ea9091e",
+    "imports": [
+      "ShortIntervalChenOrbitAbelCRTHalf"
+    ],
+    "declarations": [
+      "row_transport",
+      "translated_at",
+      "translated"
+    ]
+  },
+  "ShortIntervalChenOrbitWeightMean": {
+    "sha256": "5378638eb8be78c615440061467c22a9816eb7208beb5535ad5a195b0dc0b798",
+    "imports": [
+      "ShortIntervalChenOrbitAbelCRTSpectrum"
+    ],
+    "declarations": [
+      "spectrum_cast",
+      "spectrum_mod",
+      "unit_permute",
+      "coeff_mean",
+      "spectrum_mean"
+    ]
+  },
+  "ShortIntervalChenPanGeometry": {
+    "sha256": "06c6f48ce317a3b66132e089b2217da42f48fb854149d762375df00b25bff6e4",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "productLo",
+      "productHi",
+      "product_endpoints",
+      "reflected_window_iff",
+      "endpoint_log_bounds",
+      "endpoint_errors_absorb"
+    ]
+  },
+  "ShortIntervalChenPrimePowerBand": {
+    "sha256": "1dbdf9fc7751fe011f8c5f1eb4e8c9827ea99c25f2722e8d1143084f1ea3f538",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "powers",
+      "rows",
+      "row_upper",
+      "cover",
+      "tail"
+    ]
+  },
+  "ShortIntervalChenRelativeSaving": {
+    "sha256": "2a570116db628246abcdd9b9fb9adb9e1d08d67bd001c4c74e9bcfbef8381b94",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "absorb"
+    ]
+  },
+  "ShortIntervalChenThinCost": {
+    "sha256": "f37c471c569e43e5b2171ec2ccb64c28bc6df2523caf76b8ffa81554c8444b80",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "sqrt_add_le",
+      "cost"
+    ]
+  },
+  "ShortIntervalChenThinSaving": {
+    "sha256": "17e44db9ee1d059355296caff8cf91d033cc38b05d04123e19d82d6233047b43",
+    "imports": [
+      "ShortIntervalChenThinCost"
+    ],
+    "declarations": [
+      "scale",
+      "power_scale",
+      "receipt_scale"
+    ]
+  },
+  "ShortIntervalChenUnitParseval": {
+    "sha256": "9561bc8dc4dfce01c11ac13e7c430320c8b6b8d63cdd019d4a1aaf33c8fc3836",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "coeff",
+      "char_conj",
+      "orthog",
+      "synthesis",
+      "energy",
+      "coefficient_L1"
+    ]
+  }
+}

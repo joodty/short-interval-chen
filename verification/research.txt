@@ -1,0 +1,58 @@
+Selected local axiom reports from the original research environment (2026-12-12).
+Only declaration names and standard axiom lists are included. These are not
+Jenkins verdicts, complete proofs, or a claim of independent reproducibility.
+
+ShortIntervalChenDecResults
+'ChenDecResults.near_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenDecResults.wide_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenDecResults.tenfold' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ShortIntervalChenNovaOrigin
+'ChenNovaOrigin.direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenNovaOrigin.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenNovaOrigin.nearby' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ShortIntervalChenNovaWide
+'ChenNovaWide.direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenNovaWide.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenNovaWide.nearby' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ShortIntervalChenNovaEdge
+'ChenNovaEdge.near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenNovaEdge.everywhere' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenNovaEdge.select_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenNovaEdge.interpolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ShortIntervalChenLPFinish
+'ChenLP.Shape.signed_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenLP.Shape.from_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ShortIntervalChenAtlasRigid
+'ChenChain.force' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenChain.rigid.switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ShortIntervalChenFluxReady
+'ChenFlux.cubic_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenFlux.ready_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ShortIntervalChenPrismTest
+'ChenPrism.coupled_sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPrism.coupled_forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ShortIntervalChenPrismField
+'ChenPrism.force_cycles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPrism.hot_spot' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ShortIntervalChenPrismChain
+'ChenPrism.obstruction_sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPrism.obstruction_forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPrism.micro_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ShortIntervalChenPrismFinal
+'ChenPrism.fail_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPrism.square_sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPrism.fixed_sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPrism.exact_refined' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ShortIntervalChenPrismOpposite
+'ChenPrism.opposite' depends on axioms: [propext, Classical.choice, Quot.sound]

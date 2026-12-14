@@ -1,46 +1,64 @@
-# 短区间 Chen 型下界与整数矩形上的四点相关
+# 在很短的一段数里，能找到多少种拆法？
 
-**joodty · 研究笔记 v1.1.0 · 2026-12-14 · MIT**
+**短区间陈氏定理（Chen 型下界）研究** · joodty 与 GPT 协作 · [v1.2.0](PULSE.zh.md) · 2026 年 12 月 14 日
 
-[本次研究与更正](RESULTS.zh.md) · [双侧例外与六次矩](notes/both.md) · [Lean 工具与复核](FORMALIZATION.md) · [源码索引](MODULES.md) · [讨论 #7481](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/7481)
+[专业版 README](README.technical.md) · [最新推导](PULSE.zh.md) · [Lean 源码索引](MODULES.md) · [复算指南](FORMALIZATION.md) · [GitHub 讨论](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/7481)
 
-能否让每一个充分大的偶数 $N$ 都写成很多个 $p+(N-p)$，其中素数 $p$ 落在指定短区间，$N-p$ 是素数或两个素数的积？
+给你一个很大的偶数。先在指定的一小段连续整数里挑一个素数，再用偶数减去它。**能不能保证有很多种挑法，让余下的数也是素数，或者恰好是两个素数的乘积？**
 
-**在目标长度上仍未证明对每个偶数成立。** 这里是针对任务 `L-goldbach-cut-7c10a347ab9f2a189f5c090a` 的研究笔记和可独立使用的工具。没有提交 Jenkins，也未经同行评审。
+我们想让这个保证对每个足够大的偶数都成立。**目前仍未证明。** 我们在这里公开我们算过的数、检查过的引理、走不通的办法，以及还差哪一步。
 
-> **更正**　旧稿第 4 节式 (1) 对每个局部矩形要求的抵消过强。[反例及逐项检查](notes/rectangle.md) 解释了原因。这个反例不涉及原题的真伪。旧版 PDF 未收入更正，请结合本页阅读。
+## 拿 100 试一次
 
-## 本次修订
+假设可以挑的数大于 11、不超过 22。这里有三个素数。
 
-| 关注的问题 | 复核入口 |
-|---|---|
-| 在原题长度上能把例外集缩小到什么程度 | [六次矩推导](notes/both.md) 给出原点 0.140、全窗口 0.2045 的纸面候选，较易形式化的另一版为 0.140、0.2046 |
-| 对每个偶数都成立时能否缩短窗口 | [完整短边稿](notes/9145.md) 探索 0.9145 和 0.95725 两个候选长度，仍需要检查高模数估计 |
-| 哪些权重调整无法填补缺口 | [对偶障碍稿](notes/obstruction.md) 研究给定费用下的单因子和多因子非负扣分 |
-| 如何复用计算 | [35 个新增模块](MODULES.md) 与 [5 个数值程序](FORMALIZATION.md) |
+| 挑出的素数 | 剩下的数 | 算不算一种合格拆法？ |
+|---|---|---|
+| 13 | 87 = 3 × 29 | 算，两个素因子 |
+| 17 | 83 | 算，83 本身是素数 |
+| 19 | 81 = 3 × 3 × 3 × 3 | 不算，同一个素因子出现四次也要算四次 |
 
-这些候选结果尚未整体形式化。下表保留的是旧稿在原项目环境下的结果，涉及的分析输入及 GRH 相关说明见[旧稿第 11 节](PAPER.zh.md)和[复核说明](FORMALIZATION.md)。
+这段里有两种合格拆法。例子只说明计数规则。真正的问题要给出一个随区间长度增长的**最低数量保证**，还得保证所有符合条件的区间都能达到它。
 
-## 已有阶段结果
+这与哥德巴赫猜想有关。哥德巴赫猜想要求两个加数都是素数。这里允许第二个加数有两个素因子，同时限制第一个加数的位置，还要数出足够多种拆法。即使完成这一题，完整的哥德巴赫猜想仍有待证明。
 
-设 $L=A+\lfloor H/4\rfloor$，$R=A+\lfloor H/2\rfloor$。目标是在 $(L,R]$ 内给出数量级为 $\mathfrak S(N)H/\log^2 N$ 的下界。下表概括项目环境中得到的范围，完整假设、常数和分析输入见论文。
+## 为什么一直在说 0.817？
 
-| 长度条件 | 覆盖情况 |
-|---|---|
-| $H\ge N^{0.94711}$ 且 $RN^{0.94711}\le H^2$ | 逐个充分大偶数 |
-| $H\ge N^{0.97356}$ | 任意合法起点，逐个充分大偶数 |
-| $A=0$，$H\ge N^{0.817}$ | 统一例外集的计数为 $O_\rho(X^\rho)$，任意固定 $\rho>0.175$ |
-| 原题的全部合法窗口 | 统一例外集的计数为 $O_\rho(X^\rho)$，任意固定 $\rho>0.25462$ |
+把偶数记为 $N$，用 $H$ 控制区间大小。实际挑选的那段长度约为 $H/4$。把 $H$ 写成 $N$ 的某个次方，指数越小，给我们挑数的地方就越少。
 
-例外集按 $N<X$ 计。集合外同一偶数的所有相应窗口同时成立。集合内可能仍有好偶数。把例外集排除干净是未解决的部分。
+原题规定了两个门槛。从原点量起的窗口要做到 **0.817**，允许移动到任意合法位置时要做到 **0.87125**。这里的“从原点量起”，是指在 $H/4$ 到 $H/2$ 之间挑素数。移动时，把这段区间的两个端点同时向右挪相同的距离。
 
-## 资料与引用
+| 如果还缺的数学估计都成立 | 上一轮候选 | 这轮候选 | 题目要求 |
+|---|---:|---:|---:|
+| 从原点量起 | 0.898 | **0.858** | 0.817 |
+| 任意合法位置 | 0.949 | **0.929** | 0.87125 |
 
-- [v1.0 研究正文及更正](PAPER.zh.md) · [历史版 PDF](Chen-intervals-zh.pdf) · [研究历程](HISTORY.zh.md) · [早期筛权附录](WEIGHTS.zh.md)
-- [v1.1.0 研究指南](RESULTS.zh.md) · [十份推导笔记](notes) · [复算程序](certificates) · [核验摘录](verification)
+看看小数点后几位有多大影响。假设 $N=10^{100}$，从 0.898 降到 0.858，候选窗口就缩短到原来的**万分之一**。但要达到 0.817，还得再缩短约 **12,600 倍**。这个例子只比较长度，不能据此判断某个具体偶数已经满足下界。
 
-建议引用 **joodty（2026），《短区间 Chen 型下界与整数矩形上的四点相关》，研究笔记 v1.1.0**。请附[仓库链接](https://github.com/joodty/short-interval-chen)及所用的版本、小节或文件名。引用信息见 [CITATION.cff](CITATION.cff)。
+上表展示的是[推导中的候选值](notes/pulse/HB.md)。其中的有限计算已经复现，关于素数分布的几个关键估计还需要证明。[专业版列出了已有结果及其假设](README.technical.md#已有阶段结果)。
 
-原创代码与文稿按 [MIT 许可证](LICENSE) 发布。复制或分发全部或实质部分时，请保留版权和许可声明。学术引用是作者的请求，不额外改变 MIT 条款。外部依赖的权利归其各自作者。研究、形式化与写作使用了 AI 辅助，包括 OpenAI Codex。
+## 我们怎么做，卡在哪里？
 
-**English summary.** The short-interval prime plus almost-prime lower bound remains open at the requested lengths. Version 1.1.0 records a counterexample to the local premise of Section 4 of the earlier note, a proposed sixth-moment method for exceptional sets, and a limitation of a specified marking model. The new analytic estimates remain provisional. See the [verification guide](FORMALIZATION.md) for the standalone Lean modules and rational checks.
+**第一条路是直接数。** 只看那些减完后不含小素因子的拆法。这样可能漏掉一些合格的拆法，但只要留下的足够多就行。接着估计其中有多少个差还含三个或更多素因子，把这些不合格的扣掉。这次在 0.858 的计算只留下很小的正余量。我们还做了[反向检查](notes/pulse/Ceiling.md)，发现这套方法在 0.817 遇到了限制。即使把几类必须扣除的数都暂时忽略，算出来的上限仍小于零。换一种分组或估计方法仍有可能。
+
+**第二条路是找出可能失败的偶数。** 在原点附近的一类窗口上，沿用另一套假设，我们把描述例外数量的指数从 0.1174 降到 [0.102](notes/pulse/ArithmeticMix.md)。它和窗口长度是两种不同的量。即使每次把搜索范围扩大一倍，新覆盖的那一段只漏掉一个偶数，合起来也可能有无穷多个例外。
+
+**第三条路是追踪一个例外。** 把筛选产生的正负数排成一张表，在表上画一个长方形，把四个角上的数乘起来。我们的推导说明，如果某个足够大的偶数真的失败，就会有很多种长方形尺寸，使这些乘积加起来偏大。真实的数表能否出现这么多强关联？我们已把其中的[求和步骤写成可独立检查的 Lean 引理](lean/ShortIntervalChenPulseMeanBridge.lean)，还缺足够强的[关联上界](notes/pulse/Fejer.md)。
+
+## 这项研究是谁在做？
+
+这是 **joodty 和 GPT 一起做的研究记录**。有些关键转向就来自很朴素的问题。只剩一个例外怎么办？既然这套参数很难再改进，能不能换个思路？
+
+- **joodty** 发起研究，决定要追的目标和投入，追问每个数字的含义，推动把重点转向孤立例外，也决定把中间成果、失败尝试和代码一起公开。
+- **GPT（OpenAI Codex）** 根据这些问题查阅资料、比较证明路线、推导公式，编写和运行 Python 与 Lean，安排交叉检查，整理这份记录。
+- **检验靠可复查的证据。** Python 复算指定的数据，Lean 检查写明前提的推理。两者都不能代替对整条论证的检查。当前没有原题的 Jenkins 验收结果，也没有经过同行评审。
+
+## 如果你想接着做
+
+- **只想知道这轮发现了什么**，读[本轮综述](PULSE.zh.md)。
+- **想复算或者找反例**，看[运行命令](FORMALIZATION.md)与[已知障碍](notes/pulse/Ceiling.md)。
+- **希望让另一个 AI 帮忙**，给它[专业版 README](README.technical.md) 和任务编号 `L-goldbach-cut-7c10a347ab9f2a189f5c090a`。里面有精确目标、可用模块、未证步骤和复现入口。
+
+本仓库原创材料按 [MIT 许可证](LICENSE) 发布。复制或分发全部或实质部分时，请保留版权和许可声明。引用时请注明 **joodty**、版本和所用文件，见 [CITATION.cff](CITATION.cff)。
+
+**English.** Short-interval Chen-type lower bounds for a prime plus an almost prime, with at most two prime factors counted with multiplicity. The full claim remains open in this project. See the [technical README](README.technical.md) for the statement, conditional results, open estimates, Lean 4 modules and Python checks.

@@ -1,0 +1,111 @@
+# 短区间 Chen 型下界与整数矩形上的四点相关
+
+**专业版 · joodty · v1.2.0 · 2026-12-14 · MIT**
+
+[通俗版 README](README.md) · [本轮综述](PULSE.zh.md) · [推导索引](notes/pulse/README.md) · [Lean 模块索引](MODULES.md) · [复算指南](FORMALIZATION.md) · [讨论 #7481](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/7481)
+
+**任务 ID**　`L-goldbach-cut-7c10a347ab9f2a189f5c090a`
+
+**状态**　未证明原题，未提交 Jenkins，未经同行评审。下列候选依赖尚待独立核查的解析估计。使用本仓库时请同时保留假设、窗口范围和例外集的量词。
+
+**English search terms**　Short-interval Chen theorem, Goldbach, prime plus $P_2$, Rosser weights, switching principle, exceptional sets, signed Ramanujan sums, four-corner correlations, Fejér weights, Kuznetsov formula, Voronoi summation, Type III estimates, Lean 4, Mathlib.
+
+## 目标和量词
+
+是否存在固定 $c>0$ 和 $N_0$，使每个偶数 $N\ge N_0$ 与所有满足下式的自然数 $A,H$ 都有同一常数的下界？
+
+$$
+ 2A\le N,\qquad A+H\le N,\qquad H\ge N^{0.817},\qquad
+ (A=0\ \lor\ H\ge N^{0.87125}).
+$$
+
+置 $l=A+\lfloor H/4\rfloor$，$R=A+\lfloor H/2\rfloor$。所求为
+
+$$
+ \#\{p\in(l,R]:p\text{ prime},\ 1\le\Omega(N-p)\le2\}
+ \ \ge\ c\,\mathfrak S(N)\frac H{\log^2N}.
+$$
+
+$\Omega$ 按重数计。[归一化](notes/pulse/ArithmeticMix.md)取
+$\mathfrak S(N)=\prod_{p>2}(1-(p-1)^{-2})\prod_{p\mid N,\,p>2}(p-1)/(p-2)$，两个乘积均遍历素数。容许任意固定有限集中的例外只需调整 $N_0$。每个二进区间都容许个别例外则不够。
+
+## 三条可分别复核的推导
+
+| 方向 | 当前推导的结论与范围 | 仍需证明或复核 |
+|---|---|---|
+| [逐个偶数](notes/pulse/HB.md) | 148 项权，$H\ge N^{0.858},\ AN^{0.858}\le H^2$，候选 $c=10^{-4}$。由 $2A\le N$ 可得全位置充分指数 0.929 | [高模数分离](notes/pulse/ArithmeticSplit.md)、[谱矩 (S7)](notes/pulse/Spectrum.md)、[反射变换](notes/pulse/ReflectionDual.md)、[三平滑相关](notes/pulse/Triple.md)、低导子与一致余项 |
+| [控制例外集](notes/pulse/ArithmeticMix.md) | 另一张 144 项权表，$X\le N<2X$，$H\ge N^{0.817},\ AN^{0.817}\le H^2$。候选 $c=10^{-3}$，不同例外 $N$ 的个数至多 $O_\varepsilon(X^{0.102+\varepsilon})$ | [直筛](notes/pulse/SoloDirect.md)和[反射](notes/pulse/ReflectionMix.md)的分析输入、其余位置与孤立例外 |
+| [排除单个失败](notes/pulse/Conductors.md) | 原项目将失败归约为两层大量移位上的强正相关。公开引理检查了两层密度到正部和的计算 | 真实筛权的短区间有符号和上界，或[三角权路线](notes/pulse/Fejer.md)中的局部矩阵估计 |
+
+三条线的起点均为合法窗口。第一行所得范围仍比目标窄。第二行的 0.102 约束例外集大小，不能拿来替换长度指数或与第一行的扣款拼接。旧项目的分析输入和 GRH 相关前提仍需逐项保留，见[原稿第 11 节](PAPER.zh.md)与[复核说明](FORMALIZATION.md)。
+
+### 先查这两个数字
+
+1. 逐目标稿每大格 2048 段时，直筛下界 $4.61179686012500$ 减去扣款上界 $4.61078006105261$，得 $+0.00101679907239$。单位为 $\mathfrak S(N)(R-l)/\log N$。同样的 0.858 参数在 1024 段时仅给出负下界。加密后的有限求积仍无法检查所有渐近误差。参见[主项表与计算方向](notes/pulse/HB.md)。
+2. 在 0.817 端点，若要求同一连续参数覆盖与筛价，[反向估计](notes/pulse/Ceiling.md)给出直筛层 $D\le0.4403125$。把它放宽到 0.452，再免去四至十六因子扣款，净值上界仍为 $-0.00012377956448$。这只排除了特定权表和估计的组合。更换权表或绕开最坏参数盒仍值得尝试。
+
+### 一个可供接力的明确问题
+
+设 $U=\lfloor N^{0.203}\rfloor$，用[四角稿](notes/pulse/Conductors.md)的带符号筛函数构造 $M_{ij}$，定义
+
+$$
+ C(h,g)=\sum_{i,j} M_{ij}M_{i,j+h}M_{i+g,j}M_{i+g,j+h}.
+$$
+
+原项目中充分大的失败目标满足 $\frac1{U^2}\sum_{h,g=1}^U\max(C(h,g),0)>8\kappa^2 H/(9\log^{200}N)$。其中 $\kappa$ 及密度来源见[本轮综述第 3 节](PULSE.zh.md)。公开的 [`ChenPulse.MeanBridge.mean_200`](lean/ShortIntervalChenPulseMeanBridge.lean) 接收两层计数为前提。若能对每个合法窗口把上述正部平均压到 $O(H/\log^{201}N)$，即可排除这些失败目标。简单的带符号平均不足以控制正部。另见[保留三角权的独立推导](notes/pulse/Fejer.md)，其中算子范数上界尚未证明。
+
+## 复算入口
+
+在仓库根目录执行以下命令。Lean 4.36.0 和 Mathlib 的版本已锁定，Python 3.10+ 只需标准库。更多命令及检查范围见 [FORMALIZATION.md](FORMALIZATION.md)。
+
+~~~sh
+lake exe cache get
+lake build ChenPulse
+python -B certificates/pulse/Chen-20261214-PulseHB.py 858 4
+python -B certificates/pulse/Chen-20261214-PulseCeiling.py
+python -B certificates/pulse/verify_chen_pulse.py
+~~~
+
+- [`modules.json`](modules.json) 提供模块名、声明、导入及 SHA-256。[Lean 独立编译记录](verification/pulse.txt)仅覆盖本版新增文件和所需的公开依赖。
+- [35 组本轮运行](certificates/pulse/Chen-20261214-Pulse-numbers.txt)和[14 组前一轮运行](certificates/pulse/Chen-20261214-Solo-numbers.txt)列出参数、源文件哈希与输出。运行成功不消除未证的解析假设。
+
+## 版本衔接
+
+从 [v1.1.0](RESULTS.zh.md) 到[中间研究稿](notes/pulse/Solo.md)再到[本版](PULSE.zh.md)，原点窗口候选依次为 0.9145、0.898、0.858，一般位置充分指数依次为 0.95725、0.949、0.929。下列较早结果单独列示，以免将候选当成已经证明的范围。
+
+> **更正**　旧稿第 4 节式 (1) 对每个局部矩形要求的抵消过强。[反例及逐项检查](notes/rectangle.md) 解释了原因。这个反例不涉及原题的真伪。旧版 PDF 未收入更正，请结合本页阅读。
+
+## v1.1.0 的研究与更正
+
+| 关注的问题 | 复核入口 |
+|---|---|
+| 在原题长度上能把例外集缩小到什么程度 | [六次矩推导](notes/both.md) 给出原点 0.140、全窗口 0.2045 的纸面候选，较易形式化的另一版为 0.140、0.2046 |
+| 对每个偶数都成立时能否缩短窗口 | [完整短边稿](notes/9145.md) 探索 0.9145 和 0.95725 两个候选长度，仍需要检查高模数估计 |
+| 哪些权重调整无法填补缺口 | [对偶障碍稿](notes/obstruction.md) 研究给定费用下的单因子和多因子非负扣分 |
+| 如何复用计算 | [35 个新增模块](MODULES.md) 与 [5 个数值程序](FORMALIZATION.md) |
+
+这些候选结果尚未整体形式化。下表保留的是旧稿在原项目环境下的结果，涉及的分析输入及 GRH 相关说明见[旧稿第 11 节](PAPER.zh.md)和[复核说明](FORMALIZATION.md)。
+
+## 已有阶段结果
+
+设 $L=A+\lfloor H/4\rfloor$，$R=A+\lfloor H/2\rfloor$。目标是在 $(L,R]$ 内给出数量级为 $\mathfrak S(N)H/\log^2 N$ 的下界。下表概括项目环境中得到的范围，完整假设、常数和分析输入见论文。
+
+| 长度条件 | 覆盖情况 |
+|---|---|
+| $H\ge N^{0.94711}$ 且 $RN^{0.94711}\le H^2$ | 逐个充分大偶数 |
+| $H\ge N^{0.97356}$ | 任意合法起点，逐个充分大偶数 |
+| $A=0$，$H\ge N^{0.817}$ | 统一例外集的计数为 $O_\rho(X^\rho)$，任意固定 $\rho>0.175$ |
+| 原题的全部合法窗口 | 统一例外集的计数为 $O_\rho(X^\rho)$，任意固定 $\rho>0.25462$ |
+
+例外集按 $N<X$ 计。集合外同一偶数的所有相应窗口同时成立。集合内可能仍有好偶数。把例外集排除干净是未解决的部分。
+
+## 资料与引用
+
+- [v1.2.0 研究指南](PULSE.zh.md) · [推导索引](notes/pulse/README.md) · [合作分工](README.md#这项研究是谁在做)
+
+- [v1.0 研究正文及更正](PAPER.zh.md) · [历史版 PDF](Chen-intervals-zh.pdf) · [研究历程](HISTORY.zh.md) · [早期筛权附录](WEIGHTS.zh.md)
+- [v1.1.0 研究指南](RESULTS.zh.md) · [十份推导笔记](notes) · [复算程序](certificates) · [核验摘录](verification)
+
+建议引用 **joodty（2026），《短区间 Chen 型下界与整数矩形上的四点相关》，研究笔记 v1.2.0**。请附[仓库链接](https://github.com/joodty/short-interval-chen)及所用的版本、小节或文件名。引用信息见 [CITATION.cff](CITATION.cff)。
+
+原创代码与文稿按 [MIT 许可证](LICENSE) 发布。复制或分发全部或实质部分时，请保留版权和许可声明。学术引用是作者的请求，不额外改变 MIT 条款。外部依赖的权利归其各自作者。研究、形式化与写作使用了 AI 辅助，包括 OpenAI Codex。

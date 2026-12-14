@@ -3866,5 +3866,395 @@
       "counterexample_family",
       "marker_gap"
     ]
+  },
+  "ShortIntervalChenHourPairsScale": {
+    "sha256": "c3a304db8cf0e8d711ddaa49b4f12179bb7ecbc3f898a91647495745c8ef3676",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "expense",
+      "threeSizes",
+      "eight",
+      "origin",
+      "moving",
+      "short",
+      "short650",
+      "sqrt_bound",
+      "local_count",
+      "global_count",
+      "low_point",
+      "low_moment"
+    ]
+  },
+  "ShortIntervalChenPulseAugment": {
+    "sha256": "1401c78ee7e1f7eebba2f6ab158e58bf6bc989c23d7dd35f2eae4ec9ef02e4a2",
+    "imports": [
+      "ShortIntervalChenPulseSupply"
+    ],
+    "declarations": [
+      "wt",
+      "other",
+      "release",
+      "move"
+    ]
+  },
+  "ShortIntervalChenPulseCeiling": {
+    "sha256": "33aa3e88fd0e6f7bb894945b196a9017bd220f99e93576c9ff8732410cfdd635",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "endpoint",
+      "relaxed",
+      "direct",
+      "reflected",
+      "legacy",
+      "price"
+    ]
+  },
+  "ShortIntervalChenPulseCut": {
+    "sha256": "501eb0d062ee3c0dd11f6f2860ced8d73dcb50d75f4d11cf8827f29ad9780a92",
+    "imports": [
+      "ShortIntervalChenPulseShear"
+    ],
+    "declarations": [
+      "cut",
+      "fit_three",
+      "shrink"
+    ]
+  },
+  "ShortIntervalChenPulseFold": {
+    "sha256": "d4282f346e4153979ffd7acd011fadf35d6502407a5e7f5a9a0f8e7fa6923125",
+    "imports": [
+      "ShortIntervalChenPulseHecke"
+    ],
+    "declarations": [
+      "supported",
+      "multiples",
+      "pair",
+      "factors"
+    ]
+  },
+  "ShortIntervalChenPulseHBcover": {
+    "sha256": "5d448deca57e460c3611f5a49b3d46836779816c701df118a507347373a1d44b",
+    "imports": [
+      "ShortIntervalChenPulseReflectionTriple",
+      "ShortIntervalChenPulseReflectionDual"
+    ],
+    "declarations": [
+      "layer",
+      "scaled",
+      "budget",
+      "lower",
+      "upper",
+      "widthRange",
+      "tripleRange",
+      "mode6",
+      "mode1",
+      "released",
+      "twice",
+      "spectralRange"
+    ]
+  },
+  "ShortIntervalChenPulseHecke": {
+    "sha256": "30026aeea6eac3e5ff4d25b4895b56231f9c94e238bcb8dd20c64e0dea2ca37e",
+    "imports": [
+      "ShortIntervalChenPulseSieve"
+    ],
+    "declarations": [
+      "productSum",
+      "coeff",
+      "grouped",
+      "productBound",
+      "cost",
+      "sparse"
+    ]
+  },
+  "ShortIntervalChenPulseMeanBridge": {
+    "sha256": "15c58121b935b7449f387674ba72852980b7551f8d5566ced1cafdf4b207b226",
+    "imports": [
+      "Mathlib.Basic.Real.Basic",
+      "Mathlib.Order.Interval.Finset.Nat",
+      "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+      "Mathlib.Algebra.BigOperators.Ring.Finset",
+      "Mathlib.Tactic.Positivity",
+      "Mathlib.Tactic.Ring"
+    ],
+    "declarations": [
+      "lower",
+      "rows",
+      "mean_of_rows",
+      "mean_183",
+      "mean_200"
+    ]
+  },
+  "ShortIntervalChenPulsePack": {
+    "sha256": "755ac3955775012cfba4ee70c980e27b6603e38ed02f0bd21e911c6597b3026a",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "free",
+      "zone",
+      "bound",
+      "reach",
+      "pack"
+    ]
+  },
+  "ShortIntervalChenPulsePhase": {
+    "sha256": "d75997f0bfde8c2a0059a7139e1b00cfd7280cf78abcaffe177b2998f96e614c",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "pole",
+      "split",
+      "combine"
+    ]
+  },
+  "ShortIntervalChenPulsePrimitive": {
+    "sha256": "110716da13e2c81eccad77a9b05da523720a143f7d20a07e280e549a201d7807",
+    "imports": [
+      "ShortIntervalChenPulseRatio"
+    ],
+    "declarations": [
+      "period_bound",
+      "complete",
+      "four"
+    ]
+  },
+  "ShortIntervalChenPulseRatio": {
+    "sha256": "99ec3d395bd2fffdc7955210133a73a61da8212ddb6e6f096c3e531125bd7bb2",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "cross",
+      "slope",
+      "loss",
+      "one",
+      "all",
+      "cancellation",
+      "period"
+    ]
+  },
+  "ShortIntervalChenPulseReflectionDual": {
+    "sha256": "39d4ac48e9fdc3408a13dd343949fc4c35d9db8995ce3c21549da0a6eaf06e32",
+    "imports": [
+      "ShortIntervalChenHourPairsScale"
+    ],
+    "declarations": [
+      "reflection",
+      "direct",
+      "raw",
+      "high",
+      "high_reflect",
+      "high_direct",
+      "low_reflect",
+      "low_direct",
+      "absorb",
+      "example_reflection"
+    ]
+  },
+  "ShortIntervalChenPulseReflectionHB": {
+    "sha256": "c4b1ba5d44c014a0d716d5284e7fb5711a6157af16bd1392d3c85052fb6c048b",
+    "imports": [
+      "ShortIntervalChenHourPairsScale"
+    ],
+    "declarations": [
+      "Regime",
+      "level",
+      "actual",
+      "mid",
+      "ycap",
+      "price",
+      "bounds",
+      "triple",
+      "high",
+      "sixth",
+      "first",
+      "zeroth",
+      "select_price"
+    ]
+  },
+  "ShortIntervalChenPulseReflectionKuz": {
+    "sha256": "47a7b3381513b0c27c904bc098d57e468ee8b468bd30fb7aeccb717f6c5ab01e",
+    "imports": [
+      "ShortIntervalChenHourPairsScale"
+    ],
+    "declarations": [
+      "score",
+      "loss",
+      "Layer",
+      "max_shift",
+      "compare",
+      "saved",
+      "balanced",
+      "comparison"
+    ]
+  },
+  "ShortIntervalChenPulseReflectionLift": {
+    "sha256": "3a7b056eddf67487952d3a5e48d7918bd648c27c29d9046c881c460593b3f954",
+    "imports": [
+      "ShortIntervalChenHourPairsScale"
+    ],
+    "declarations": [
+      "inverse",
+      "transfer",
+      "restrict",
+      "unique",
+      "common",
+      "shift",
+      "simultaneous",
+      "difference"
+    ]
+  },
+  "ShortIntervalChenPulseReflectionLocal": {
+    "sha256": "dc36785cc11381ae6f35d4e5bcfc80a262a678cbaf3ae306a0ee174ab3d9d672",
+    "imports": [
+      "ShortIntervalChenAsterLocal"
+    ],
+    "declarations": [
+      "linear",
+      "centered",
+      "ramanujan",
+      "shared"
+    ]
+  },
+  "ShortIntervalChenPulseReflectionMix": {
+    "sha256": "d2c0e2642c37f116cb78d523beac73a241bd096f0768f8f15a0a158bf35b04da",
+    "imports": [
+      "ShortIntervalChenHourPairsScale"
+    ],
+    "declarations": [
+      "boxes",
+      "envelopes",
+      "cap",
+      "selected",
+      "checked",
+      "mix_count"
+    ]
+  },
+  "ShortIntervalChenPulseReflectionScale": {
+    "sha256": "8134321ffcaf2186f3d9182454d2c887bcb5c51cfba7a36029860ccb144cb703",
+    "imports": [
+      "ShortIntervalChenHourPairsScale"
+    ],
+    "declarations": [
+      "Cost",
+      "cost",
+      "Box",
+      "one",
+      "two",
+      "balanced",
+      "unbalanced",
+      "obstruction"
+    ]
+  },
+  "ShortIntervalChenPulseReflectionSplit": {
+    "sha256": "aabfbf8f2ed737ac45ee057a9c232718a90f7700df53fda8352878463ebb6d5e",
+    "imports": [
+      "ShortIntervalChenPulseReflectionHB"
+    ],
+    "declarations": [
+      "Support",
+      "lengths",
+      "ordinary",
+      "exceptional",
+      "one_full",
+      "both_full",
+      "price_upper",
+      "uniform_barrier"
+    ]
+  },
+  "ShortIntervalChenPulseReflectionTriple": {
+    "sha256": "0a66964eee9fc66332696191d9f68a5520a0c256a3e737edd53dfa44d293c489",
+    "imports": [
+      "ShortIntervalChenHourPairsScale"
+    ],
+    "declarations": [
+      "cost",
+      "sufficient",
+      "width",
+      "three",
+      "at_target"
+    ]
+  },
+  "ShortIntervalChenPulseReflectionWindow": {
+    "sha256": "2ec7ab2b8221957d3a487c2ff86a2a254e358f586902b33eb55e34ed3f1383d4",
+    "imports": [
+      "ShortIntervalChenHourPairsScale"
+    ],
+    "declarations": [
+      "principal",
+      "small_large",
+      "small_small",
+      "triple",
+      "discard",
+      "short_prefix",
+      "duplicate"
+    ]
+  },
+  "ShortIntervalChenPulseSelect": {
+    "sha256": "616662d2ea312fcd809a114f8e66a7fafcf0ea03d1d119da04a79ac778244a9f",
+    "imports": [
+      "ShortIntervalChenPulseCut"
+    ],
+    "declarations": [
+      "envelope",
+      "pick"
+    ]
+  },
+  "ShortIntervalChenPulseShear": {
+    "sha256": "6c240e9721782908c59d9d5ad00234635d66ce7bedb808e7c233fd2a49b15f1c",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "tau_mul",
+      "tau",
+      "tau_pos",
+      "extend_prod",
+      "diminishing",
+      "fourth"
+    ]
+  },
+  "ShortIntervalChenPulseSieve": {
+    "sha256": "a911dc14a9006a279eb2ba6dd8c9505811e5b725aa2a1ae11d113b0e01d16a30",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "box",
+      "fibre",
+      "cap",
+      "mass",
+      "mass_nonneg",
+      "cap_nonneg",
+      "multiplicity",
+      "collect",
+      "inflated"
+    ]
+  },
+  "ShortIntervalChenPulseSupply": {
+    "sha256": "ff3423d281e09fa8b89d763e45a557f95b3d2fb835647938322068c2c043e211",
+    "imports": [
+      "ShortIntervalChenAsterPeel"
+    ],
+    "declarations": [
+      "dense",
+      "fill",
+      "larger"
+    ]
+  },
+  "ShortIntervalChenPulseTransfer": {
+    "sha256": "285cfd0864e43387d4e7b3c707339b2342d0c51faf07e98d75ace921a98ea10d",
+    "imports": [
+      "ShortIntervalChenPulseFold"
+    ],
+    "declarations": [
+      "transfer"
+    ]
   }
 }

@@ -1,5 +1,5 @@
 name = "ChenNotes"
-version = "1.1.0"
+version = "1.2.0"
 defaultTargets = ["ChenCore"]
 
 [[require]]
@@ -231,4 +231,37 @@ roots = [
   "ShortIntervalChenAsterTriple",
   "ShortIntervalChenAsterUnitary",
   "ShortIntervalChenAsterWindow",
+]
+
+[[lean_lib]]
+name = "ChenPulse"
+srcDir = "lean"
+roots = [
+  "ShortIntervalChenHourPairsScale",
+  "ShortIntervalChenPulseAugment",
+  "ShortIntervalChenPulseCeiling",
+  "ShortIntervalChenPulseCut",
+  "ShortIntervalChenPulseFold",
+  "ShortIntervalChenPulseHBcover",
+  "ShortIntervalChenPulseHecke",
+  "ShortIntervalChenPulseMeanBridge",
+  "ShortIntervalChenPulsePack",
+  "ShortIntervalChenPulsePhase",
+  "ShortIntervalChenPulsePrimitive",
+  "ShortIntervalChenPulseRatio",
+  "ShortIntervalChenPulseReflectionDual",
+  "ShortIntervalChenPulseReflectionHB",
+  "ShortIntervalChenPulseReflectionKuz",
+  "ShortIntervalChenPulseReflectionLift",
+  "ShortIntervalChenPulseReflectionLocal",
+  "ShortIntervalChenPulseReflectionMix",
+  "ShortIntervalChenPulseReflectionScale",
+  "ShortIntervalChenPulseReflectionSplit",
+  "ShortIntervalChenPulseReflectionTriple",
+  "ShortIntervalChenPulseReflectionWindow",
+  "ShortIntervalChenPulseSelect",
+  "ShortIntervalChenPulseShear",
+  "ShortIntervalChenPulseSieve",
+  "ShortIntervalChenPulseSupply",
+  "ShortIntervalChenPulseTransfer",
 ]

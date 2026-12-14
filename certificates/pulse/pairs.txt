@@ -1,0 +1,27 @@
+RUN Chen-20261214-HourTransfer.py
+all large                  [20441617902, 20441617903] / 10^12
+one marked                 [373481826170, 373481826171] / 10^12
+total                      [393923444073, 393923444074] / 10^12
+cost 817/1000              [3421597425129, 3421597425130] / 10^12
+min level 817/1000         [376146273935, 376146273936] / 10^12
+cost 1                     [3327407404270, 3327407404271] / 10^12
+min level 1                [473323453377, 473323453378] / 10^12
+exit=0
+
+RUN Chen-20261214-HourPairs.py
+Units for the three right-hand columns: 1e-12
+setting D s_at_base direct_lower debit_upper gap_lower
+short .477 .37624 3427942841839 3421597425138 6345416702
+origin .4744 .38290 3363529338158 3362083612520 1445725639
+moving .4732 .4732 3333069539739 3329868504430 3201035310
+exit=0
+
+RUN Chen-20261214-HourPairs-cross.py
+h 817000 rho 117000 minimum gaps [1000, 1000, 79000, 11000]
+h 921000 rho 13000 minimum gaps [1000, 1000, 183000, 209000]
+h 871250 rho 34150 minimum gaps [200, 500, 62350, 9650]
+paired reflection exponent 117400
+level 477000 gap > 1427496 x1e-9
+level 473200 gap > 3201035 x1e-9
+selection tests 8054
+exit=0

@@ -2,7 +2,7 @@
 
 本仓库发布可独立于研究台任务使用的工具。原项目中涉及任务专用声明、专用分析输入和未验收证明的文件留在原环境。这里没有任务提交文件、认领资料、编译二进制或上游仓库的副本。
 
-**English.** Use Lean 4.36.0 with the Mathlib revision below. The default target is the seven-module core. The new 35-module supplement builds with lake build ChenAster. The archive is optional. These tools do not reproduce the entire project-specific reduction or establish the final lower bound.
+**English.** Use Lean 4.36.0 with the Mathlib revision below. The default target is the seven-module core. Build the 27-module v1.2.0 supplement with `lake build ChenPulse`. The previous supplement is ChenAster. The archive is optional. These tools do not reproduce the entire project-specific reduction or establish the final lower bound.
 
 ## 环境
 
@@ -15,13 +15,43 @@
 ```sh
 git clone https://github.com/joodty/short-interval-chen.git
 cd short-interval-chen
-git checkout v1.1.0
+git checkout v1.2.0
 lake env lean --version
 lake exe cache get
 lake build ChenCore
 ```
 
 要直接检查一个只导入 Mathlib 的文件，可运行 `lake env lean lean/ShortIntervalChenPrismMinor.lean`。可选的 `lake build ChenArchive` 涉及较多求积表和有限计算。保持现有锁文件即可，无需更新依赖。
+
+## v1.2.0 的复核范围
+
+[研究综述](PULSE.zh.md) · [专业版 README](README.technical.md) · [本版文件索引](MODULES.md) · [退出码、公理与源文件摘要](verification/pulse.txt)
+
+在仓库根目录执行 `lake build ChenPulse` 可编译这组模块。版本发布前，使用锁定的 Lean 编译器与既有 Mathlib 包缓存，在独立输出目录逐文件编译了新增 27 个模块和 3 个已有公开依赖。新增文件的 94 条公理输出仅涉及 Lean 的标准公理。未对历史库做全量重建。
+
+- 25 个本轮文件可单独脱离原项目使用。其中 [Shear](lean/ShortIntervalChenPulseShear.lean) 自带所需的约数不等式，另复用一个早期的[尺度模块](lean/ShortIntervalChenHourPairsScale.lean)。
+- 第 27 个文件是本版专门提取的 [MeanBridge](lean/ShortIntervalChenPulseMeanBridge.lean)。给定两层移位计数，它推出正部和下界。原项目中从单个失败到这两个计数的任务专用模块未收录。
+- [HBcover](lean/ShortIntervalChenPulseHBcover.lean) 检查反射分组的参数适用范围。[Transfer](lean/ShortIntervalChenPulseTransfer.lean) 明列所需的谱估计前提。[Ceiling](lean/ShortIntervalChenPulseCeiling.lean) 在给定数值输入下检查部分代数限制，0.452 的有向求积由 Python 处理。
+
+以下命令都在仓库根目录执行。使用 Python 3.10 或以上版本及标准库，保留断言，不加 `-O`。只需主结果可先跑前三行。
+
+~~~sh
+python -B certificates/pulse/Chen-20261214-PulseHB.py 858 4
+python -B certificates/pulse/Chen-20261214-PulseDirectWindow.py 858000 4
+python -B certificates/pulse/Chen-20261214-PulseCeiling.py
+python -B certificates/pulse/verify_chen_pulse.py
+python -B certificates/pulse/verify_chen_solo.py
+python -B certificates/pulse/check_fejer.py
+~~~
+
+| 输入输出 | 覆盖范围 |
+|---|---|
+| [本轮记录](certificates/pulse/Chen-20261214-Pulse-numbers.txt) | 25 个可执行程序，另有 3 个输入脚本，35 组参数 |
+| [前一轮记录](certificates/pulse/Chen-20261214-Solo-numbers.txt) | 10 个可执行程序，另有 1 个输入脚本，14 组参数 |
+| [三角权测试](certificates/pulse/check_fejer.py) | 168 个小整数矩阵，核对有限展开与覆盖次数 |
+| [三项背景计算](certificates/pulse/pairs.txt) | 早期配对计算，按记录中的文件名单独运行 |
+
+两份重跑程序在临时目录复制所需文件，比对 SHA-256 和逐次输出。散列基于本版 UTF-8、LF 源文件。前一轮的反射程序移除了仅适用于原工程的日志检查。少量浮点样例可能受平台数学库影响，主项应核对有向整数界。运行成功只说明所列有限计算可复现。
 
 ## v1.1.0 的复核范围
 

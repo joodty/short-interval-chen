@@ -1,0 +1,505 @@
+Chen-20261214-PulseCeiling.py SHA256 7d77e60829423e943d72f8272d9a2ad57246a4b26945c59b7f36c9250c332f52
+INPUT Chen-20261214-SoloArithmeticBarrier.py SHA256 0c84b996c0d702351655c3506757c1977894e61b778cf4812a8562435df5c3d0
+Chen-20261214-PulseAdaptive.py SHA256 3588e32a9bf975f5f584f2f8433563ef16d672fa4e588572adc5dc20998df85e
+Chen-20261214-PulseArithmetic860.py SHA256 c9d12b87189702b480bb37b84c30f2b4528b9f2417469109c05b4cee550b2ba2
+Chen-20261214-PulseArithmetic885.py SHA256 597375003ff84a5cc8ad3a67efd0d4fc26ef55164a306086da540a5e4a8c7b61
+Chen-20261214-PulseArithmetic895.py SHA256 60b29c1833db9ef80a55f0315923ccdd0916b39693e47dadf7cb560cc2e10f6f
+Chen-20261214-PulseArithmeticAudit.py SHA256 11d9bc122a120a24657081f92d28a822873bbd6e945327906c7aa4c8aaa48c9f
+Chen-20261214-PulseArithmeticAugment.py SHA256 e7b5d09b5a9b5f12a245c55557654915861d41b3b6af7952e6033eb18c61decb
+Chen-20261214-PulseArithmeticFine.py SHA256 034836fe3557aafda88e18057497e2ddb07cfc6e7f367f5a540e5f006227031a
+Chen-20261214-PulseArithmeticMix.py SHA256 c26437e5f30f4c2521912cf035a14e034b2c63f3a4bf81c8c8de351c915b42f2
+Chen-20261214-PulseArithmeticSwitch.py SHA256 10a88779bdeca84974a951da5b7f543cfe7af4bde5b778c4ef3d92000b2a335d
+Chen-20261214-PulseArithmeticVoronoi.py SHA256 cfb67bdf94e4e1e0e38621177794909925e47f78f292c8f4e0f35f6b0ed00ae3
+Chen-20261214-PulseArithmeticWindow.py SHA256 3408f2da0791d2c833a07c261cefe45f2b9028ae131ff976967f23e78279f54f
+Chen-20261214-PulseDirect885.py SHA256 181a9b96ef84e09c17541877bf3d3ad7a5683be2636e64d6fca7e6c99a5b6357
+Chen-20261214-PulseDirect895.py SHA256 90970354a1387f44446af00468079312369f23dfcf7a29370bf40fd70d99c544
+Chen-20261214-PulseDirectMarks.py SHA256 ddcb23a92804e1d0d67ce756cbd0303f82dd00f8e39883a8f89215e64f4b5a43
+Chen-20261214-PulseDirectTypeIII-check.py SHA256 fde6693e286a42396b2e11e938c24156db202a9aa5250a1121cc9647b05d1872
+Chen-20261214-PulseDirectTypeIII.py SHA256 5aaad072e8737fadaa5286e5d3ca7f447d38fca9788a65894cc5e33756754167
+Chen-20261214-PulseDirectVoronoi.py SHA256 ecc6027b4f7e0ce554abcd65002eece0b326d3888baafd00f4177206dca5b433
+Chen-20261214-PulseDirectWindow.py SHA256 97b7a26a26d133b72768e5bd15a9f5a13c261bd5069bf47ea1c207afa76848f1
+Chen-20261214-PulseHB.py SHA256 1335a796a313da0fc6529c79dcd9c7e0ac940511c5591a2aa12842ef7bf1c23c
+Chen-20261214-PulseReflection.py SHA256 a7991b717bad37757703897d320623efd398a02e6efefb04f7e0115d6030365f
+Chen-20261214-PulseReflectionAudit.py SHA256 2a552d786d4e25d9bff15943cafd61fcbd905cd69ef6ab38e4f964ff2b454fad
+Chen-20261214-PulseReflectionHB.py SHA256 7f73148dc28d348da7c7fd40ab8f936dc278e64d2acb8beae7bdfac51e653cbb
+Chen-20261214-PulseReflectionMix.py SHA256 04a9c20416c2ff1b08cad65851b59cf19a8da58834eda04fbebe3e3faddeeea4
+check_chen_pulse.py SHA256 616b4a4a33bb35960f74c61e9e3d218d50ac1ff59d41d8c1cfc3ae3af2ff524b
+INPUT ChenAster9145.py SHA256 5d057d527f50bfee79c2398e97137c498812cffef099104df4ac123533f2f83a
+INPUT Chen-20261214-SoloArithmetic900.py SHA256 3370b973c28c519e3377d76366de0e8c6df8ae9a993d77005f9b68b13192a440
+
+RUN Chen-20261214-PulseHB.py 858 4
+setup 858000 390400 393700 402500
+certified margins in millionths 73900 {6: Fraction(11120, 3), 1: Fraction(1460, 1), 0: Fraction(59400, 1)} 1550
+marks Counter({3: 62, 2: 58, 1: 17, 4: 10, 0: 1}) positive {'interior': 34993, 'edge': 3367} largest 44
+floor 389975
+H D 858000 464300 direct [1908960595035920, -1867368527989640, 493257937658415, -74243393351988, 573074659793] 461179686012500 {'high': 712502, 'low': 22519}
+new profile 389975 420055 121
+cost {3: 449898386884152, 4: 119725693805, 5: 3037521584899, 6: 5426530767768, 7: 2257513314947, 8: 336281650704, 9: 1949981096, 10: 84548158, 11: 10927039, 12: 701171, 13: 51002, 14: 468, 15: 45, 16: 7} 461078006105261
+net 101679907239 100000000000000
+exit=0
+
+RUN Chen-20261214-PulseHB.py 859 1
+setup 859000 391400 393700 402000
+certified margins in millionths 73900 {6: Fraction(17120, 3), 1: Fraction(960, 1), 0: Fraction(60400, 1)} 1550
+marks Counter({3: 62, 2: 58, 1: 17, 4: 10, 0: 1}) positive {'interior': 34993, 'edge': 3367} largest 44
+floor 391010
+H D 859000 464100 direct [1908957253230812, -1867233890902340, 493042939968174, -74323817933910, 571434412633] 461013918775369 {'high': 177965, 'low': 5632}
+new profile 391010 421055 120
+cost {3: 449416942736613, 4: 119549143198, 5: 3033405680400, 6: 5419565860922, 7: 2254601700888, 8: 335846105910, 9: 1947464297, 10: 84438432, 11: 10912846, 12: 700256, 13: 50928, 14: 468, 15: 45, 16: 7} 460581954795210
+net 431963980159 100000000000000
+exit=0
+
+RUN Chen-20261214-PulseHB.py 859 2
+setup 859000 391400 393700 402000
+certified margins in millionths 73900 {6: Fraction(17120, 3), 1: Fraction(960, 1), 0: Fraction(60400, 1)} 1550
+marks Counter({3: 62, 2: 58, 1: 17, 4: 10, 0: 1}) positive {'interior': 34993, 'edge': 3367} largest 44
+floor 391010
+H D 859000 464100 direct [1908959478543180, -1867150890211883, 493115569176160, -74312238238568, 571788018811] 461183707287700 {'high': 356141, 'low': 11264}
+new profile 391010 421055 120
+cost {3: 449250832453024, 4: 119549143198, 5: 3033405680400, 6: 5419565860922, 7: 2254601700888, 8: 335846105910, 9: 1947464297, 10: 84438432, 11: 10912846, 12: 700256, 13: 50928, 14: 468, 15: 45, 16: 7} 460415844511621
+net 767862776079 100000000000000
+exit=0
+
+RUN Chen-20261214-PulseReflectionHB.py
+(859000, 391400, 393700, 402000)
+{'sigma<d': '268440', 'long': '73900', 'switch': '293600/3', 'head': '366580/3', 'triple': '1550', 'zero': '229320', '6regular': '380', '6exception': '11838360/859', 'small-R': '885205/8', 'method6': '17120/3', '1regular': '19600', 'method1': '960', '0regular': '40', 'method0': '60400'}
+(858000, 390400, 393700, 402500)
+{'sigma<d': '267440', 'long': '73900', 'switch': '292600/3', 'head': '364580/3', 'triple': '1550', 'zero': '228320', '6regular': '130', '6exception': '5592160/429', 'small-R': '893205/8', 'method6': '11120/3', '1regular': '19600', 'method1': '1460', '0regular': '40', 'method0': '59400'}
+rejected alternative ('method1', Fraction(-1040, 1))
+exit=0
+
+RUN Chen-20261214-PulseDirectWindow.py 858000 4
+marks Counter({3: 62, 2: 58, 1: 17, 4: 10, 0: 1}) positive {'interior': 34993, 'edge': 3367} largest 44
+H,D 858000 464300
+Table 148 {'interior': 34993, 'edge': 3367} 44
+Old base adequate {3: 46, 13: 1, 1: 40, 11: 40, 10: 116, 12: 23, 8: 68}
+Old branch among final {('base', 3): 46, ('base', 13): 1, ('base', 1): 3, ('pair', 0): 45, ('pair', 1): 8, ('base', 8): 33}
+Reflection 366524 420055 {-1: 136, 4: 1, 6: 35, 1: 76, 2: 54, 0: 32}
+Direct {'high': 712502, 'move': 173201, 'split': 506512, 'low': 22519}
+Minimum margins in millionths
+low layer absolute 190 190.0
+old candidates 200/3 66.66666666666667
+old pair 440 440.0
+Buchstab residual 96430 96430.0
+first factor 333770/3 111256.66666666667
+theta branch 1770975/16 110685.9375
+2E reflection 159196 159196.0
+V2 reflection 944 944.0
+residual sieve 17224 17224.0
+mode 0 28660 28660.0
+mode 1 76080 76080.0
+shift availability 34800 34800.0
+shifted 2E 269760 269760.0
+single 180 180.0
+single J 360401/8 45050.125
+shift 6284 6284.0
+shift J 865575/32 27049.21875
+2E 287720 287720.0
+type I 67612 67612.0
+mark slack 55 55.0
+triple width 41/2 20.5
+exit=0
+
+RUN Chen-20261214-PulseDirectWindow.py 859000 2
+H,D 859000 464100
+Table 148 {'interior': 34993, 'edge': 3367} 44
+Old base adequate {3: 45, 13: 2, 1: 39, 11: 40, 10: 116, 12: 24, 8: 68}
+Old branch among final {('base', 3): 45, ('base', 13): 2, ('base', 1): 2, ('pair', 0): 44, ('pair', 1): 7, ('base', 8): 31}
+Reflection 367524 421055 {-1: 131, 4: 3, 6: 36, 1: 75, 2: 55, 0: 34}
+Direct {'high': 356141, 'move': 82660, 'split': 252289, 'low': 11264}
+Minimum margins in millionths
+low layer absolute 190 190.0
+old candidates 200/3 66.66666666666667
+old pair 440 440.0
+Buchstab residual 290258/3 96752.66666666667
+first factor 110990 110990.0
+theta branch 1752175/16 109510.9375
+2E reflection 157196 157196.0
+V2 reflection 824 824.0
+residual sieve 17724 17724.0
+mode 0 8310 8310.0
+mode 1 84480 84480.0
+ordinary 280/17 16.470588235294116
+mode 2 361/2 180.5
+2E 291020 291020.0
+type I 65401 65401.0
+mark slack 55 55.0
+triple width 55/2 27.5
+exit=0
+
+RUN Chen-20261214-PulseDirectWindow.py 860000 1
+H,D 860000 464700
+Table 148 {'interior': 34993, 'edge': 3367} 44
+Old base adequate {3: 45, 13: 1, 1: 39, 11: 40, 10: 116, 12: 25, 8: 68}
+Old branch among final {('base', 3): 45, ('base', 13): 1, ('base', 1): 1, ('pair', 0): 44, ('pair', 1): 7, ('base', 8): 29}
+Reflection 368524 422055 {-1: 127, 4: 4, 6: 36, 1: 76, 2: 55, 0: 36}
+Direct {'high': 177965, 'move': 40875, 'split': 125905, 'low': 5632}
+Minimum margins in millionths
+low layer absolute 190 190.0
+old candidates 200/3 66.66666666666667
+old pair 440 440.0
+Buchstab residual 96986 96986.0
+first factor 332170/3 110723.33333333333
+theta branch 1733375/16 108335.9375
+2E reflection 155196 155196.0
+V2 reflection 960 960.0
+residual sieve 18224 18224.0
+mode 0 9110 9110.0
+mode 1 83280 83280.0
+ordinary 280/17 16.470588235294116
+mode 2 361/2 180.5
+2E 291120 291120.0
+type I 65327 65327.0
+mark slack 55 55.0
+triple width 36 36.0
+exit=0
+
+RUN Chen-20261214-PulseDirectWindow.py 862000 1
+H,D 862000 465900
+Old base adequate {3: 43, 13: 2, 1: 39, 11: 40, 12: 26, 10: 116, 8: 68}
+Old branch among final {('base', 3): 43, ('base', 13): 2, ('pair', 0): 43, ('pair', 1): 7, ('base', 8): 25}
+Reflection 370524 424055 {-1: 120, 4: 5, 6: 37, 1: 76, 2: 55, 0: 41}
+Direct {'high': 173368, 'move': 38874, 'split': 120411, 'low': 2560}
+Minimum margins in millionths
+low layer absolute 190 190.0
+old candidates 200/3 66.66666666666667
+old pair 440 440.0
+Buchstab residual 292624/3 97541.33333333333
+first factor 331870/3 110623.33333333333
+theta branch 1696825/16 106051.5625
+2E reflection 151196 151196.0
+V2 reflection 824 824.0
+residual sieve 33930 33930.0
+mode 0 10710 10710.0
+mode 1 82580 82580.0
+ordinary 280/17 16.470588235294116
+mode 2 361/2 180.5
+2E 291320 291320.0
+type I 65122 65122.0
+mark slack 55 55.0
+triple width 71/2 35.5
+exit=0
+
+RUN Chen-20261214-PulseAdaptive.py
+window 870000 direct 463900 resolution 512
+levels 378524 432055 {1: 37, 3: 37, 8: 68, 10: 118, 11: 38, 12: 29, 13: 5, 14: 2}
+checks {'high': 173368, 'low': 2560, 'triple': 580}
+gain [1908957247812780, -1910094771684111, 481377248163158, -67949748760642, 489526081548] 412779501612733
+positive bins {3: 379, 4: 14, 5: 611, 6: 5683, 7: 15942, 8: 11405, 9: 2486, 10: 600, 11: 626, 12: 583, 13: 432, 14: 195, 15: 45, 16: 7}
+debit {3: 399439632558457, 4: 192546371405, 5: 3009268525793, 6: 5766493658258, 7: 2661966990074, 8: 447931028488, 9: 4007194260, 10: 75157793, 11: 8560766, 12: 536769, 13: 35167, 14: 419, 15: 45, 16: 7} 411521930617701
+net >= 1257570995032 / 100000000000000
+exit=0
+
+RUN Chen-20261214-PulseArithmetic860.py 1
+marks Counter({3: 62, 2: 58, 1: 17, 4: 10, 0: 1}) positive {'interior': 34993, 'edge': 3367} largest 44
+H D 860000 464700 direct [1908957269089959, -1866743027367738, 493625633575304, -74125109129748, 574748698184] 462289514865961 {'high': 177965, 'low': 5632}
+levels 368524 422055 {-1: 127, 4: 4, 6: 36, 1: 76, 2: 55, 0: 36}
+debit {3: 450467389380013, 4: 125129603822, 5: 3030183942284, 6: 5412634951005, 7: 2251712679326, 8: 335412697057, 9: 1944959844, 10: 84329243, 11: 10898721, 12: 699346, 13: 50865, 14: 467, 15: 45, 16: 7} 461624504192045
+net 665010673916 100000000000000
+exit=0
+
+RUN Chen-20261214-PulseArithmetic860.py 2
+marks Counter({3: 62, 2: 58, 1: 17, 4: 10, 0: 1}) positive {'interior': 34993, 'edge': 3367} largest 44
+H D 860000 464700 direct [1908959495376617, -1866660146266242, 493698080479501, -74113567835908, 575100159180] 462458961913148 {'high': 356141, 'low': 11264}
+levels 368524 422055 {-1: 127, 4: 4, 6: 36, 1: 76, 2: 55, 0: 36}
+debit {3: 450300440893989, 4: 125129603822, 5: 3030183942284, 6: 5412634951005, 7: 2251712679326, 8: 335412697057, 9: 1944959844, 10: 84329243, 11: 10898721, 12: 699346, 13: 50865, 14: 467, 15: 45, 16: 7} 461457555706021
+net 1001406207127 100000000000000
+exit=0
+
+RUN Chen-20261214-PulseArithmetic885.py 890
+case 890000 466600 310000 389800 False
+levels 397232 451261 {1: 34, 3: 20, 8: 68, 10: 119, 11: 32, 12: 40, 13: 13, 14: 8}
+direct [1908957315589502, -1906399785477247, 482289253032640, -67174294613328, 501532736518] 418174021268085
+positive bins {3: 379, 4: 14, 5: 611, 6: 5683, 7: 15942, 8: 11405, 9: 2486, 10: 600, 11: 626, 12: 583, 13: 432, 14: 195, 15: 45, 16: 7}
+debit {3: 389536112825021, 4: 187585102274, 5: 2936241825032, 6: 5630850699011, 7: 2599045606434, 8: 437298446903, 9: 3912161524, 10: 73369969, 11: 8357007, 12: 523909, 13: 34329, 14: 414, 15: 45, 16: 7} 401331128951879
+net >= 16842892316206 / 100000000000000
+exit=0
+
+RUN Chen-20261214-PulseArithmetic885.py 885
+case 885000 463750 308000 384800 False
+levels 392625 446512 {1: 35, 3: 25, 8: 68, 10: 119, 11: 33, 12: 37, 13: 10, 14: 7}
+direct [1908957243705298, -1909632374553603, 478808045877598, -68017823614874, 488832283970] 410603923698389
+positive bins {3: 379, 4: 14, 5: 611, 6: 5683, 7: 15942, 8: 11405, 9: 2486, 10: 600, 11: 626, 12: 583, 13: 432, 14: 195, 15: 45, 16: 7}
+debit {3: 391900798040380, 4: 188840422061, 5: 2953834185947, 6: 5663591622548, 7: 2614231858971, 8: 439864478725, 9: 3935096761, 10: 73801431, 11: 8406191, 12: 527013, 13: 34527, 14: 415, 15: 45, 16: 7} 403765178475022
+net >= 6838745223367 / 100000000000000
+exit=0
+
+RUN Chen-20261214-PulseArithmetic885.py 880
+case 880000 460900 306000 379800 True
+levels 388018 441789 {1: 36, 3: 29, 8: 68, 10: 119, 11: 35, 12: 34, 13: 8, 14: 5}
+direct [1908957158067600, -1909296341982322, 477930648921176, -68883094139286, 475087351928] 409183458219096
+positive bins {3: 379, 4: 14, 5: 611, 6: 5683, 7: 15942, 8: 11405, 9: 2486, 10: 600, 11: 626, 12: 583, 13: 432, 14: 195, 15: 45, 16: 7}
+debit {3: 394337591556291, 4: 190091150750, 5: 2971861340311, 6: 5697094277926, 7: 2629772390511, 8: 442490484359, 9: 3958567847, 10: 74242959, 11: 8456511, 12: 530185, 13: 34743, 14: 416, 15: 45, 16: 7} 406272943032861
+net >= 2910515186235 / 100000000000000
+exit=0
+
+RUN Chen-20261214-PulseArithmetic895.py
+H D D4 R A 895000 462050 394800 68 4
+switch 401840 436298 {0: 37, 1: 58, 2: 73, 3: 31, 4: 30, 6: 46, 7: 59}
+direct [1908958675949888, -1906892877784184, 479971000056358, -68505945255227, 481067066196] 414011920033031
+positive bins {3: 379, 4: 14, 5: 611, 6: 5683, 7: 15942, 8: 11405, 9: 2486, 10: 600, 11: 626, 12: 583, 13: 432, 14: 195, 15: 45, 16: 7}
+debit {3: 401295538987129, 4: 186442808696, 5: 3036836206479, 6: 5841127876719, 7: 2696518623338, 8: 453596920176, 9: 4057998799, 10: 76071995, 11: 8662671, 12: 541092, 13: 35428, 14: 422, 15: 45, 16: 7} 413514204732996
+net >= 497715300035 / 100000000000000
+exit=0
+
+RUN Chen-20261214-PulseArithmeticAudit.py
+{'high': 173368, 'moved': 22342, 'subset selected': 126233, 'low': 2560}
+{'sieve residual': 37428, 'D1 doubled': 152, '2E': 319320, 'selection': 30, 'split': 125, 'mobius': 50, 'type I': 6670, 'T3 sigma': 335027, 'T3 smooth lengths': 35015, 'T3 width after padding': 65, 'mark allowance': 60}
+exit=0
+
+RUN Chen-20261214-PulseArithmeticAugment.py
+marks Counter({3: 62, 2: 58, 1: 17, 4: 10, 0: 1}) positive {'interior': 34993, 'edge': 3367} largest 44
+H D 858000 464300 direct [1908957258582541, -1867493163846245, 493148240307429, -74260828248569, 572545321477] 460924052116633 {'high': 177965, 'low': 5632}
+exit=0
+
+RUN Chen-20261214-PulseArithmeticFine.py
+marks Counter({3: 62, 2: 58, 1: 17, 4: 10, 0: 1}) positive {'interior': 34993, 'edge': 3367} largest 44
+H D 858000 464350 direct [1908957259910197, -1867360263569652, 493213119999815, -74244108915861, 572822085176] 461138829509675 {'high': 177965, 'low': 5632}
+exit=0
+
+RUN Chen-20261214-PulseArithmeticMix.py
+active mark ranges, ordinary / moving 62658 23956
+direct alpha 4 /68, margins in millionths ['100', '400', '150', '119275/17']
+direct alpha 6 /68, margins in millionths ['100', '400', '150', '19525/17']
+scale 100000000000000 direct [1908953951539543, -1897713377871630, 490196578000488, -65470105533400, 526098935567] 436493145070568
+positive volume by m {3: 379, 4: 14, 5: 611, 6: 5683, 7: 15942, 8: 11405, 9: 2486, 10: 600, 11: 626, 12: 583, 13: 432, 14: 195, 15: 45, 16: 7}
+boundary t=m by m {3: 175, 4: 4, 5: 152, 6: 870, 7: 1672, 8: 600, 9: 44, 10: 38, 11: 25, 12: 22, 13: 3}
+common debits {4: 32837098164021, 5: 27745737659577, 6: 364078984503624}
+debit 434881670521705 net lower 1611474548863
+exit=0
+
+RUN Chen-20261214-PulseArithmeticSwitch.py 870000 1536
+870000 1536 {-1: 225, 0: 54, 1: 55} 378524 432055
+{3: 398429041393647, 4: 192546371405, 5: 3009268525793, 6: 5766493658258, 7: 2661966990074, 8: 447931028488, 9: 4007194260, 10: 75157793, 11: 8560766, 12: 536769, 13: 35167, 14: 419, 15: 45, 16: 7}
+three 398429041393647 all 410511339452891 units 100000000000000
+exit=0
+
+RUN Chen-20261214-PulseArithmeticSwitch.py 867000 1536
+867000 1536 {-1: 227, 0: 53, 1: 54} 375524 429055
+{3: 400018496799574, 4: 193319471009, 5: 3020847007867, 6: 5787962813114, 7: 2671927363817, 8: 449614337159, 9: 4022239091, 10: 75440848, 11: 8593034, 12: 538817, 13: 35297, 14: 420, 15: 45, 16: 7}
+three 400018496799574 all 412146274640099 units 100000000000000
+exit=0
+
+RUN Chen-20261214-PulseArithmeticSwitch.py 865000 1536
+865000 1536 {-1: 228, 0: 51, 1: 55} 373524 427055
+{3: 401095165862632, 4: 193842561332, 5: 3028784014564, 6: 5802448101678, 7: 2678648186388, 8: 450750133591, 9: 4032390417, 10: 75631847, 11: 8614798, 12: 540191, 13: 35385, 14: 421, 15: 45, 16: 7}
+three 401095165862632 all 413253756073296 units 100000000000000
+exit=0
+
+RUN Chen-20261214-PulseArithmeticVoronoi.py 865000 1536
+h D 865000 465600
+levels 373524 427055 {-1: 106, 4: 9, 6: 39, 1: 77, 2: 56, 0: 47}
+direct [1908957291801855, -1911829878954331, 482575141617159, -67447077258711, 497190472283] 412752667678255 {'high': 173368, 'low': 2560}
+debit {3: 396197664706151, 4: 193842561332, 5: 3028784014564, 6: 5802448101678, 7: 2678648186388, 8: 450750133591, 9: 4032390417, 10: 75631847, 11: 8614798, 12: 540191, 13: 35385, 14: 421, 15: 45, 16: 7} 408356254916815
+net 4396412761440 100000000000000
+exit=0
+
+RUN Chen-20261214-PulseArithmeticWindow.py 862000 1536
+H D 862000 465900 direct [1908957299094657, -1911570802448727, 483200495669188, -67360138071957, 498505842318] 413725360085479 {'high': 173368, 'low': 2560}
+levels 370524 424055 {-1: 120, 4: 5, 6: 37, 1: 76, 2: 55, 0: 41}
+debit {3: 398194034868188, 4: 194635655906, 5: 3041087620037, 6: 5824439840227, 7: 2688852998303, 8: 452474612260, 9: 4047803013, 10: 75921835, 11: 8647841, 12: 542275, 13: 35517, 14: 424, 15: 45, 16: 7} 410399658545878
+net 3325701539601 100000000000000
+exit=0
+
+RUN Chen-20261214-PulseDirect885.py
+rho 89/100 low 0.4666 {'cut': 0.00951, 'long1': 0.02985, 'long2': 0.32741, 'low residual': 0.01851941, 'base marker': 0.00015, 'fee': 0.000604, '2E': 0.35852, 'HB': 0.0474, 'I': 0.05821, 'III:s': 0.01459333, 'III:d-s': 0.32825, 'III:dual': 0.0798, 'III:net': 0.00011667}
+rho 177/200 low 0.46375 {'cut': 0.009685, 'long1': 0.032425, 'long2': 0.326485, 'low residual': 0.01601941, 'base marker': 0.000205, 'fee': 0.000614, '2E': 0.35742, 'HB': 0.04528, 'I': 0.055505, 'III:s': 0.01258, 'III:d-s': 0.32489667, 'III:dual': 0.076745, 'III:net': 0.00011667}
+rho 22/25 low 0.450062 {'cut': 0.00986, 'long1': 0.035, 'long2': 0.32556, 'low residual': 0.01351941, 'adapt upper': 6.08e-05, 'fee': 0.000624, '2E': 0.35632, 'HB': 0.0084784, 'I': 0.0462972, 'III:s': 0.0073528, 'III:d-s': 0.3208208, 'III:dual': 0.0563492, 'III:net': 0.00011667, 'base marker': 0.00026}
+exit=0
+
+RUN Chen-20261214-PulseDirect895.py
+144 rows. Moved smallest count by parity (even in subsum bins) [0, 4952, 27, 5978]
+D-s-a0                      12097/340000       0.0355794118
+m0-smallest                 3/4250000          0.0000007059
+beta-remainder              25009/850000       0.0294223529
+D-s-e                       2097/340000        0.0061676471
+long:ymin                   4453/100000        0.0445300000
+long:mark                   3971/50000         0.0794200000
+long:(7a)                   251/5000           0.0502000000
+long:(7b)                   8619/25000         0.3447600000
+b-D                         599/20000          0.0299500000
+8E<D                        22893/100000       0.2289300000
+short:(12) t=m0             1663/100000        0.0166300000
+HB                          1171/10000         0.1171000000
+Mobius                      323/12500          0.0258400000
+Type I                      2259/40000         0.0564750000
+a>beta+delta                79/200000          0.0003950000
+8E<alpha                    5073/50000         0.1014600000
+8E+beta+sigma<2alpha        11249/100000       0.1124900000
+short:(12) t=Y/2            147/200000         0.0007350000
+III s*                      809/30000          0.0269666667
+III d-beta-s*               2213/100000        0.0221300000
+III d-s                     33111/100000       0.3311100000
+III d+lam-u3                14203/200000       0.0710150000
+III gain                    7/60000            0.0001166667
+profile 401840 436298 Counter({2: 73, 7: 59, 1: 58, 6: 46, 0: 37, 3: 31, 4: 30})
+D4 low                      19/100000          0.0001900000
+P1:6 E<tau                  1/6250             0.0001600000
+P1:6 left                   3709/12500         0.2967200000
+P1:6 right                  19/12500           0.0015200000
+P1:7 E<tau                  1/25000            0.0000400000
+P1:7 left                   28721/125000       0.2297680000
+P1:7 right                  41/25000           0.0016400000
+short 4E                    97/75000           0.0012933333
+short 8E                    417/200000         0.0020850000
+short 8E+sigma              232747/500000      0.4654940000
+short E>0                   1/50000            0.0000200000
+short b                     26287/1000000      0.0262870000
+short fifth                 1/15000            0.0000666667
+short half                  101/559375         0.0001805587
+y lower                     3/100000           0.0000300000
+exit=0
+
+RUN Chen-20261214-PulseDirectMarks.py
+marker rows, positive aggregate cells kept/skipped, max(smax+first) [1, 18, 58, 58, 9] 37578 1250 31/68
+d0, exponent, final switch 919/2000 51/500 461/500
+ordinary b 1/10000 1/2500 3/20000 4771/680000
+marker b 1/10000 1/2500 3/20000 781/680000
+d0, exponent, final switch 4591/10000 253/2500 1153/1250
+ordinary b 1/100000 59/100000 1/25000 42661/6800000
+marker b 1/100000 59/100000 1/25000 721/6800000
+exit=0
+
+RUN Chen-20261214-PulseDirectTypeIII-check.py
+H                0.87
+D                0.464145
+amin             0.334224
+sigma_limit      0.098836
+ell              0.215416
+upper            0.214893
+E                0.05833
+T                0.11668
+Q                0.376602
+fee              -4.8e-05
+sigmin           0.098253
+fixmax           0.249282
+fixmin           0.190389
+Pmax             0.117282
+gstar            0.007112
+gain             0.0004445
+extra upper margin 0.000336
+exit=0
+
+RUN Chen-20261214-PulseDirectTypeIII.py
+rho 0.89
+ b=0.000000 all   D=0.474619 amin=0.343366 smin=0.21603 smax=0.21605 either=0.25859
+ b=0.306000 split D=0.474619 amin=0.343366 smin=0.21603 smax=0.21605 either=-0.04741
+ b=0.306000 all   D=0.469718 amin=0.321551 smin=0.16370 smax=0.29619 either=0.00002
+ b=0.323540 all   D=0.462837 amin=0.323620 smin=0.13928 smax=0.31063 either=0.00002
+rho 0.885
+ b=0.000000 all   D=0.472119 amin=0.340866 smin=0.21603 smax=0.21605 either=0.25609
+ b=0.306000 split D=0.472119 amin=0.340866 smin=0.21603 smax=0.21605 either=-0.04991
+ b=0.306000 all   D=0.466732 amin=0.318357 smin=0.16071 smax=0.29974 either=0.00002
+ b=0.323540 all   D=0.458253 amin=0.323620 smin=0.13469 smax=0.30938 either=0.00002
+rho 0.88
+ b=0.000000 all   D=0.469567 amin=0.338447 smin=0.21594 smax=0.21596 either=0.25363
+ b=0.306000 split D=0.469567 amin=0.338447 smin=0.21594 smax=0.21596 either=-0.05237
+ b=0.306000 all   D=0.463746 amin=0.315162 smin=0.15773 smax=0.30328 either=0.00002
+ b=0.323540 all   D=0.453670 amin=0.323620 smin=0.13011 smax=0.30813 either=0.00002
+rho 0.875
+ b=0.000000 all   D=0.466842 amin=0.336297 smin=0.21556 smax=0.21558 either=0.25128
+ b=0.306000 split D=0.466842 amin=0.336297 smin=0.21556 smax=0.21558 either=-0.05472
+ b=0.306000 all   D=0.460813 amin=0.312181 smin=0.15527 smax=0.30602 either=0.00002
+ b=0.323540 all   D=0.449087 amin=0.323620 smin=0.12553 smax=0.30688 either=0.00002
+rho 0.87
+ b=0.000000 all   D=0.464117 amin=0.334147 smin=0.21519 smax=0.21521 either=0.24893
+ b=0.306000 split D=0.464117 amin=0.334147 smin=0.21519 smax=0.21521 either=-0.05707
+ b=0.306000 all   D=0.458063 amin=0.309931 smin=0.15465 smax=0.30602 either=0.00002
+ b=0.323540 all   D=0.444503 amin=0.323620 smin=0.12094 smax=0.30563 either=0.00002
+rho 0.865
+ b=0.000000 all   D=0.461392 amin=0.331997 smin=0.21481 smax=0.21483 either=0.24658
+ b=0.306000 split D=0.461392 amin=0.331997 smin=0.21481 smax=0.21483 either=-0.05942
+ b=0.306000 all   D=0.455313 amin=0.307681 smin=0.15402 smax=0.30602 either=0.00002
+ b=0.323540 all   D=0.439920 amin=0.323620 smin=0.11636 smax=0.30438 either=0.00002
+rho 0.86
+ b=0.000000 all   D=0.458667 amin=0.329847 smin=0.21444 smax=0.21446 either=0.24423
+ b=0.306000 split D=0.458667 amin=0.329847 smin=0.21444 smax=0.21446 either=-0.06177
+ b=0.306000 all   D=0.451913 amin=0.306080 smin=0.15177 smax=0.30602 either=0.00002
+ b=0.323540 all   D=0.435337 amin=0.323620 smin=0.11178 smax=0.30313 either=0.00002
+rho 0.85
+ b=0.000000 all   D=0.452460 amin=0.322520 smin=0.20612 smax=0.22506 either=0.24634
+ b=0.306000 split D=0.452460 amin=0.322520 smin=0.20612 smax=0.22506 either=-0.05966
+ b=0.306000 all   D=0.441913 amin=0.306080 smin=0.13927 smax=0.30602 either=0.00002
+ b=0.323540 all   D=0.426170 amin=0.323620 smin=0.10261 smax=0.30063 either=0.00002
+rho 0.84
+ b=0.000000 all   D=0.445670 amin=0.314310 smin=0.19414 smax=0.24006 either=0.25153
+ b=0.306000 split D=0.445670 amin=0.314310 smin=0.19414 smax=0.24006 either=-0.05447
+ b=0.306000 all   D=0.431913 amin=0.306080 smin=0.12677 smax=0.30602 either=0.00002
+ b=0.323540 all   D=0.420000 amin=0.323620 smin=0.10543 smax=0.28914 either=-0.00897
+rho 0.83
+ b=0.000000 all   D=0.437813 amin=0.307167 smin=0.17950 smax=0.25506 either=0.25831
+ b=0.306000 split D=0.437813 amin=0.307167 smin=0.17950 smax=0.25506 either=-0.04769
+ b=0.306000 all   D=0.422453 amin=0.306080 smin=0.11643 smax=0.30440 either=0.00002
+ b=0.323540 all   D=0.415000 amin=0.323620 smin=0.11293 smax=0.27414 either=-0.02147
+rho 0.817
+ b=0.000000 all   D=0.427599 amin=0.297881 smin=0.16047 smax=0.27456 either=0.27456
+ b=0.306000 split D=0.419400 amin=0.306080 smin=0.13997 smax=0.27456 either=-0.02657
+ b=0.306000 all   D=0.410537 amin=0.306080 smin=0.10452 smax=0.30115 either=0.00002
+ b=0.323540 all   D=0.408500 amin=0.323620 smin=0.12268 smax=0.25464 either=-0.03772
+exit=0
+
+RUN Chen-20261214-PulseDirectVoronoi.py
+H,D 865000 465600
+Old base adequate {3: 40, 13: 4, 1: 38, 11: 39, 14: 1, 12: 28, 10: 116, 8: 68}
+Old branch among final {('base', 3): 40, ('base', 13): 3, ('pair', 0): 39, ('pair', 1): 5, ('base', 8): 19}
+Reflection 373524 427055 {-1: 106, 4: 9, 6: 39, 1: 77, 2: 56, 0: 47}
+Direct {'high': 173368, 'move': 33322, 'split': 128728, 'low': 2560}
+Minimum margins in millionths
+low layer absolute 190 190.0
+old candidates 200/3 66.66666666666667
+old pair 440 440.0
+Buchstab residual 294958/3 98319.33333333333
+first factor 329470/3 109823.33333333333
+theta branch 1640425/16 102526.5625
+2E reflection 145196 145196.0
+V2 reflection 824 824.0
+residual sieve 35430 35430.0
+mode 1 102480 102480.0
+mode 0 transition 166260 166260.0
+2 E below b 300020 300020.0
+mode 2 to 0 1100 1100.0
+mode 2 188 188.0
+type I 1003 1003.0
+triple width 23 23.0
+X space 55 55.0
+mode 0 188 188.0
+exit=0
+
+RUN Chen-20261214-PulseReflection.py
+817000 358600 150560 520
+898000 439600 231560 520
+1000000 541600 333560 520
+16 patterns {'Z=0': 3, 'shared': 3720, 'degenerate': 293, 'fixed': 1181, 'moving': 1825}
+exit=0
+
+RUN Chen-20261214-PulseReflectionAudit.py
+K3 7668
+K6 / L1 (220, 130)
+T5 495
+T8 zero twist 2116
+exit=0
+
+RUN Chen-20261214-PulseReflectionMix.py
+k 4 s 3569/10000 upper [Fraction(23, 1000), Fraction(361, 8500), Fraction(8669, 42500), Fraction(399, 2500)] E-d [Fraction(-57, 1000), Fraction(-319, 8500), Fraction(-25997, 170000), Fraction(-1973, 10000)] e 0.10198823529411764
+k 5 s 1457/4000 upper [Fraction(23, 1000), Fraction(361, 8500), Fraction(1387, 6800), Fraction(189, 1000)] E-d [Fraction(-57, 1000), Fraction(-319, 8500), Fraction(-10899, 68000), Fraction(-701, 4000)] e 0.10198529411764706
+k 6 s 46/125 upper [Fraction(23, 1000), Fraction(361, 8500), Fraction(669, 3400), Fraction(51, 250)] E-d [Fraction(-57, 1000), Fraction(-319, 8500), Fraction(-2911, 17000), Fraction(-41, 250)] e 0.102
+all cells = 132686 active cells by number and boundary = [((3, False), 379), ((3, True), 175), ((4, False), 14), ((4, True), 4), ((5, False), 611), ((5, True), 152), ((6, False), 5683), ((6, True), 870), ((7, False), 15942), ((7, True), 1672), ((8, False), 11405), ((8, True), 600), ((9, False), 2486), ((9, True), 44), ((10, False), 600), ((10, True), 38), ((11, False), 626), ((11, True), 25), ((12, False), 583), ((12, True), 22), ((13, False), 432), ((13, True), 3), ((14, False), 195), ((15, False), 45), ((16, False), 7)]
+interior positives = 39008 boundary positives = 3605
+max positive index = 45 boundary maximum = 43
+exit=0
+
+RUN check_chen_pulse.py
+local exponent and determinant tests 2452410
+four rational frequencies 25000
+signed corner and diagonal identities 495
+exit=0
+
+RUN Chen-20261214-PulseCeiling.py
+caps 1409/3200 317/800 units 100000000000000
+three-axis mass >= 53175023382391 loss >= 438551360034457
+441000 best possible gain <= 405549261140614 net <= -33002098893843
+450000 best possible gain <= 433111344674795 net <= -5440015359662
+452000 best possible gain <= 438538982078009 net <= -12377956448
+453000 best possible gain <= 441159822841039 net <= 2608462806582
+460000 best possible gain <= 457814574276292 net <= 19263214241835
+exit=0

@@ -4,6 +4,40 @@
 
 每个模块名均有前缀 `ShortIntervalChen`，下表省略该前缀。示例名称按源文件提取，包含局部辅助声明，使用时注意命名空间和可见性。
 
+## v1.2.0 新增工具（27）
+
+[本轮综述](PULSE.zh.md) · [技术说明](README.technical.md) · [编译记录](verification/pulse.txt)
+
+| 源码 | 部分声明 |
+|---|---|
+| [HourPairsScale](lean/ShortIntervalChenHourPairsScale.lean) | `local_count` · `global_count` · `low_point` · `low_moment` |
+| [PulseAugment](lean/ShortIntervalChenPulseAugment.lean) | `wt` · `other` · `release` · `move` |
+| [PulseCeiling](lean/ShortIntervalChenPulseCeiling.lean) | `direct` · `reflected` · `legacy` · `price` |
+| [PulseCut](lean/ShortIntervalChenPulseCut.lean) | `cut` · `fit_three` · `shrink` |
+| [PulseFold](lean/ShortIntervalChenPulseFold.lean) | `supported` · `multiples` · `pair` · `factors` |
+| [PulseHBcover](lean/ShortIntervalChenPulseHBcover.lean) | `mode1` · `released` · `twice` · `spectralRange` |
+| [PulseHecke](lean/ShortIntervalChenPulseHecke.lean) | `grouped` · `productBound` · `cost` · `sparse` |
+| [PulseMeanBridge](lean/ShortIntervalChenPulseMeanBridge.lean) | `rows` · `mean_of_rows` · `mean_183` · `mean_200` |
+| [PulsePack](lean/ShortIntervalChenPulsePack.lean) | `zone` · `bound` · `reach` · `pack` |
+| [PulsePhase](lean/ShortIntervalChenPulsePhase.lean) | `pole` · `split` · `combine` |
+| [PulsePrimitive](lean/ShortIntervalChenPulsePrimitive.lean) | `period_bound` · `complete` · `four` |
+| [PulseRatio](lean/ShortIntervalChenPulseRatio.lean) | `one` · `all` · `cancellation` · `period` |
+| [PulseReflectionDual](lean/ShortIntervalChenPulseReflectionDual.lean) | `low_reflect` · `low_direct` · `absorb` · `example_reflection` |
+| [PulseReflectionHB](lean/ShortIntervalChenPulseReflectionHB.lean) | `sixth` · `first` · `zeroth` · `select_price` |
+| [PulseReflectionKuz](lean/ShortIntervalChenPulseReflectionKuz.lean) | `compare` · `saved` · `balanced` · `comparison` |
+| [PulseReflectionLift](lean/ShortIntervalChenPulseReflectionLift.lean) | `common` · `shift` · `simultaneous` · `difference` |
+| [PulseReflectionLocal](lean/ShortIntervalChenPulseReflectionLocal.lean) | `linear` · `centered` · `ramanujan` · `shared` |
+| [PulseReflectionMix](lean/ShortIntervalChenPulseReflectionMix.lean) | `cap` · `selected` · `checked` · `mix_count` |
+| [PulseReflectionScale](lean/ShortIntervalChenPulseReflectionScale.lean) | `two` · `balanced` · `unbalanced` · `obstruction` |
+| [PulseReflectionSplit](lean/ShortIntervalChenPulseReflectionSplit.lean) | `one_full` · `both_full` · `price_upper` · `uniform_barrier` |
+| [PulseReflectionTriple](lean/ShortIntervalChenPulseReflectionTriple.lean) | `sufficient` · `width` · `three` · `at_target` |
+| [PulseReflectionWindow](lean/ShortIntervalChenPulseReflectionWindow.lean) | `triple` · `discard` · `short_prefix` · `duplicate` |
+| [PulseSelect](lean/ShortIntervalChenPulseSelect.lean) | `envelope` · `pick` |
+| [PulseShear](lean/ShortIntervalChenPulseShear.lean) | `tau_pos` · `extend_prod` · `diminishing` · `fourth` |
+| [PulseSieve](lean/ShortIntervalChenPulseSieve.lean) | `cap_nonneg` · `multiplicity` · `collect` · `inflated` |
+| [PulseSupply](lean/ShortIntervalChenPulseSupply.lean) | `dense` · `fill` · `larger` |
+| [PulseTransfer](lean/ShortIntervalChenPulseTransfer.lean) | `transfer` |
+
 ## v1.1.0 新增工具（35）
 
 | 源码 | 部分声明 |

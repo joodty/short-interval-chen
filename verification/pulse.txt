@@ -1,0 +1,233 @@
+Lean 4.36.0 | joodty/short-interval-chen v1.2.0 | 2026-12-14
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Isolated compilation of 27 new public modules and 3 previously published dependencies.
+Command per file (relative paths): lean -j 1 -R lean -o <output>/<module>.olean lean/<module>.lean
+Exit status and #print axioms output only. No claim about the full conjecture.
+
+ShortIntervalChenHourPairsScale
+SHA256 c3a304db8cf0e8d711ddaa49b4f12179bb7ecbc3f898a91647495745c8ef3676
+'ChenHour.PairsScale.origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenHour.PairsScale.moving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenHour.PairsScale.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenHour.PairsScale.short650' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenHour.PairsScale.local_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenHour.PairsScale.global_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenHour.PairsScale.low_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenAsterWindow
+SHA256 176eeb9778533f71da43f6a2a1b2d3d57647b49cb1efb5f31f102ecfcfc3e518
+'ChenAster.Window.all_divisors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Window.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Window.exists_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Window.origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Window.moving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Window.counterexample_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Window.marker_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenAsterPeel
+SHA256 0d1bd8880c5937dd969730154b3dd4227f307a15f2f38d7d2581312e911609dc
+'ChenAster.Peel.subset_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Peel.peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenPulseSupply
+SHA256 ff3423d281e09fa8b89d763e45a557f95b3d2fb835647938322068c2c043e211
+'ChenPulse.Supply.fill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.Supply.larger' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenPulseAugment
+SHA256 1401c78ee7e1f7eebba2f6ab158e58bf6bc989c23d7dd35f2eae4ec9ef02e4a2
+'ChenPulse.Supply.release' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.Supply.move' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenPulseCeiling
+SHA256 33aa3e88fd0e6f7bb894945b196a9017bd220f99e93576c9ff8732410cfdd635
+'ChenPulse.Ceiling.relaxed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.Ceiling.direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.Ceiling.reflected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.Ceiling.legacy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.Ceiling.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenPulseShear
+SHA256 6c240e9721782908c59d9d5ad00234635d66ce7bedb808e7c233fd2a49b15f1c
+'ChenNovaRect.tau_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.diminishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenPulseCut
+SHA256 501eb0d062ee3c0dd11f6f2860ced8d73dcb50d75f4d11cf8827f29ad9780a92
+'ChenPulse.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.fit_three' depends on axioms: [propext]
+exit=0
+
+ShortIntervalChenPulseSieve
+SHA256 a911dc14a9006a279eb2ba6dd8c9505811e5b725aa2a1ae11d113b0e01d16a30
+'ChenPulse.Spectral.multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.Spectral.inflated' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenPulseHecke
+SHA256 30026aeea6eac3e5ff4d25b4895b56231f9c94e238bcb8dd20c64e0dea2ca37e
+'ChenPulse.Spectral.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenPulseFold
+SHA256 d4282f346e4153979ffd7acd011fadf35d6502407a5e7f5a9a0f8e7fa6923125
+'ChenPulse.Spectral.factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenPulseReflectionTriple
+SHA256 0a66964eee9fc66332696191d9f68a5520a0c256a3e737edd53dfa44d293c489
+'ChenPulse.ReflectionTriple.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.ReflectionTriple.width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.ReflectionTriple.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.ReflectionTriple.at_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenPulseReflectionDual
+SHA256 39d4ac48e9fdc3408a13dd343949fc4c35d9db8995ce3c21549da0a6eaf06e32
+'ChenPulse.ReflectionDual.high_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.ReflectionDual.high_direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.ReflectionDual.low_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.ReflectionDual.low_direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.ReflectionDual.absorb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.ReflectionDual.example_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenPulseHBcover
+SHA256 5d448deca57e460c3611f5a49b3d46836779816c701df118a507347373a1d44b
+'ChenPulse.HB.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.HB.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.HB.widthRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.HB.tripleRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.HB.mode6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.HB.mode1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.HB.spectralRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenPulsePack
+SHA256 755ac3955775012cfba4ee70c980e27b6603e38ed02f0bd21e911c6597b3026a
+'ChenPulse.Packing.pack' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenPulsePhase
+SHA256 d75997f0bfde8c2a0059a7139e1b00cfd7280cf78abcaffe177b2998f96e614c
+'ChenPulse.Phase.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenPulseRatio
+SHA256 99ec3d395bd2fffdc7955210133a73a61da8212ddb6e6f096c3e531125bd7bb2
+'ChenPulse.Conductor.cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.Conductor.period' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenPulsePrimitive
+SHA256 110716da13e2c81eccad77a9b05da523720a143f7d20a07e280e549a201d7807
+'ChenPulse.Conductor.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.Conductor.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenPulseReflectionHB
+SHA256 c4b1ba5d44c014a0d716d5284e7fb5711a6157af16bd1392d3c85052fb6c048b
+'ChenPulse.ReflectionHB.select_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.ReflectionHB.actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.ReflectionHB.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.ReflectionHB.triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.ReflectionHB.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.ReflectionHB.sixth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.ReflectionHB.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.ReflectionHB.zeroth' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenPulseReflectionKuz
+SHA256 47a7b3381513b0c27c904bc098d57e468ee8b468bd30fb7aeccb717f6c5ab01e
+'ChenPulse.ReflectionKuz.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.ReflectionKuz.saved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.ReflectionKuz.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.ReflectionKuz.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenPulseReflectionLift
+SHA256 3a7b056eddf67487952d3a5e48d7918bd648c27c29d9046c881c460593b3f954
+'ChenPulse.ReflectionLift.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.ReflectionLift.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenAsterLocal
+SHA256 d3f48702f4d6988d9b81cc444f8b6fb99c55e8623eed9c431f09c39ce5329d05
+'ChenAster.Local.coeff_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Local.phase_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Local.punctured' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Local.coeff_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Local.coeff_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenPulseReflectionLocal
+SHA256 dc36785cc11381ae6f35d4e5bcfc80a262a678cbaf3ae306a0ee174ab3d9d672
+'ChenPulse.ReflectionLocal.shared' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenPulseReflectionMix
+SHA256 d2c0e2642c37f116cb78d523beac73a241bd096f0768f8f15a0a158bf35b04da
+'ChenPulse.Reflection.envelopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.Reflection.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.Reflection.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.Reflection.mix_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenPulseReflectionScale
+SHA256 8134321ffcaf2186f3d9182454d2c887bcb5c51cfba7a36029860ccb144cb703
+'ChenPulse.ReflectionScale.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.ReflectionScale.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.ReflectionScale.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.ReflectionScale.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.ReflectionScale.unbalanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.ReflectionScale.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenPulseReflectionSplit
+SHA256 aabfbf8f2ed737ac45ee057a9c232718a90f7700df53fda8352878463ebb6d5e
+'ChenPulse.ReflectionHB.uniform_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.ReflectionHB.lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.ReflectionHB.ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.ReflectionHB.exceptional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.ReflectionHB.one_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.ReflectionHB.both_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.ReflectionHB.price_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenPulseReflectionWindow
+SHA256 2ec7ab2b8221957d3a487c2ff86a2a254e358f586902b33eb55e34ed3f1383d4
+'ChenPulse.ReflectionWindow.principal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.ReflectionWindow.small_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.ReflectionWindow.small_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.ReflectionWindow.triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.ReflectionWindow.discard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.ReflectionWindow.short_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.ReflectionWindow.duplicate' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenPulseSelect
+SHA256 616662d2ea312fcd809a114f8e66a7fafcf0ea03d1d119da04a79ac778244a9f
+'ChenPulse.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenPulseTransfer
+SHA256 285cfd0864e43387d4e7b3c707339b2342d0c51faf07e98d75ace921a98ea10d
+'ChenPulse.Spectral.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenPulseMeanBridge
+SHA256 15c58121b935b7449f387674ba72852980b7551f8d5566ced1cafdf4b207b226
+'ChenPulse.MeanBridge.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.MeanBridge.mean_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.MeanBridge.mean_183' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenPulse.MeanBridge.mean_200' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

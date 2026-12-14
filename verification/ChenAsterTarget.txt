@@ -1,0 +1,12 @@
+Lean parameters, triple upper at scale 1000000000000000 2380591222469773 2012546054386307
+window, endpoint, sieve, mark, level: 817000 817000 92000 335000 489000
+switch profiles: Counter({'S': 295, 'L': 37, 'low': 2}) 316980 342998
+scale 1000000000000000 direct >= 2565272761345267 debit <= 2553695966423810
+net >= 11576794921457 / 1000000000000000
+exceptional exponent times 10^6: 161000
+window, endpoint, sieve, mark, level: 871250 1000000 92000 342000 493000
+switch profiles: Counter({'S': 288, 'L': 44, 'low': 2}) 371230 401769
+scale 1000000000000000 direct >= 2402768808012612 debit <= 2389849695637538
+net >= 12919112375074 / 1000000000000000
+exceptional exponent times 10^6: 243500
+exit=0

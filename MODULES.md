@@ -4,6 +4,46 @@
 
 每个模块名均有前缀 `ShortIntervalChen`，下表省略该前缀。示例名称按源文件提取，包含局部辅助声明，使用时注意命名空间和可见性。
 
+## v1.1.0 新增工具（35）
+
+| 源码 | 部分声明 |
+|---|---|
+| [Aster915Switch](lean/ShortIntervalChenAster915Switch.lean) | `short` · `long` |
+| [AsterBlockMargins](lean/ShortIntervalChenAsterBlockMargins.lean) | `moving_end` · `origin_three` · `moving_lengths` |
+| [AsterBlocks](lean/ShortIntervalChenAsterBlocks.lean) | `selectPool` · `chooseHigh` · `parts` |
+| [AsterBlocksCover](lean/ShortIntervalChenAsterBlocksCover.lean) | `origin_actual` · `moving_actual` |
+| [AsterBothMoment](lean/ShortIntervalChenAsterBothMoment.lean) | `with_loss` · `combine` · `margins` |
+| [AsterBothPressure](lean/ShortIntervalChenAsterBothPressure.lean) | `collision_energy` · `pressure` · `count` |
+| [AsterConductor](lean/ShortIntervalChenAsterConductor.lean) | `conductor_count` · `conductor_sum` |
+| [AsterCone](lean/ShortIntervalChenAsterCone.lean) | `range_one` · `range_two` · `ceiling` |
+| [AsterCorrelation](lean/ShortIntervalChenAsterCorrelation.lean) | `correlation_energy` · `correlation_sieve` |
+| [AsterDense](lean/ShortIntervalChenAsterDense.lean) | `origin_three` · `dense_small` · `dense_large` |
+| [AsterDirected](lean/ShortIntervalChenAsterDirected.lean) | `directed` |
+| [AsterDual](lean/ShortIntervalChenAsterDual.lean) | `pair` · `small_pair` · `tilt_gap` |
+| [AsterFamilies](lean/ShortIntervalChenAsterFamilies.lean) | `near` · `far` |
+| [AsterFreeSplit](lean/ShortIntervalChenAsterFreeSplit.lean) | `trichotomy` |
+| [AsterGreedy](lean/ShortIntervalChenAsterGreedy.lean) | `divisors` |
+| [AsterHeath](lean/ShortIntervalChenAsterHeath.lean) | `algebra` · `fifth` · `fifth_sum` |
+| [AsterHessian](lean/ShortIntervalChenAsterHessian.lean) | `stationary` · `gain` · `examples` |
+| [AsterKlThree](lean/ShortIntervalChenAsterKlThree.lean) | `seed_corr` · `step_twice` · `center3_corr` |
+| [AsterLadder](lean/ShortIntervalChenAsterLadder.lean) | `reach` · `actual_factor` |
+| [AsterLocal](lean/ShortIntervalChenAsterLocal.lean) | `punctured` · `coeff_units` · `coeff_nonzero` |
+| [AsterMovingFactors](lean/ShortIntervalChenAsterMovingFactors.lean) | `choose_short` · `shift_margin` · `five_cover` |
+| [AsterMovingFour](lean/ShortIntervalChenAsterMovingFour.lean) | `four_cover` · `small_band_four` · `large_band_four` |
+| [AsterMovingPhase](lean/ShortIntervalChenAsterMovingPhase.lean) | `small_band` · `large_band` |
+| [AsterMovingSplit](lean/ShortIntervalChenAsterMovingSplit.lean) | `add_small` · `three_large` · `trichotomy` |
+| [AsterMovingTriple](lean/ShortIntervalChenAsterMovingTriple.lean) | `three_step_3` · `three_cover` · `three_moving` |
+| [AsterPeel](lean/ShortIntervalChenAsterPeel.lean) | `subset_window` · `peel` |
+| [AsterPole](lean/ShortIntervalChenAsterPole.lean) | `small_support` · `constant_of_period` · `survives` |
+| [AsterPrices](lean/ShortIntervalChenAsterPrices.lean) | `triple_bound` · `direct_bound` · `direct_origin` |
+| [AsterPrincipalLog](lean/ShortIntervalChenAsterPrincipalLog.lean) | `lower_log` · `upper_log` · `base_bound` |
+| [AsterRatioCount](lean/ShortIntervalChenAsterRatioCount.lean) | `oriented` · `multiplicity` |
+| [AsterRatioSquare](lean/ShortIntervalChenAsterRatioSquare.lean) | `expansion` · `square` |
+| [AsterTrichotomy](lean/ShortIntervalChenAsterTrichotomy.lean) | `add_small` · `three_large` · `trichotomy` |
+| [AsterTriple](lean/ShortIntervalChenAsterTriple.lean) | `all_type_two` · `all_type_three` · `price_mono` |
+| [AsterUnitary](lean/ShortIntervalChenAsterUnitary.lean) | `unit_orth` · `correlation_step` |
+| [AsterWindow](lean/ShortIntervalChenAsterWindow.lean) | `moving` · `counterexample_family` · `marker_gap` |
+
 ## 四点相关与整除（7）
 
 | 源码 | 部分声明 |

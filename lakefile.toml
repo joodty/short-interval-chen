@@ -1,5 +1,5 @@
 name = "ChenNotes"
-version = "1.0.0"
+version = "1.1.0"
 defaultTargets = ["ChenCore"]
 
 [[require]]
@@ -190,4 +190,45 @@ roots = [
   "ShortIntervalChenThinCost",
   "ShortIntervalChenThinSaving",
   "ShortIntervalChenUnitParseval",
+]
+
+[[lean_lib]]
+name = "ChenAster"
+srcDir = "lean"
+roots = [
+  "ShortIntervalChenAster915Switch",
+  "ShortIntervalChenAsterBlockMargins",
+  "ShortIntervalChenAsterBlocks",
+  "ShortIntervalChenAsterBlocksCover",
+  "ShortIntervalChenAsterBothMoment",
+  "ShortIntervalChenAsterBothPressure",
+  "ShortIntervalChenAsterConductor",
+  "ShortIntervalChenAsterCone",
+  "ShortIntervalChenAsterCorrelation",
+  "ShortIntervalChenAsterDense",
+  "ShortIntervalChenAsterDirected",
+  "ShortIntervalChenAsterDual",
+  "ShortIntervalChenAsterFamilies",
+  "ShortIntervalChenAsterFreeSplit",
+  "ShortIntervalChenAsterGreedy",
+  "ShortIntervalChenAsterHeath",
+  "ShortIntervalChenAsterHessian",
+  "ShortIntervalChenAsterKlThree",
+  "ShortIntervalChenAsterLadder",
+  "ShortIntervalChenAsterLocal",
+  "ShortIntervalChenAsterMovingFactors",
+  "ShortIntervalChenAsterMovingFour",
+  "ShortIntervalChenAsterMovingPhase",
+  "ShortIntervalChenAsterMovingSplit",
+  "ShortIntervalChenAsterMovingTriple",
+  "ShortIntervalChenAsterPeel",
+  "ShortIntervalChenAsterPole",
+  "ShortIntervalChenAsterPrices",
+  "ShortIntervalChenAsterPrincipalLog",
+  "ShortIntervalChenAsterRatioCount",
+  "ShortIntervalChenAsterRatioSquare",
+  "ShortIntervalChenAsterTrichotomy",
+  "ShortIntervalChenAsterTriple",
+  "ShortIntervalChenAsterUnitary",
+  "ShortIntervalChenAsterWindow",
 ]

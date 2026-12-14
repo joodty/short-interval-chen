@@ -1,0 +1,255 @@
+Lean 4.36.0 | joodty/short-interval-chen v1.1.0 | 2026-12-14
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Isolated compilation of one existing dependency and 35 new public modules.
+Command per file (relative paths): lean -j 1 -R lean -o <output>/<module>.olean lean/<module>.lean
+Only exit status and selected #print axioms output are listed. This is not a check of the full conjecture.
+
+ShortIntervalChenNovaVaughan
+'ChenNovaVaughan.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenNovaVaughan.pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenNovaVaughan.alpha_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenNovaVaughan.beta_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenNovaVaughan.beta_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenNovaVaughan.beta_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenNovaVaughan.beta_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenNovaVaughan.unpair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenNovaVaughan.convolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenNovaVaughan.restrict_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenNovaVaughan.typeI_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenNovaVaughan.typeI_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenNovaVaughan.typeII' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenNovaVaughan.decompose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenNovaVaughan.decompose_of_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenAster915Switch
+'ChenAster.NewSwitch.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.NewSwitch.long' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenAsterBothMoment
+'ChenAster.BothMoment.sixth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.BothMoment.with_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.BothMoment.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.BothMoment.margins' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenAsterBothPressure
+'ChenAster.BothPressure.collision_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.BothPressure.pressure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.BothPressure.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenAsterConductor
+'ChenAster.conductor_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.conductor_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenAsterCorrelation
+'ChenAster.correlation_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.correlation_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenAsterDual
+'ChenAster.Dual.weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Dual.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Dual.small_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Dual.tilt_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenAsterFreeSplit
+'ChenAster.FreeSplit.trichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenAsterHeath
+'ChenAster.Heath.power_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Heath.fifth_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Heath.algebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Heath.fifth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Heath.fifth_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenAsterHessian
+'ChenAster.Hessian.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Hessian.stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Hessian.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Hessian.examples' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenAsterLocal
+'ChenAster.Local.coeff_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Local.phase_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Local.punctured' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Local.coeff_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Local.coeff_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenAsterMovingSplit
+'ChenAster.Moving.short_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Moving.thresholds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Moving.add_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Moving.three_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Moving.trichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenAsterPole
+'ChenAster.Pole.small_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Pole.constant_of_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Pole.survives' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenAsterPrices
+'ChenAster.Prices.long_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Prices.short_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Prices.switch_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Prices.switch_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Prices.switch_moving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Prices.direct_moving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Prices.triple_sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Prices.triple_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Prices.direct_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Prices.direct_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenAsterPrincipalLog
+'ChenAster.Principal.lower_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Principal.upper_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Principal.base_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenAsterRatioCount
+'ChenAster.Ratio.oriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Ratio.multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenAsterRatioSquare
+'ChenAster.Ratio.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Ratio.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenAsterTrichotomy
+'ChenAster.Heath.add_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Heath.three_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Heath.trichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenAsterTriple
+'ChenAster.Triple.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Triple.all_type_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Triple.all_type_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Triple.price_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenAsterWindow
+'ChenAster.Window.all_divisors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Window.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Window.exists_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Window.origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Window.moving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Window.counterexample_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Window.marker_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenAsterCone
+'ChenAster.Cone.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Cone.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Cone.range_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Cone.range_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Cone.ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenAsterDirected
+'ChenAster.directed' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenAsterMovingPhase
+'ChenAster.Moving.small_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Moving.large_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenAsterPeel
+'ChenAster.Peel.subset_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Peel.peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenAsterUnitary
+'ChenAster.Local.unit_orth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Local.correlation_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenAsterFamilies
+'ChenAster.Peel.near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Peel.far' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenAsterGreedy
+'ChenAster.Greedy.divisors' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenAsterKlThree
+'ChenAster.Local.seed_corr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Local.step_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Local.center3_corr' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenAsterLadder
+'ChenAster.Ladder.reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Ladder.actual_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenAsterMovingFactors
+'ChenAster.Moving.size_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Moving.choose_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Moving.shift_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Moving.five_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenAsterMovingFour
+'ChenAster.Moving.four_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Moving.four_sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Moving.four_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Moving.small_band_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Moving.large_band_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenAsterBlockMargins
+'ChenAster.Blocks.origin_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Blocks.moving_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Blocks.origin_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Blocks.moving_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Blocks.origin_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Blocks.moving_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Blocks.origin_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Blocks.moving_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenAsterBlocks
+'ChenAster.Blocks.monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Blocks.selectPool' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Blocks.chooseHigh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Blocks.parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenAsterDense
+'ChenAster.Dense.origin_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Dense.moving_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Dense.origin_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Moving.dense_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Moving.dense_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenAsterMovingTriple
+'ChenAster.Moving.three_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Moving.three_sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Moving.three_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Moving.three_step_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Moving.three_step_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Moving.three_step_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Moving.three_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Moving.three_moving' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+ShortIntervalChenAsterBlocksCover
+'ChenAster.Blocks.origin_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenAster.Blocks.moving_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

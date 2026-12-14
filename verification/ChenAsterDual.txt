@@ -1,0 +1,11 @@
+scale, F and f derivative checks: 1000000000000 131283439947 15496276248
+b times core capacity after the tail loss, b times max marginal: 1138161295564 1110684430752
+range, count, worst (gap, lo, hi, gross, dual): (2160, 3600) 24 (1230989175275, 2160, 2220, 62500000000000, 63730989175275)
+range, count, worst (gap, lo, hi, gross, dual): (3600, 6600) 50 (917221057429, 4260, 4320, 31690140845071, 32607361902500)
+range, count, worst (gap, lo, hi, gross, dual): (6600, 7800) 40 (311842598549, 7770, 7800, 17374517374518, 17686359973067)
+range, count, worst (gap, lo, hi, gross, dual): (7800, 8520) 48 (39813825325, 8505, 8520, 15873015873016, 15912829698341)
+range, count, worst (gap, lo, hi, gross, dual): (8520, 10800) 152 (158243316983, 9270, 9285, 14528742509882, 14686985826865)
+range, count, worst (gap, lo, hi, gross, dual): (10800, 14400) 60 (359152095688, 10800, 10860, 12426119170813, 12785271266501)
+range, count, worst (gap, lo, hi, gross, dual): (14400, 25260) 46 (1395533570769, 14400, 14640, 8737468142205, 10133001712974)
+global margin: 39813825325
+exit=0

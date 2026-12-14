@@ -3341,5 +3341,530 @@
       "energy",
       "coefficient_L1"
     ]
+  },
+  "ShortIntervalChenAster915Switch": {
+    "sha256": "2a1bbfe720ef6326ea0fde91b5181be651be520ce1caa76ca27118496a2142eb",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "short",
+      "long"
+    ]
+  },
+  "ShortIntervalChenAsterBlockMargins": {
+    "sha256": "1bebf7c77963b2f51fdfc9f150c90e168a7c614cade08dce57f81b87e98e39ea",
+    "imports": [
+      "ShortIntervalChenAsterMovingFour"
+    ],
+    "declarations": [
+      "step",
+      "origin_step",
+      "origin_middle",
+      "origin_end",
+      "moving_step",
+      "moving_middle",
+      "moving_end",
+      "origin_three",
+      "moving_lengths"
+    ]
+  },
+  "ShortIntervalChenAsterBlocks": {
+    "sha256": "d858c5edc5eaec105de5633266e2c41caba6b96efb81ccd3f9ba7adc1884e31d",
+    "imports": [
+      "ShortIntervalChenAsterGreedy"
+    ],
+    "declarations": [
+      "split",
+      "restrict",
+      "monotone",
+      "pool",
+      "selectPool",
+      "chooseHigh",
+      "parts"
+    ]
+  },
+  "ShortIntervalChenAsterBlocksCover": {
+    "sha256": "ddf581c86c43de5dd9e6576aa27dd13f94fa07c7d613579ab627b958c2b796aa",
+    "imports": [
+      "ShortIntervalChenAsterBlockMargins",
+      "ShortIntervalChenAsterBlocks"
+    ],
+    "declarations": [
+      "choices",
+      "actual",
+      "convertChoices",
+      "origin_choices",
+      "origin_actual",
+      "moving_choices",
+      "moving_actual"
+    ]
+  },
+  "ShortIntervalChenAsterBothMoment": {
+    "sha256": "54c227af38db4595d6d4f09d45822eb392c5d9da5c7cbddf1d7b8697d0365820",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "sixth",
+      "with_loss",
+      "combine",
+      "margins"
+    ]
+  },
+  "ShortIntervalChenAsterBothPressure": {
+    "sha256": "aef47facc485d549bfdd2dad61d5c98cfacdbd9258db646f40a981c487712d6f",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "load",
+      "load_sum",
+      "collision_energy",
+      "pressure",
+      "count"
+    ]
+  },
+  "ShortIntervalChenAsterConductor": {
+    "sha256": "6940282660e8bf3d34cda7c1be8d37210cc77518f74fb61b7c8f1d2d0499d1ad",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "conductor_num",
+      "conductor_box",
+      "conductor_count",
+      "conductor_sum"
+    ]
+  },
+  "ShortIntervalChenAsterCone": {
+    "sha256": "7da56d92a24741dd9aead33f16e26484d32aac2a523fdc7577759af64671aa08",
+    "imports": [
+      "ShortIntervalChenAsterTriple"
+    ],
+    "declarations": [
+      "room",
+      "Region",
+      "phase_one",
+      "phase_two",
+      "two",
+      "three",
+      "range_one",
+      "range_two",
+      "ceiling"
+    ]
+  },
+  "ShortIntervalChenAsterCorrelation": {
+    "sha256": "00f7b13513bdaa90d2a671a6dbc0dbeef1c7f94a2102cbeea888fd90206d078c",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "correlation_expansion",
+      "correlation_energy",
+      "correlation_sieve"
+    ]
+  },
+  "ShortIntervalChenAsterDense": {
+    "sha256": "e0610e94fc9d1bb42f26e90bff3fa44e1fb3b6eb2f7746620ba5a9e850b0c18b",
+    "imports": [
+      "ShortIntervalChenAsterGreedy",
+      "ShortIntervalChenAsterMovingFour"
+    ],
+    "declarations": [
+      "covers",
+      "origin_low",
+      "origin_high",
+      "origin_covers",
+      "moving_low",
+      "moving_high",
+      "moving_covers",
+      "origin_three",
+      "denseLoss",
+      "dense_small",
+      "dense_large"
+    ]
+  },
+  "ShortIntervalChenAsterDirected": {
+    "sha256": "06ca398e8a1a67b6361b358e17751c590eb20836bbc623a35f7fb528c1ab391d",
+    "imports": [
+      "ShortIntervalChenAsterConductor",
+      "ShortIntervalChenAsterCorrelation"
+    ],
+    "declarations": [
+      "directed"
+    ]
+  },
+  "ShortIntervalChenAsterDual": {
+    "sha256": "d9bb8dfa98cd61d9d5157a67bf827231b7a673696a3bd3963c2989db73208691",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "weak",
+      "pair",
+      "small_pair",
+      "tilt",
+      "tilt_gap"
+    ]
+  },
+  "ShortIntervalChenAsterFamilies": {
+    "sha256": "8e35609e0128dfc6fbed11e11ee63d633218324e9e7c28661a5e79925c51c511",
+    "imports": [
+      "ShortIntervalChenAsterPeel"
+    ],
+    "declarations": [
+      "gate",
+      "near",
+      "far"
+    ]
+  },
+  "ShortIntervalChenAsterFreeSplit": {
+    "sha256": "3cfd133d3e475f0add8bddef57c256401da44ed4a1d65ce9a8d9d6325e2947d6",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "large",
+      "small",
+      "σ",
+      "avoids",
+      "add_small",
+      "three_large",
+      "trichotomy"
+    ]
+  },
+  "ShortIntervalChenAsterGreedy": {
+    "sha256": "64780a3150f227dbd3a6a323f97888d0d984451d003991df7869a310c886bc0d",
+    "imports": [
+      "ShortIntervalChenAsterPeel"
+    ],
+    "declarations": [
+      "hit",
+      "heavy",
+      "pick_two",
+      "divisors"
+    ]
+  },
+  "ShortIntervalChenAsterHeath": {
+    "sha256": "1a34cbdae20789cd1fb25c8d03ea414c5eb1cf687169cdb59c8c0e4eaa52fb04",
+    "imports": [
+      "ShortIntervalChenNovaVaughan"
+    ],
+    "declarations": [
+      "V",
+      "B",
+      "B_eq",
+      "power_zero",
+      "fifth_zero",
+      "term",
+      "algebra",
+      "coeff_apply",
+      "fifth",
+      "fifth_sum"
+    ]
+  },
+  "ShortIntervalChenAsterHessian": {
+    "sha256": "2ffa744032e07b9bf3b579f1c2151ac88ded88be9bf18344b578ba10dfa1423f",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "H",
+      "determinant",
+      "regular",
+      "shift",
+      "loss",
+      "Band",
+      "stationary",
+      "gain",
+      "examples"
+    ]
+  },
+  "ShortIntervalChenAsterKlThree": {
+    "sha256": "15e1889d22386f44638a8472c82306fa4d5a56d0b19ce0c347b9f4735af68cbd",
+    "imports": [
+      "ShortIntervalChenAsterUnitary"
+    ],
+    "declarations": [
+      "seed",
+      "center3",
+      "seed_sum",
+      "seed_corr",
+      "step_twice",
+      "center3_corr"
+    ]
+  },
+  "ShortIntervalChenAsterLadder": {
+    "sha256": "d3557e73c62451c0993a42ac07806c670ca8e232f910658c8ff527e28cf0e982",
+    "imports": [
+      "ShortIntervalChenAsterPeel"
+    ],
+    "declarations": [
+      "close",
+      "reach",
+      "Support",
+      "actual_factor"
+    ]
+  },
+  "ShortIntervalChenAsterLocal": {
+    "sha256": "d3f48702f4d6988d9b81cc444f8b6fb99c55e8623eed9c431f09c39ce5329d05",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "mask",
+      "coeff",
+      "kl3",
+      "product_iff",
+      "mean_zero",
+      "coeff_zero",
+      "punctured",
+      "punctured_mul",
+      "phase_hit",
+      "phase_total",
+      "coeff_units",
+      "coeff_nonzero"
+    ]
+  },
+  "ShortIntervalChenAsterMovingFactors": {
+    "sha256": "302c1cafca5fa19b888faa586b5ddc588fc08b7fe9f1726d04383b5e4a08b4c5",
+    "imports": [
+      "ShortIntervalChenAsterCone"
+    ],
+    "declarations": [
+      "Five",
+      "picks",
+      "size_five",
+      "choose_short",
+      "shifts",
+      "shift_margin",
+      "middle_five",
+      "high_five",
+      "five_cover"
+    ]
+  },
+  "ShortIntervalChenAsterMovingFour": {
+    "sha256": "14a3de5c11cbeb2ef91e3f1ad8501d05ddf155015761bf743449131817118c38",
+    "imports": [
+      "ShortIntervalChenAsterCone",
+      "ShortIntervalChenAsterMovingSplit"
+    ],
+    "declarations": [
+      "Four",
+      "once",
+      "four_actual",
+      "four_sample",
+      "four_step_1",
+      "four_step_2",
+      "four_step_3",
+      "four_step_4",
+      "four_step_5",
+      "four_cover",
+      "fourLoss",
+      "small_band_four",
+      "large_band_four"
+    ]
+  },
+  "ShortIntervalChenAsterMovingPhase": {
+    "sha256": "a90dbcfd5c134a6bd6fdc91e3fa9a4756c1801ca6219fcdb80600e6296c2dced",
+    "imports": [
+      "ShortIntervalChenAsterMovingSplit"
+    ],
+    "declarations": [
+      "loss",
+      "small_band",
+      "large_band"
+    ]
+  },
+  "ShortIntervalChenAsterMovingSplit": {
+    "sha256": "ef41481f2986ca21e626c1867887e43d0a5731237bf02fc7e1bc01f1f410dbf4",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "τ",
+      "g",
+      "large",
+      "small",
+      "σ",
+      "avoids",
+      "add_small",
+      "three_large",
+      "trichotomy",
+      "short_weight",
+      "thresholds"
+    ]
+  },
+  "ShortIntervalChenAsterMovingTriple": {
+    "sha256": "f83dcd39f5e55ff52503bf9e692087bf4fb39cea8cf7427e3a12fd045cd73950",
+    "imports": [
+      "ShortIntervalChenAsterMovingFour"
+    ],
+    "declarations": [
+      "Three",
+      "three_actual",
+      "three_sample",
+      "τ₃",
+      "three_threshold",
+      "three_step_1",
+      "three_step_2",
+      "three_step_3",
+      "three_cover",
+      "three_moving"
+    ]
+  },
+  "ShortIntervalChenAsterPeel": {
+    "sha256": "0d1bd8880c5937dd969730154b3dd4227f307a15f2f38d7d2581312e911609dc",
+    "imports": [
+      "ShortIntervalChenAsterWindow"
+    ],
+    "declarations": [
+      "subset_window",
+      "wt",
+      "weigh",
+      "peel"
+    ]
+  },
+  "ShortIntervalChenAsterPole": {
+    "sha256": "fb24476e6e749de37271e8b512d3d1285c8ed6137f76e3caf2d65856e69a5ebe",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "residues",
+      "small_support",
+      "constant_of_period",
+      "survives"
+    ]
+  },
+  "ShortIntervalChenAsterPrices": {
+    "sha256": "31c286f9dc023e3c0ae8d4be4dddc50be473f6388c4510eb5cba45e27befe22b",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "Long",
+      "Short",
+      "Bilinear",
+      "long_bound",
+      "short_bound",
+      "switch_bound",
+      "switch_origin",
+      "switch_moving",
+      "direct_moving",
+      "Triple",
+      "Boxes",
+      "triple_sample",
+      "triple_bound",
+      "direct_bound",
+      "direct_origin"
+    ]
+  },
+  "ShortIntervalChenAsterPrincipalLog": {
+    "sha256": "02632571f099543c6f140e076f304a8eea9e2d9d2e6532aabe031d15aff710ed",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "D",
+      "a",
+      "b",
+      "c",
+      "lower_log",
+      "upper_log",
+      "range_pos",
+      "base_int",
+      "base_bound"
+    ]
+  },
+  "ShortIntervalChenAsterRatioCount": {
+    "sha256": "a23c22701e40ce582427195256831aeeeb411c7977d94eb9461428341c5c3d27",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "gap",
+      "oriented",
+      "multiplicity"
+    ]
+  },
+  "ShortIntervalChenAsterRatioSquare": {
+    "sha256": "5a65c393dd03226448bdf8d9a97020a172012e7cdfa466345256ff179ffb9398",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "expansion",
+      "square"
+    ]
+  },
+  "ShortIntervalChenAsterTrichotomy": {
+    "sha256": "155c0c2d15dca5d04bf0cbba25c56ffcf49d713951fe0081a9b99880d3b94515",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "τ",
+      "large",
+      "small",
+      "σ",
+      "avoids",
+      "add_small",
+      "three_large",
+      "trichotomy"
+    ]
+  },
+  "ShortIntervalChenAsterTriple": {
+    "sha256": "cb26c98c26cab90e0294225a50ddb2eade5fb33f7e5dcd31ce0697c9564d82d0",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "Band",
+      "size",
+      "price",
+      "passes",
+      "price_mono",
+      "middle",
+      "balanced",
+      "all_type_two",
+      "all_type_three"
+    ]
+  },
+  "ShortIntervalChenAsterUnitary": {
+    "sha256": "21a4329f5a0c4e919a877c0d0484c7558dc6e1910b16a478906e55280e1042d2",
+    "imports": [
+      "ShortIntervalChenAsterLocal"
+    ],
+    "declarations": [
+      "corr",
+      "step",
+      "unit_orth",
+      "step_eq",
+      "divide_sum",
+      "step_zero",
+      "correlation_step"
+    ]
+  },
+  "ShortIntervalChenAsterWindow": {
+    "sha256": "176eeb9778533f71da43f6a2a1b2d3d57647b49cb1efb5f31f102ecfcfc3e518",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      "cost",
+      "feasible",
+      "cost_down",
+      "all_divisors",
+      "crossing",
+      "criterion",
+      "exists_factor",
+      "balanced",
+      "origin",
+      "moving",
+      "counterexample_family",
+      "marker_gap"
+    ]
   }
 }

@@ -2,7 +2,7 @@
 
 本仓库发布可独立于研究台任务使用的工具。原项目中涉及任务专用声明、专用分析输入和未验收证明的文件留在原环境。这里没有任务提交文件、认领资料、编译二进制或上游仓库的副本。
 
-**English.** Use Lean 4.36.0 with the Mathlib revision below. The default target is the seven-module core. The archive is optional. These tools do not reproduce the entire project-specific reduction or establish the final lower bound.
+**English.** Use Lean 4.36.0 with the Mathlib revision below. The default target is the seven-module core. The new 35-module supplement builds with lake build ChenAster. The archive is optional. These tools do not reproduce the entire project-specific reduction or establish the final lower bound.
 
 ## 环境
 
@@ -15,13 +15,45 @@
 ```sh
 git clone https://github.com/joodty/short-interval-chen.git
 cd short-interval-chen
-git checkout v1.0.0
+git checkout v1.1.0
 lake env lean --version
 lake exe cache get
 lake build ChenCore
 ```
 
 要直接检查一个只导入 Mathlib 的文件，可运行 `lake env lean lean/ShortIntervalChenPrismMinor.lean`。可选的 `lake build ChenArchive` 涉及较多求积表和有限计算。保持现有锁文件即可，无需更新依赖。
+
+## v1.1.0 的复核范围
+
+新增 35 个模块。可用 `lake build ChenAster` 编译这一组，默认的 ChenCore 目标不变。版本检查使用固定的编译器、Mathlib 及其依赖，另建空的输出目录，依次编译复用的 NovaVaughan 与本次 35 个模块。见[退出码与公理摘录](verification/aster.txt)。未对整个旧版辅助库重新构建。
+
+- [BothPressure](lean/ShortIntervalChenAsterBothPressure.lean) 统计剩余类重合的影响。[BothMoment](lean/ShortIntervalChenAsterBothMoment.lean) 将三项范数输入合并成目标个数的上界。
+- [Prices](lean/ShortIntervalChenAsterPrices.lean) 检查给定费用的必要约束。[Dual](lean/ShortIntervalChenAsterDual.lean) 给出有限弱对偶和连续论证用到的几个不等式。
+- [RatioCount](lean/ShortIntervalChenAsterRatioCount.lean)、[RatioSquare](lean/ShortIntervalChenAsterRatioSquare.lean) 处理按比例分组时的有限计数和平方估计。
+
+原环境有 93 个本轮模块。本次选取其中可脱离任务环境使用的 35 个。笔记中的“项目模块”是未附带的研究环境引用。这里不含任务证明、认领信息、上游项目副本或编译二进制。公开文件不会单独导出原题，也不验证所有纸面解析估计。
+
+### 数值复算
+
+Python 3.10 或更新版本，只使用标准库。以下命令均在仓库根目录执行，保留断言。五个程序共享 [ChenAster9145.py](certificates/ChenAster9145.py) 的有向取整工具。
+
+~~~sh
+python -B certificates/ChenAster9145.py
+python -B certificates/ChenAsterTarget.py
+python -B certificates/ChenAsterBoth.py
+python -B certificates/ChenAsterRelay.py
+python -B certificates/ChenAsterDual.py
+~~~
+
+| 程序及结果 | 检查内容 |
+|---|---|
+| [9145](certificates/ChenAster9145.py) · [输出](verification/ChenAster9145.txt) | 完整短边方案的 334 档筛层、积分与净主项 |
+| [Target](certificates/ChenAsterTarget.py) · [输出](verification/ChenAsterTarget.txt) | 单侧例外方案的层与积分 |
+| [Both](certificates/ChenAsterBoth.py) · [输出](verification/ChenAsterBoth.txt) | 双侧例外方案的两组常数 |
+| [Relay](certificates/ChenAsterRelay.py) · [输出](verification/ChenAsterRelay.txt) | 严格消去四素因子扣款后的三素数积分 |
+| [Dual](certificates/ChenAsterDual.py) · [输出](verification/ChenAsterDual.txt) | 非负标记模型的区间证书与小筛限常数 |
+
+这些程序检查有限不等式。要得到例外数或逐目标下界，还需各研究稿中列出的分布估计。
 
 ## 核心模块
 
@@ -48,7 +80,7 @@ import ShortIntervalChenPrismTools
 #print axioms ChenPrism.minor_lt
 ```
 
-## 本次发布的复核层次
+## v1.0 的复核层次
 
 1. **核心七个文件**在整理并加入署名后单独调用固定版 `lean -j 1` 检查，使用 Mathlib 及其依赖缓存和独立的输出目录。每个模块均退出成功。所打印的公理仅有 `propext`、`Classical.choice`、`Quot.sound` 或其子集。见[摘录](verification/core.txt)。
 2. **辅助 166 个文件**按原研究环境中成功的编译记录、导入闭包和来源注释筛选，发布版加入 MIT 文件头、统一换行并整理了求积表的生成器注释。没有从干净的 GitHub 克隆对全部辅助库重新执行构建。`modules.json` 记录发布文本的 SHA-256、直接导入与声明名称，名称为文本提取，不能替代 Lean 类型检查。

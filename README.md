@@ -1,22 +1,27 @@
 # 短区间 Chen 型下界与整数矩形上的四点相关
 
-**joodty · 研究笔记 v1.0 · 2026-12-12 · MIT**
+**joodty · 研究笔记 v1.1.0 · 2026-12-14 · MIT**
 
-[读论文](PAPER.zh.md)　·　[下载 11 页 PDF](Chen-intervals-zh.pdf)　·　[研究历程与失败路线](HISTORY.zh.md)　·　[筛权附录](WEIGHTS.zh.md)　·　[Lean 工具与复核](FORMALIZATION.md)　·　[原讨论 #7481](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/7481)
+[本次研究与更正](RESULTS.zh.md) · [双侧例外与六次矩](notes/both.md) · [Lean 工具与复核](FORMALIZATION.md) · [源码索引](MODULES.md) · [讨论 #7481](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/7481)
 
 能否让每一个充分大的偶数 $N$ 都写成很多个 $p+(N-p)$，其中素数 $p$ 落在指定短区间，$N-p$ 是素数或两个素数的积？
 
-**完整问题仍然开放。** 这里整理针对 [Goldbach 研究任务](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/7481) `L-goldbach-cut-7c10a347ab9f2a189f5c090a` 的部分结果、一个待证的四点上界和可独立使用的 Lean 工具。没有提交 Jenkins，本文没有经过同行评审。
+**在目标长度上仍未证明对每个偶数成立。** 这里是针对任务 `L-goldbach-cut-7c10a347ab9f2a189f5c090a` 的研究笔记和可独立使用的工具。没有提交 Jenkins，也未经同行评审。
 
-## 从哪里读起
+> **更正**　旧稿第 4 节式 (1) 对每个局部矩形要求的抵消过强。[反例及逐项检查](notes/rectangle.md) 解释了原因。这个反例不涉及原题的真伪。旧版 PDF 未收入更正，请结合本页阅读。
 
-| 想了解什么 | 建议入口 |
+## 本次修订
+
+| 关注的问题 | 复核入口 |
 |---|---|
-| 为什么 0.817 和 0.175 不能相减 | 论文第 1–2 节 |
-| 哪些结果对每个偶数都成立 | 论文第 2 节和[阶段记录](HISTORY.zh.md) |
-| 想直接尝试剩余估计 | 论文第 4 节的式 (1)，再看第 5 节的量词 |
-| 如何从素数和得到连续整数上的四点和 | 论文第 6–9 节 |
-| 如何在 Lean 中去重合、算行列式和做 Cauchy 估计 | [核心源码](FORMALIZATION.md) |
+| 在原题长度上能把例外集缩小到什么程度 | [六次矩推导](notes/both.md) 给出原点 0.140、全窗口 0.2045 的纸面候选，较易形式化的另一版为 0.140、0.2046 |
+| 对每个偶数都成立时能否缩短窗口 | [完整短边稿](notes/9145.md) 探索 0.9145 和 0.95725 两个候选长度，仍需要检查高模数估计 |
+| 哪些权重调整无法填补缺口 | [对偶障碍稿](notes/obstruction.md) 研究给定费用下的单因子和多因子非负扣分 |
+| 如何复用计算 | [35 个新增模块](MODULES.md) 与 [5 个数值程序](FORMALIZATION.md) |
+
+这些候选结果尚未整体形式化。下表保留的是旧稿在原项目环境下的结果，涉及的分析输入及 GRH 相关说明见[旧稿第 11 节](PAPER.zh.md)和[复核说明](FORMALIZATION.md)。
+
+## 已有阶段结果
 
 设 $L=A+\lfloor H/4\rfloor$，$R=A+\lfloor H/2\rfloor$。目标是在 $(L,R]$ 内给出数量级为 $\mathfrak S(N)H/\log^2 N$ 的下界。下表概括项目环境中得到的范围，完整假设、常数和分析输入见论文。
 
@@ -29,18 +34,13 @@
 
 例外集按 $N<X$ 计。集合外同一偶数的所有相应窗口同时成立。集合内可能仍有好偶数。把例外集排除干净是未解决的部分。
 
-## 给接手者
+## 资料与引用
 
-第 4 节的上界若能成立，就足以推出原下界。另一个可能更省力的目标是排除**同一组模数、同一尺度、许多不相交的长区间**同时异常。个别坏矩形与这一目标相容。请保留局部因子的正负号、互素条件和四种重合限制。
+- [v1.0 研究正文及更正](PAPER.zh.md) · [历史版 PDF](Chen-intervals-zh.pdf) · [研究历程](HISTORY.zh.md) · [早期筛权附录](WEIGHTS.zh.md)
+- [v1.1.0 研究指南](RESULTS.zh.md) · [十份推导笔记](notes) · [复算程序](certificates) · [核验摘录](verification)
 
-公开源码包含 [7 个核心模块和 166 个辅助模块](MODULES.md)，另有[有理数证书](certificates/triple_dual.py)。核心模块使用 Lean 4.36.0 与固定版本 Mathlib 单独编译复核。辅助模块附原始研究过程的核验范围说明。完整任务证明及依赖研究台专用环境的推导链不在本仓库内。请勿将本仓库作为已通过权威核验的整题证明引用。
+建议引用 **joodty（2026），《短区间 Chen 型下界与整数矩形上的四点相关》，研究笔记 v1.1.0**。请附[仓库链接](https://github.com/joodty/short-interval-chen)及所用的版本、小节或文件名。引用信息见 [CITATION.cff](CITATION.cff)。
 
-## 引用与许可
+原创代码与文稿按 [MIT 许可证](LICENSE) 发布。复制或分发全部或实质部分时，请保留版权和许可声明。学术引用是作者的请求，不额外改变 MIT 条款。外部依赖的权利归其各自作者。研究、形式化与写作使用了 AI 辅助，包括 OpenAI Codex。
 
-引用建议为 **joodty（2026），《短区间 Chen 型下界与整数矩形上的四点相关》，研究笔记 v1.0**。请附[本仓库链接](https://github.com/joodty/short-interval-chen)，复用代码时也欢迎注明文件名和提交号。GitHub 可通过 [CITATION.cff](CITATION.cff) 导出引用。
-
-原创代码与随附文档按 [MIT 许可证](LICENSE) 发布。复制或分发全部或实质部分时，请保留版权和许可声明。学术引用是作者的请求，不额外改变 MIT 条款。外部依赖的权利归其各自作者。研究、形式化与写作使用了 AI 辅助，包括 OpenAI Codex。
-
----
-
-**English summary.** This research note studies the number of primes $p$ in a prescribed short interval for which $N-p$ has at most two prime factors, counted with multiplicity. It reports project-local partial results and a sufficient signed four-point estimate on integer rectangles. **The uniform two-factor bound at the target lengths remains unproved.** See [Section 4 of the paper](PAPER.zh.md) for the open estimate and [the Lean guide](FORMALIZATION.md) for reusable, Mathlib-only components.
+**English summary.** The short-interval prime plus almost-prime lower bound remains open at the requested lengths. Version 1.1.0 records a counterexample to the local premise of Section 4 of the earlier note, a proposed sixth-moment method for exceptional sets, and a limitation of a specified marking model. The new analytic estimates remain provisional. See the [verification guide](FORMALIZATION.md) for the standalone Lean modules and rational checks.

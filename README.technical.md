@@ -10,6 +10,12 @@
 
 **English search terms**　Short-interval Chen theorem, Goldbach, prime plus $P_2$, Rosser weights, switching principle, exceptional sets, signed Ramanujan sums, four-corner correlations, Fejér weights, Kuznetsov formula, Voronoi summation, Type III estimates, Lean 4, Mathlib.
 
+## 2026-12-15 · 固定大素因子后，合并全部小素因子
+
+[projection (5)](notes/attack/projection.md) 直接处理原素数上的整组和。在项目低模分布与一维 Rosser 均值界下，先按 $v_{\ge N^b}=s$ 投影，再用共同的粗糙数指示合并支撑倍数，对误差用两筛联合上界。$s=1,b=.060$ 时覆盖 $L<v\le D$ 内全部这样的 $v$，近、远两端的绝对总偏差分别小于 $.000502B,.00199B$。这一行与其他截点的结果重叠。第 6 节另给一组可以和前一天式 (8) 相加的变截点划分。
+
+[wall23](notes/attack/wall23.md) 说明两种旧的幂节省判据在窄盒上失效。该盒单独的无符号费用见 [projection 第 7 节](notes/attack/projection.md)。这批纸面推导不依赖本仓库新提出的谱矩估计。原题的逐偶数下界仍然开放。
+
 ## 2026-12-15 · 共同截点下的合并公式与四素数层
 
 从 [blocks (10)](notes/attack/blocks.md) 开始复核。先按 [direct](notes/attack/direct.md)、[extra](notes/attack/extra.md) 和 [parity](notes/attack/parity.md) 在原素数和上删除符合支撑条件的整族模数。在其余模数上，沿 Dirichlet 卷积代数中的分段线性路径展开 $\log_*U$。二列项、三列项的联合截断分别保留 $e\le ZY$ 和 $e\le Y$。有限恒等式包含等值的因子，逐点消去最大三颗素因子之外的余积 $t\le Y$。

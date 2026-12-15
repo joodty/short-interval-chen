@@ -269,3 +269,25 @@ Narrow pairs 499800 500200 inner three-coordinate volume 1/15625000000000
 balance: total, feasible, filled, m=D^2 Z, repeated, p=Z, upper, lower, overshoot 128428 86601 52811 153 39841 13483 6832 6832 39037
 split: k, tuples, checks, with 1, gcd(a,b)>1 3 1471 10723 7693 4050
 split: k, tuples, checks, with 1, gcd(a,b)>1 4 3575 28483 26543 11766
+
+=== wall23_check.py ===
+range 469982 470028
+T3 width at most -21874
+T3 width at most -191124
+near: twice W2 lower bound 61116 minus four times imbalance
+far: 2E-b lower bound 30554 minus three times imbalance
+half, maximum imbalance, exclusions 408500 0 [29, 4760, 100, 10] min remaining twice W2 143562
+half, maximum imbalance, exclusions 408500 15000 [29, 4615, 200, 55] min remaining twice W2 68186
+half, maximum imbalance, exclusions 371250 0 [54, 4845, 0, 0] min remaining twice W2 n/a
+half, maximum imbalance, exclusions 371250 10000 [54, 4845, 0, 0] min remaining twice W2 n/a
+
+=== projection_check.py ===
+finite identity: 832 patterns, 38 high coefficients, 78 deleted prefixes
+cutoff 2100 6.28768e-24 2.52166e-20
+cutoff 3500 1.62946e-11 2.88377e-8
+cutoff 5000 6.08116e-6 4.19214e-5
+cutoff 5500 7.15535e-5 3.51005e-4
+cutoff 6000 5.00727e-4 1.98440e-3
+all nonempty prefixes 18 100 1.03655e-8
+all nonempty prefixes 20 100 2.10742e-12
+23-prime box 3.96085e-105

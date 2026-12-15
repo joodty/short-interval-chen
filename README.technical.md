@@ -10,6 +10,14 @@
 
 **English search terms**　Short-interval Chen theorem, Goldbach, prime plus $P_2$, Rosser weights, switching principle, exceptional sets, signed Ramanujan sums, four-corner correlations, Fejér weights, Kuznetsov formula, Voronoi summation, Type III estimates, Lean 4, Mathlib.
 
+## 2026-12-15 · 同一分母两种分解与五档反射
+
+[五档稿](notes/attack/five.md) 在 [ArithmeticMix](notes/pulse/ArithmeticMix.md) 的同一权表、$10^{-3}$ 计数阈值下，取直筛层 $.485$、加法低层 $.43$，把旧曲线 $H\ge N^{.817}, AN^{.817}\le H^2$ 的候选例外指数从 $.102$ 降至 $.0915$。若另限 $A+\lfloor H/2\rfloor\le H$，指数为 $.077$。若 $H\ge N^{.87125}$，允许原题全部位置，则指数为 $.12875$。另用 $.4945$ 和另一反射层时，$H\ge N^{.817}$ 全位置的扩展测试给 $.287$。均指每个 $[X,2X)$ 中不同例外偶数个数 $O_\varepsilon(X^{e+\varepsilon})$。
+
+新增解析前提包括 [paired](notes/attack/paired.md) 的双目标估计、[正移位谱变换](notes/attack/translated.md) 和 [Spectrum (S7)](notes/pulse/Spectrum.md)。同时沿用原低模估计、一维筛、[ReflectionMix](notes/pulse/ReflectionMix.md) 的小导子输入与目标四次矩。主项及端点见[有限证书](notes/attack/five_check.py)。这些稿件均待独立复核。
+
+[早期单标记权](notes/attack/paired.md)还给出长窗每个位置盒 $O(\log^4 X)$ 的条件估计。其[位置反例](notes/attack/spacing.md)只允许在素数上删项，说明在这个较弱的假设下不能统一省去 $X/H$ 个位置的费用。反例未满足完整素数输入的要求。
+
 ## 2026-12-15 · 固定大素因子后，合并全部小素因子
 
 [projection (5)](notes/attack/projection.md) 直接处理原素数上的整组和。在项目低模分布与一维 Rosser 均值界下，先按 $v_{\ge N^b}=s$ 投影，再用共同的粗糙数指示合并支撑倍数，对误差用两筛联合上界。$s=1,b=.060$ 时覆盖 $L<v\le D$ 内全部这样的 $v$，近、远两端的绝对总偏差分别小于 $.000502B,.00199B$。这一行与其他截点的结果重叠。第 6 节另给一组可以和前一天式 (8) 相加的变截点划分。

@@ -291,3 +291,127 @@ cutoff 6000 5.00727e-4 1.98440e-3
 all nonempty prefixes 18 100 1.03655e-8
 all nonempty prefixes 20 100 2.10742e-12
 23-prime box 3.96085e-105
+
+=== bridge_check.py ===
+signed nonzero differences tested: 96784
+CRT lifts, coprime c / common divisor: 2931 6336
+near
+  t = q gaps I, II, T3-left, T3-right (1e-6): 50 5580 218500/9 1000
+  t = 2r gaps I, II, T3-left, T3-right (1e-6): 50 50 21600 1000
+  t = y gaps I, II, T3-left, T3-right (1e-6): 50 33580 42040 1000
+  Pqr cubes: 22244 harmonic lower > 2989672 x 1e-9, normalized mass > 58328 x 1e-6
+  optimal original W2 (1e-6), u, t1, t2: (Fraction(21000, 1), 300000, 120000, 0)
+far
+  t = q gaps I, II, T3-left, T3-right (1e-6): 50 50 74140/21 47530
+  t = 2r gaps I, II, T3-left, T3-right (1e-6): 50 50 14920/3 44380
+  t = y gaps I, II, T3-left, T3-right (1e-6): 50 20050 35490 44380
+  Pqr cubes: 28634 harmonic lower > 4046155 x 1e-9, normalized mass > 53583 x 1e-6
+  optimal original W2 (1e-6), u, t1, t2: (Fraction(12125, 1), 269000, 111000, 0)
+  optimal original W2 (1e-6), u, t1, t2: (Fraction(625, 1), 359000, 63000, 63000)
+  far model four costs (1e-6): -57725 -2950 -66475 -11700
+  wall near, sum of losses = 0 Maass upper exponent (1e-6): 41532
+  wall near, sum of losses = 73100 Maass upper exponent (1e-6): -6
+  wall omitted j frequencies (1e-6): -4751
+
+=== gap_check.py ===
+Near D3 and two-column margins (ppm) 408900 106000 (2100, 16200, 301300, 97150)
+Near D3 and two-column margins (ppm) 410000 100000 (13500, 26000, 304000, 101500)
+Near interval checks (ppm) 113790 124300 465390 472400 171290
+Squarefree labels, log, Q3, remaining 2222222 90 0 90
+Squarefree labels, log, Q3, remaining 422222 30 0 30
+Squarefree labels, log, Q3, remaining 44222 6 0 6
+Squarefree labels, log, Q3, remaining 33332 0 0 0
+Squarefree labels, log, Q3, remaining 44411 -6 -24 18
+Squarefree labels, log, Q3, remaining 4442 -6 0 -6
+Squarefree labels, log, Q3, remaining 5333 -6 0 -6
+Far d, a, y cap, two gaps (ppm) [(371240, 271190, 135122, 3128, 820), (371240, 371060, 35252, 200, 394444), (375000, 271190, 134370, 120, 820), (375000, 367300, 38260, 200, 385420), (397800, 271190, 126770, 120, 46420), (397800, 344500, 53460, 200, 339820)]
+Far direct and triple margins passed
+Near release d, spectral and triple gaps (ppm) 408950 1690/3 250
+Near release d, spectral and triple gaps (ppm) 410000 930 150
+Near release d, spectral and triple gaps (ppm) 415000 570 150
+Near release d, spectral and triple gaps (ppm) 420000 570 150
+Near release d, spectral and triple gaps (ppm) 425000 850 150
+Near release d, spectral and triple gaps (ppm) 430000 1310 150
+Near release d, spectral and triple gaps (ppm) 435000 970 150
+Near release d, spectral and triple gaps (ppm) 437000 970 150
+Near three-capacity release passed
+All short sides fail W2 and primes (2); direct (4) requires sigma < .1164
+Isolated word, basis size, prime coefficient 2222222 232 90
+Isolated word, basis size, prime coefficient 422222 26 30
+Isolated word, basis size, prime coefficient 44222 4 6
+Isolated word, basis size, prime coefficient 44411 2 18
+Isolated word, basis size, prime coefficient 4442 1 -6
+Isolated word, basis size, prime coefficient 5333 1 -6
+Bridge, cutoff, two Type I and trilinear margins passed
+Gap sign table passed
+Direct root cutoff tests on 30400 squarefree integers
+Selberg quadratic identities and local triple densities passed
+Formal root tests through eleven distinct factors passed
+Three signed odd-layer rows and support examples passed
+
+=== cross_check.py ===
+exponents: squared margin >= 3/62500
+inverse projection: minimum squared margin 7/1000000
+moving endpoint 1 top lambda .10425 squared margin 9/250000
+moving endpoint .9454 top lambda .07415 squared margin 79/1000000
+single local Fourier identities, both signs: 1884
+CRT signs and scalings in (5): 300
+integer cross, units, Mobius, (7)-(9): 5418 retained 2428 common divisor 1908 bad h 3070 retained by inverse label only 1568
+branch comparisons, normalized h*E=1: 72576 max candidate pairs 138
+
+=== distinct_check.py ===
+stripping 49920 mean 1280
+CRT complete sums 2304 including gcd(d,q)>1 1296
+greedy 2701
+worst exponents in millionths -12250 -120750 -44000 -30875 -47625
+
+=== variance_check.py ===
+lcm checks, repeated g, repeated d, non-coprime g and d: 20480 662 662 526
+signed grouping, nonzero period coefficients: 844
+centered kernel complete periods: 1024
+Mellin and differencing margins checked through m = 96
+
+=== nearshift_check.py ===
+endpoint inequalities: both rows
+supported grid blocks 15292 projected pairs 450937
+obstruction: choices ruled out 126
+
+=== twins_check.py ===
+physical examples: ('large', 94150, 40350, 13450) ('repaired', 102450, 62550, 2850)
+grid by branch: {'zero': 35383, 'balanced': 24137, 'large': 425, 'repaired': 2} physical subset: {'zero': 34708, 'balanced': 14249, 'large': 68}
+targeted by branch: {'balanced': 15511, 'repaired': 670} physical subset: {'balanced': 10879, 'repaired': 132}
+
+=== paired_check.py ===
+complete zero frequencies: 1024 shared-factor expansions: 1701
+two-sided projections: 12901
+six affine upper bounds (1e-5 units): -8 -1100 -15046 -3095 -20 -4585
+Rosser toy levels: 8 supported denominators: 270 hit sets: 2048
+
+=== spacing_check.py ===
+CRT complete means and folded coefficients: 1296 81
+upper-tail samples: 12
+inner boxes: 364708
+lower integral, gain, gain at .995: 0.000432714667 0.009741272578 0.009692566215
+
+=== threshold_check.py ===
+linear margin checks passed
+obstruction families: 10 exact rational cases
+shifted inequalities checked
+two physical repairs: ('low repair', 99600, 65400, 2850) ('high repair', 85880, 46622, 38900)
+grid: {'empty': 35405, 'low': 17204, 'high': 121, 'low repair': 1}
+targeted physical: {'high': 4033, 'high repair': 7}
+
+=== five_check.py ===
+levels in millionths: [331911, 339264, 346617, 353970, 355500]
+repair: 484362 76467 74875 597
+marker checks 485000 62658 23956
+direct 485000 [1908954047046459, -1890161866106957, 498353530581449, -62827944359848, 562762525627]
+marker checks 494500 62658 23956
+direct 494500 [1908954066547278, -1885840323110686, 503015010938488, -61190596805579, 584230030442]
+curve max E/2, min d-E in millionths: 77000 978000/17
+far max E/2, min d-E in millionths: 104377500/817 2822500/17
+wide max E/2, min d-E in millionths: 171622000/817 1556000/817
+positive boxes: 39008 3605
+reference costs: [32837098164021, 27745737659577, 30470671215196, 28528920711820, 305079392576608]
+scale 100000000000000 level 485000 credit, debit, net: 454880529686730 453616886072502 1263643614228
+scale 100000000000000 level 494500 credit, debit, net: 465522387599943 462718810605967 2803576993976

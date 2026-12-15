@@ -1,0 +1,61 @@
+$ python uniform_check.py
+near squared exponents -297/2500 -1169/10000 double Poisson -1207/20000
+far squared exponents -4027/20000 -23/10000 double Poisson -1799/40000
+integral J >= 24317031587149629970179/10000000000000000000000 => mass > 4.862 W asymptotically
+reverse-phase gcd inequalities checked: 64512
+
+$ python separated_check.py
+narrow factor range
+squarefree cases 2694 branch occurrences [858, 1389, 1563, 150, 13]
+one-sided Mobius test
+squarefree cases 2679 branch occurrences [876, 1402, 1737, 0, 0]
+central triple integral in 930032623022075749131/10000000000000000000000 930083977088759610511/10000000000000000000000
+PASS. Finite identities and integral bounds only.
+
+$ python boxes_check.py
+Squarefree tests (marked, capped factor count) [((False, 1), 8), ((False, 2), 101), ((True, 2), 62), ((True, 3), 7288)]
+Shared divisor and reduced denominator: 20000 checks
+Divisor grouping: 1200 checks
+I near squared exponents x 10^7: -21460 -1236775
+I far squared exponents x 10^7: -550500 -13000
+II squared exponents x 10^7: -306010 -44800
+PASS
+
+$ python central_check.py
+near multiplicity upper 59501/11200
+near formal threshold 2741/5719 continuous gap 103/150000 divisor gap 1849/100000 integral lower 4043769761/62500000000
+far multiplicity upper 636203/39900
+far formal threshold 12427/28000 continuous gap 1/4800 divisor gap 21/1600 integral lower 85715939401/500000000000
+cut 12/25 grid triples 673
+cut 111/250 grid triples 1869
+
+$ python trial_exterior.py
+triple mass > 0.09851 W/log X; incidence cap < 0.717
+proposed exponent margins checked
+step decompositions: 42925
+squarefree sign tests, triples, odd count >= 5: 6979 2108 31
+finite double Fourier identities: 812
+unit-class transforms (including prime powers): 1665
+
+$ python trial_analytic.py
+Joint, dirty, extra, net minimum 5.3583389150 1.2747482500 6.5735414955 3.7549135901
+Marker hits, max small hits, min weight 0 25 0.1596500000
+Marker hits, max small hits, min weight 1 17 0.2788500000
+Marker hits, max small hits, min weight 2 10 0.4736500000
+Marker hits, max small hits, min weight 3 3 0.8112500000
+Width 4000 x 10^-6
+  mass lower, upper 0.0296520709 0.0298383809
+  old, split, saving, combined 0.2849015686 0.2302392507 0.0155999579 0.2146392927
+  model loss lower at .20, .16 0.0049815479 0.0047443313
+  isolated common relative error allowed for .0047 0.1575152496 0.1585049492
+  isolated common relative error allowed for .00092 0.0308327722 0.0310265007
+Width 80 x 10^-6
+  mass lower, upper 0.0005813964 0.0005848430
+  old, split, saving, combined 0.0055841537 0.0044974424 0.0000000000 0.0044974424
+Width 16 x 10^-6
+  mass lower, upper 0.0001163026 0.0001168709
+  old, split, saving, combined 0.0011158975 0.0008984914 0.0000000000 0.0008984914
+
+$ python detection_check.py
+Laguerre degrees 0..14, 256 subset projections and calibrations passed
+13 layers: U(3) >= 183452723023/1000000000000 and 0.16 model loss > 0.00471634 B

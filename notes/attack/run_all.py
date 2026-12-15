@@ -6,7 +6,7 @@ import sys
 
 
 HERE = Path(__file__).resolve().parent
-TOPICS = ["spectral","identity","adaptive","cubic","double","whole","primes","oscillation","direct","parity","distant","hyper","switch","joint","blocks","extra","quartet","balance","wall23","projection","bridge","gap","cross","distinct","variance","nearshift","twins","paired","spacing","threshold","five"]
+TOPICS = ["spectral","identity","adaptive","cubic","double","whole","primes","oscillation","direct","parity","distant","hyper","switch","joint","blocks","extra","quartet","balance","wall23","projection","bridge","gap","cross","distinct","variance","nearshift","twins","paired","spacing","threshold","five","thin"]
 
 
 def collect():

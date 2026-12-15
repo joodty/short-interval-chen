@@ -10,6 +10,14 @@
 
 **English search terms**　Short-interval Chen theorem, Goldbach, prime plus $P_2$, Rosser weights, switching principle, exceptional sets, signed Ramanujan sums, four-corner correlations, Fejér weights, Kuznetsov formula, Voronoi summation, Type III estimates, Lean 4, Mathlib.
 
+## 2026-12-15 · 固定远端窗口的三轮反例测试
+
+[研究报告与复算方法](notes/barrier/README.md) · [有限余类模型](notes/barrier/certificate.py) · [约数恒等式检查](notes/barrier/composite.py) · [运行输出](notes/barrier/RESULTS.txt) · [原始改权构造](PROGRESS-2026-12-14.zh.md#L1734-L1870)
+
+固定 $I$ 和被检查的 $F_N$。在真实素数上改变权重，除特殊的 $Pqr$ 倍数外，指定余类上的总变化仍可很小，典型目标的负偏差却超过 $0.00964B$。独立的有限单位余类测试在 $N=2^{300}$ 给出至少 $2.1113$ 倍预算的损失。后者只模拟所需的矩。
+
+权的方差能检出改权，平移输入能消去移动干扰，却留下一种冻结干扰。合数约数恒等式对两者均能精确恢复真信号。**接力点在报告式 (7)**。需要对每个偶数控制外部素数和。仅 $k=2$ 就含同型相关，允许不同 $k$ 间抵消。真实输入的逐目标下界仍未证明。
+
 ## 目标和量词
 
 是否存在固定 $c>0$ 和 $N_0$，使每个偶数 $N\ge N_0$ 与所有满足下式的自然数 $A,H$ 都有同一常数的下界？

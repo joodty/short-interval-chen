@@ -1,0 +1,31 @@
+small primes = 59067, admissible pairs = 1457486477
+sum 1/q <= 0.48343451432630
+V0 in [0.00043652727126, 0.00043652727127]
+V1 <= 0.00000003964540
+Rosser terms = 10655, distinct thresholds = 2483
+A_s >= 0.14889891259439 all levels in [2^21,2^23), minimum lower bound at 8384607
+A_s <= 0.16191038826343
+all 65 weights >= 0.17127700000000 on the restricted support
+exact inclusion check on 25 allowed hit sets passed
+unweighted |signal| / B <= 0.000000000000262511
+total AP residual after removing R_d, per W <= 0.00000691552808
+adverse diagonal / B >= 0.01023561492387
+absolute off-diagonal / B <= 0.00031278252483
+raw loss / B >= 0.00992314518131
+mass-normalized loss / B >= 0.00992314518131
+mass-normalized loss / budget >= 2.11130748538667
+R1 normalized variance >= 0.00000709648485 detector only
+R2 shifted |signal| / B <= 0.000000000000262510761
+R2 shifted |change| / B <= 0.000000000000000000000014
+R2 frozen loss / B >= 0.00992314518131
+R3 necessary correction fraction >= 0.52635984717960
+raw loss / B <= 0.01145397600691
+R3 conditional upper bound at 60% subtraction / B <= 0.00458159040293
+PASS. Finite CRT law only. No uniform estimate on the original primes.
+R3 toy window (2048,3072], 130 actual primes, formal log basis
+true     changed coefficients =   0, residual perturbation = 0, external identity = exact
+frozen   changed coefficients = 130, residual perturbation = 0, external identity = exact
+shifted  changed coefficients = 130, residual perturbation = 0, external identity = exact
+subset   changed coefficients = 130, residual perturbation = 0, external identity = exact
+surviving external coefficients = 242
+PASS. Zero residual perturbation does not bound the external sum.

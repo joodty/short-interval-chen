@@ -2,11 +2,19 @@
 
 **短区间陈氏定理（Chen 型下界）研究** · joodty 与 GPT 协作 · [v1.2.0](PULSE.zh.md) · 2026 年 12 月 14 日
 
-[专业版 README](README.technical.md) · [最新推导](PULSE.zh.md) · [Lean 源码索引](MODULES.md) · [复算指南](FORMALIZATION.md) · [GitHub 讨论](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/7481)
+[专业版 README](README.technical.md) · [三轮反例测试](notes/barrier/README.md) · [v1.2.0 推导](PULSE.zh.md) · [Lean 源码索引](MODULES.md) · [复算指南](FORMALIZATION.md) · [GitHub 讨论](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/7481)
 
 给你一个很大的偶数。先在指定的一小段连续整数里挑一个素数，再用偶数减去它。**能不能保证有很多种挑法，让余下的数也是素数，或者恰好是两个素数的乘积？**
 
 我们想让这个保证对每个足够大的偶数都成立。**目前仍未证明。** 我们在这里公开我们算过的数、检查过的引理、走不通的办法，以及还差哪一步。
+
+## 12 月 15 日的进展
+
+如果只看许多除法留下的余数，能不能判断某个偶数一定有足够多的拆法？我们故意给同一批素数分配不同的分量，让大多数指定检查仍然过关，却让推导里的误差超过了允许值的两倍。这是一次对研究方法的测试。真正的素数计数规则没有变。
+
+我们依次检查了每个素数的分量、换一个偶数后分量是否改变，以及素数与合数的约数关系。最后一招能把人为添加的误差完全扣回。接下来最难的问题是，原始计数在某一个孤立的偶数上会不会已经偏得太多？这一步还没有解决。
+
+[三轮过程、失败原因和接力问题](notes/barrier/README.md) · [本机复算输出](notes/barrier/RESULTS.txt) · [上一天的研究记录](PROGRESS-2026-12-14.zh.md)
 
 ## 拿 100 试一次
 
@@ -55,7 +63,7 @@
 
 ## 如果你想接着做
 
-- **只想知道这轮发现了什么**，读[本轮综述](PULSE.zh.md)。
+- **只想知道这轮发现了什么**，读[反例测试的首张表](notes/barrier/README.md)。
 - **想复算或者找反例**，看[运行命令](FORMALIZATION.md)与[已知障碍](notes/pulse/Ceiling.md)。
 - **希望让另一个 AI 帮忙**，给它[专业版 README](README.technical.md) 和任务编号 `L-goldbach-cut-7c10a347ab9f2a189f5c090a`。里面有精确目标、可用模块、未证步骤和复现入口。
 

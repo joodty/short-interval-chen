@@ -102,3 +102,170 @@ Triple mass lower x 10^8 1749655
 Triple mass lower x 10^8 684917
 Triple mass lower x 10^8 321700
 PASS
+
+=== direct_check.py ===
+near 2W2 <= -339 T3 range 377475/2 189525 width 1575/2 marker margin 2625
+far 2W2 <= -888 T3 range 206110 220530 width 14420 marker margin 76130
+d 439693 439707 T3 y 2347 margin 1312 Type II 9
+313950-315430:246/2/- 315430-316924:346/3/- 316924-319044:347/3/- 319044-320446:356/3/- 320446-328348:357/37/- 328348-343144:4567/467/- 343144-366909:35/35/- 366909-399957:567/567/6 399957-408500:56/56/56
+d 439991 440009 T3 y 1489 margin 109 Type II 7
+313950-314303:368/68/- 314303-316381:369/69/- 316381-319318:6789/67/- 319318-327746:25/2/- 327746-345729:17/1/- 345729-371659:679/679/- 371659-408500:67/67/6
+d 396593 396607 T3 y 135 margin 11121 Type II 7
+271170-275302:357/3/- 275302-277105:367/3/- 277105-283039:467/67/- 283039-294013:24/2/- 294013-311657:567/56/- 311657-345859:47/47/- 345859-371250:3/3/3
+d 397391 397409 T3 y 14689 margin 8552 Type II 9
+271170-272890:269/2/- 272890-274169:379/3/- 274169-276527:189/1/- 276527-278870:389/89/- 278870-284123:489/89/- 284123-293539:567/67/- 293539-310902:789/78/- 310902-345057:39/39/- 345057-371250:1/1/1
+Three-bin assignments 2529
+
+=== parity_check.py ===
+All multiplicities even iff a step vanishes: 63798 normal despite repeated shifts: 48522
+Composite periods, nine shifts: 5184
+Q / diagonals / residual nonzero (10^-9): 316999935 -125 -325
+Nine shift lengths (10^-6): [63424, 63358, 63226, 62962, 62434, 61378, 59266, 55042, 46594]
+Relaxed k=9 endpoint: 7200941/16354000 < 0.440316804
+
+=== distant_check.py ===
+case 1 units 10^-9: D0, D1-mu, low, length slack, phase, final slack
+-49997 -44997 -1069997 349997 -15590000 13100000
+case 2 units 10^-9: D0, D1-mu, low, length slack, phase, final slack
+-39997 -49997 -1454997 79997 -14280000 11315000
+case 3 units 10^-9: D0, D1-mu, low, length slack, phase, final slack
+-74400 -90100 -1215100 286000 -36640600 21374400
+
+=== hyper_check.py ===
+dual local transformation 47692
+shift 0.440312505 R min 0.0632254697 diag -4.597e-07 off before 3.278e-07 extra 1.171875e-06
+shift 0.46688 R min 0.11638497 diag -2.497e-05 off before 9.753e-05 extra 0.000125
+23-factor support, all vertices
+collision certificates 5313
+CRT factorization 5247 matched-bucket pairs 531
+exact signed-gap and short interval tests 175175
+Rosser near 0.45075 .00900 .00050
+Rosser near 0.462 .00150 .01800
+Rosser far 0.42325 .00125 .03525
+Rosser far 0.43075 .00125 .05025
+Rosser far 0.43325 .00125 .05525
+retention .4245 [0.0028333333333333335, 0.0575, 0.0715]
+retention .4355 [0.0011666666666666668, 0.0165, 0.0695]
+retained column, proportional pairs 5456
+squarefree extension 938 cases, exponent -0.0002175
+near 0.962 last margin in (2) 0.0034598
+far 0.986 last margin in (2) 0.0044
+near 0.9884 last margin in (2) 0.00021996
+small and large w spectral bounds -0.003595 -0.00012
+sieve expansions 1504 both branches nonzero
+prime-power allocations 21652
+non-unit and signed Fourier tests 2808
+
+=== switch_check.py ===
+rational phase checks 102400
+Rosser hit patterns 3352
+transfer upper 812787126922e-12
+near
+fixed p squared normalized exponent gaps -227013/1000000000 -90613013/500000000 -819/500000 -819/1000000
+mixed squared normalized exponent gaps -1/10000 -1409433/250000000 -243183/250000000 -243183/500000000
+mass 1456438226941e-12 root, marked tail, base tail 563424774817197e-12 3266109627803461e-12 93523348920119e-12
+plus/minus densities 155200993228157e-12 2008290550230447e-12
+twice absolute cost, fixed p and mixed 4406347110e-12 4505439854e-12
+far
+fixed p squared normalized exponent gaps -43/1000000 -96143/500000 -11/40000 -1293/40000
+mixed squared normalized exponent gaps -1/10000 -110619/6250000 -15851/25000000 -812613/25000000
+mass 1445507209641e-12 root, marked tail, base tail 602441450527974e-12 8830521931161187e-12 250051059271168e-12
+plus/minus densities 160540626982991e-12 4966532750115748e-12
+twice absolute cost, fixed p and mixed 4221475267e-12 4437265720e-12
+minimal-window shell theta, Y exponent, mass lower 1583/10000 3363/10000 140722352265677/10000000000000000
+minimal-window shell theta, Y exponent, mass lower 12259/80000 37889/80000 3602264297411701/250000000000000000
+second-region mass lower 61969/4659768
+tiny cofactor identities 600
+full shell checks {'squarefree': 3043, 'band': 816, 'v=1': 125, 'v=2': 1}
+Weil 871/2000 0 a,b,expanded 257/1000 1229/4000 109/250 least gap 1/2000
+Weil 851/2000 1/50 a,b,expanded 237/1000 1189/4000 213/500 least gap 1/2000
+FKM 2213/5000 0 a,b,expanded 1427/5000 5719/20000 4147/10000 least gap 11/20000
+FKM 217/500 1/50 a,b,expanded 271/1000 1087/4000 801/2000 least gap 3/4000
+FKM 173/400 47/2000 a,b,expanded 537/2000 1077/4000 199/500 least gap 3/4000
+cubic local Fourier checks 334
+fixed-c cubic bin checks 390
+short nonzero determinant windows 45
+sparse mixed gain, two old costs, mass lower 149/8000 29/1600 -37/1600 33983/23243220
+binned mixed rectangle, mass lower 149925/16666628
+binned mixed trapezoid, mass lower 75962/3446235
+far Type II binned example high, low -11/25000 -4667/200000
+simultaneous arithmetic and real bin checks 445
+ordinary Weil with common factor 2213/5000 0 11/20000 37/2000 1653/10000
+ordinary Weil with common factor 217/500 1/50 3/4000 3/2000 57/400
+ordinary Weil with common factor 4321/10000 47/2000 71/20000 1/2000 1393/10000
+exact additive Parseval, scaled local kernels 5
+CRT multiplicative and additive factors 616 472
+multiplicity of variable k' after CRT 4664 4495 20
+averaged Weil 2213/5000 0 449/1250 417/5000
+averaged Weil 217/500 1/50 841/2500 61/625
+averaged Weil 173/400 47/2000 831/2500 1001/10000
+whole-support packet 249/500 1 367/5000 0 1/5000
+whole-support packet 249/500 1999/2000 63/1000 47/2000 1/2000
+whole-support packet 989/2000 4327/5000 0 0 1/10000
+whole-support packet 249/500 1 367/5000 0 1/5000
+
+=== joint_check.py ===
+atoms 16 heads [0.8747, 0.7495, 0.6243, 0.4991, 0.3739, 0.2487, 0.1235] sampling gaps 0.001 0.0152
+atoms 13 heads [0.8458538, 0.6918077, 0.5377615, 0.3837154, 0.2296692, 0.0756231] sampling gaps 0.001 0.07085
+atoms 14 heads [0.8568429, 0.7137857, 0.5707286, 0.4276714, 0.2846143, 0.1415571] sampling gaps 0.001 0.07085
+grouped exact cancellations 4720
+recovered 40 odd coefficients for both thinning factors
+projection residual 1.2703819242015234e-24
+
+=== blocks_check.py ===
+near 408900 62000 A B 63600 283300 least gaps (ppm) 141150 100
+near 430000 40000 A B 126000 264000 least gaps (ppm) 131500 1000
+near 450750 20000 A B 189000 241750 least gaps (ppm) 120375 250
+near 462000 0 A B 214000 248000 least gaps (ppm) 123500 1500
+unmarked 408900 106000 A B 107600 195300 least gaps (ppm) 97150 2100
+unmarked 420000 84000 A B 130000 206000 least gaps (ppm) 102500 1500
+far-full 371500 128000 A B 129000 243250 least gaps (ppm) 56750 500
+far-full 385000 101000 A B 156000 256750 least gaps (ppm) 63500 500
+far-full 396500 78000 A B 179000 268250 least gaps (ppm) 69250 500
+far 422500 47000 A B 252000 252250 least gaps (ppm) 61250 250
+far 432500 23500 A B 268500 269250 least gaps (ppm) 69750 750
+far 434000 20000 A B 271000 271750 least gaps (ppm) 71000 750
+far 442600 0 A B 285400 285950 least gaps (ppm) 78100 550
+near 7 primes (10^-7 units) d 4089300 4090700 A y_min y_max B 1322800 1349800 1350200 1467900 least gaps (ppm) 72895 2700
+near 9 primes (10^-7 units) d 4085001 4085019 A y_min y_max B 1361576 1361667 1361673 1361943 least gaps (ppm) 1351943/20 91/10
+far 7 primes (10^-7 units) d 3712463 3712477 A y_min y_max B 1666508 1666707 1666713 1666869 least gaps (ppm) 369369/20 78/5
+Special far row (ppm) 422500 47000 rmax 41600 gaps 157150 7650
+Finite grid {'Q2 only': 21834, 'Q2-e=ZY-1': 517, 'Q3 only': 28101, 'Q3-e=Y': 11070, 'Q3-e=Y-1': 15622, 'X^2*Y=m': 243, 'X^2*Y>=m': 116670, 'a<b=c': 6830, 'a=b<c': 11414, 'a=b=c': 1142, 'a=c<b': 11414, 'both': 16620, 'both interior': 785, 'cancellation': 3789, 'identities': 203360, 'old misses': 9120, 'old-safe': 39550, 'p1*p2=X': 390, 'p1=X': 3342, 'p1=p2': 27354, 'p2=Z': 38332, 'p2=p3': 31466, 'u-dependent': 21764}
+Witness columns: X Z Y m (p1,p2,p3) t log_*U Q2 Q3 old
+Q3 only 4 2 1 18 (3, 3, 2) 1 1 0 1 1
+Q2 only 4 3 1 18 (3, 3, 2) 1 1 1 0 1
+old misses 4 2 2 24 (3, 2, 2) 2 -1 0 -1 -3
+both 5 3 2 36 (3, 3, 2) 2 -1/2 -3/2 1 -2
+cancellation 9 3 4 200 (5, 5, 2) 4 0 2 -2 1
+both interior 11 3 4 280 (7, 5, 2) 4 -1 1 -2 4
+Four primes (11), patterns count p4>Y {'total': 13335, (4,): 92, 'equal': 3601, 'less': 3601, (2, 1, 1): 2795, (2, 2): 574, (3, 1): 820, (1, 1, 1, 1): 1852}
+Zero to -6 witness: X Z Y m primes log_*U Q2 Q3 residual 39 2 1 7106 (19, 17, 11, 2) 0 0 6 -6
+
+=== extra_check.py ===
+greedy 408950 sigma 81550 A,B 83350 244050 Q,diff,2E,W2,D3 gaps 337505 173905 87860 -2005 75150 700
+greedy 371500 sigma 99910 A,B 100910 299430 Q,diff,2E,W2,D3 gaps 320425 120305 60660 -2715 72020 128730
+five-factor counterexample 408745 408755 W2 lower 409323
+five-factor counterexample 371395 371405 W2 lower 145927
+box 408930 409070 T3 567 gap 83090
+interval 325000 352000 Y/z1/z2 34 4 - gaps 25550 109580 1100 357620 44050
+interval 352000 408500 Y/z1/z2 1 1 1 gaps 10440 67490 66900 272340 26820
+box 4085001/10 4085019/10 T3 6789 gap 689379/10
+interval 325000 392000 Y/z1/z2 12 12 - gaps 72763/10 453889/5 164977/10 1382199/5 9657/2
+interval 392000 408500 Y/z1/z2 1 1 1 gaps 144436/5 453889/10 226934/5 317718 904152/5
+box 3712463/10 3712477/10 T3 4567 gap 191341/2
+interval 271170 319000 Y/z1/z2 45 5 - gaps 4421/2 511439/5 1108 1617141/5 161893/2
+interval 319000 371250 Y/z1/z2 1 1 1 gaps 16547/5 555569/10 55559 1300702/5 555511/5
+
+=== quartet_check.py ===
+near pair min 453000 d max 420000 gaps (ppm) y=50000, a-rho=101, -E1 below b=80202, -E2 below b=185101, -E1 at/above b=14000, -E2 at/above b=85500
+near pair min 490000 d max 423900 gaps (ppm) y=50000, a-rho=26430, -E1 below b=134810, -E2 below b=213380, -E1 at/above b=350, -E2 at/above b=75750
+near seven primes: d 408793 408807 six-factor witness 350394 350406 even gap 27292 tail gap 89490
+far pair min 469000 d max 390000 gaps (ppm) y=50000, a-rho=250, -E1 below b=129875, -E2 below b=170250, -E1 at/above b=34375, -E2 at/above b=48750
+far pair min 490000 d max 399800 gaps (ppm) y=50000, a-rho=11450, -E1 below b=157175, -E2 below b=186350, -E1 at/above b=75, -E2 at/above b=24250
+far seven primes: d 371483 371497 six-factor witness 318414 318426 even gap 73432 tail gap 32690
+Narrow pairs 499800 500200 inner three-coordinate volume 1/15625000000000
+
+=== balance_check.py ===
+balance: total, feasible, filled, m=D^2 Z, repeated, p=Z, upper, lower, overshoot 128428 86601 52811 153 39841 13483 6832 6832 39037
+split: k, tuples, checks, with 1, gcd(a,b)>1 3 1471 10723 7693 4050
+split: k, tuples, checks, with 1, gcd(a,b)>1 4 3575 28483 26543 11766

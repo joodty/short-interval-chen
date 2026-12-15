@@ -10,6 +10,14 @@
 
 **English search terms**　Short-interval Chen theorem, Goldbach, prime plus $P_2$, Rosser weights, switching principle, exceptional sets, signed Ramanujan sums, four-corner correlations, Fejér weights, Kuznetsov formula, Voronoi summation, Type III estimates, Lean 4, Mathlib.
 
+## 2026-12-15 · 共同截点下的合并公式与四素数层
+
+从 [blocks (10)](notes/attack/blocks.md) 开始复核。先按 [direct](notes/attack/direct.md)、[extra](notes/attack/extra.md) 和 [parity](notes/attack/parity.md) 在原素数和上删除符合支撑条件的整族模数。在其余模数上，沿 Dirichlet 卷积代数中的分段线性路径展开 $\log_*U$。二列项、三列项的联合截断分别保留 $e\le ZY$ 和 $e\le Y$。有限恒等式包含等值的因子，逐点消去最大三颗素因子之外的余积 $t\le Y$。
+
+采用 [hyper](notes/attack/hyper.md) 和 [switch](notes/attack/switch.md) 等稿所列输入，可在近端 $d=\log_N v\le.462$、远端 $d\le.4426$ 的实际高模数上取 $Y=1$。远端 $d\le.4225$ 可改取 $Y=N^{.047}$。四素数层的剩余系数是 $-6/M$ 乘以最小素数超过 $Y$ 的指示，$M$ 为素因子重数的阶乘积。[四素数配对](notes/attack/quartet.md) 在部分模数和配对区间上同时给出带符号和的条件性幂节省、逐项绝对和的尺度下界。[均衡分解](notes/attack/balance.md) 再把带符号估计扩展到任意素因子个数，要求指定大小的模数约数及乘积分解。最短窗口的高模数和其他合数仍未全部控制。
+
+这些是研究稿，涉及的解析输入未经完整形式核验。参见[依赖及限制](notes/attack/README.md)与[有限复算输出](notes/attack/CHECKS.txt)。
+
 ## 2026-12-15 · 真实筛权的长步长与三因子变换
 
 [本次综述](notes/attack/README.md) · [步长估计](notes/attack/spectral.md) · [卷积对数](notes/attack/identity.md) · [可变截点](notes/attack/adaptive.md) · [三因子稿](notes/attack/cubic.md) · [复算](notes/attack/run_all.py)

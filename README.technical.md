@@ -10,6 +10,14 @@
 
 **English search terms**　Short-interval Chen theorem, Goldbach, prime plus $P_2$, Rosser weights, switching principle, exceptional sets, signed Ramanujan sums, four-corner correlations, Fejér weights, Kuznetsov formula, Voronoi summation, Type III estimates, Lean 4, Mathlib.
 
+## 2026-12-15 · 单标记权的逐偶数下界与三阶抵消
+
+固定每个合格窗口，记 $W=|I|$、$B=\mathfrak S(N)W/\log N$，$T$ 为[原单标记高模数和](notes/pointwise/margin.md)。[分层反射估计](notes/pointwise/layers.md)给出一组新的充分条件。若近端 $T\ge-0.0165B$、远端 $T\ge-0.0171B$，则计数下界常数可取 $10^{-4}$。**两个全和下界均未证出。**
+
+[三阶卷积的符号](notes/pointwise/triple_negative.md)与[合数权的逐点修正](notes/pointwise/leaf_pair.md)用于同一批真实素数。远端按标记指数分四段、筛比上限取 $(9,5,4.3,4)$ 时，[合并稿](notes/pointwise/anchor.md)给出 $T(\mathcal A)>-0.011668B$，包括指定超光滑尾。不同筛比的整组上界不可相加。该稿第 4、5 节还列出一组三素数模数，在 $R\le H$、$h=\log_N H\ge0.866$ 下按所引输入有 $T(\mathcal D)=o(B)$。当 $h=0.817$ 时，所用非对角判据的指数超过 $0.0035$。
+
+[推导与依赖](notes/pointwise/README.md) · [反例压力测试](notes/pointwise/triple_test.md) · [有限复算入口](notes/pointwise/run_all.py) · [复算日志](notes/pointwise/CHECKS.txt)
+
 ## 2026-12-15 · 同一分母两种分解与五档反射
 
 [五档稿](notes/attack/five.md) 在 [ArithmeticMix](notes/pulse/ArithmeticMix.md) 的同一权表、$10^{-3}$ 计数阈值下，取直筛层 $.485$、加法低层 $.43$，把旧曲线 $H\ge N^{.817}, AN^{.817}\le H^2$ 的候选例外指数从 $.102$ 降至 $.0915$。若另限 $A+\lfloor H/2\rfloor\le H$，指数为 $.077$。若 $H\ge N^{.87125}$，允许原题全部位置，则指数为 $.12875$。另用 $.4945$ 和另一反射层时，$H\ge N^{.817}$ 全位置的扩展测试给 $.287$。均指每个 $[X,2X)$ 中不同例外偶数个数 $O_\varepsilon(X^{e+\varepsilon})$。

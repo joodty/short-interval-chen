@@ -1,0 +1,34 @@
+== spacing_check.py ==
+CRT complete means and folded coefficients: 1296 81
+upper-tail samples: 12
+inner boxes: 364708
+lower integral, gain, gain at .995: 0.000432714667 0.009741272578 0.009692566215
+== thin_check.py ==
+sparse deletion, exact CRT and divisor collapses: 4096
+== test_check.py ==
+contrast tests: 915 balanced pairs: 220 deleted entries: 10781
+quadratic diagonal and truncated divisors: 32 hit patterns
+conditional CRT checks: 20
+exponent and budget inequalities passed
+== mass_check.py ==
+conditioned Rosser differences: 2916 weighted identities: 256
+prime conditional laws: 158
+one-sided losses: 729
+== rough_check.py ==
+first failures 4898 mixed colorings 47880 projection tests 192
+mean margin (millionths) 57/5
+== divisor_check.py ==
+harmonic coefficient 144959939/5000000000 budget comparisons passed
+toy support 31 G <= 1 through 7999 Möbius coefficients 491
+nested comparisons 204 primes, 75 rough points, same-class deletion scores [[1, 2, 3, 4]]
+truncated second moment: 5 exact lcm checks
+== repair_check.py ==
+rates (F, G, Markov exception saving) in millionths: 195 15890 200
+pointwise interval bounds for G before o(1): -711440327383/1600000000000 396806515561027/400000000000000
+kernel projections, reduced frequencies, moving-class folds: 3954 820 4100
+exact CRT tests on unit residues: 32
+upper tails with small primes removed: 100
+== fullmom_check.py ==
+CRT progression means: 44880
+two-sided energy and signal checks: 3125
+PASS: 8 finite check programs. No asymptotic or Lean verification.

@@ -10,6 +10,12 @@
 
 **English search terms**　Short-interval Chen theorem, Goldbach, prime plus $P_2$, Rosser weights, switching principle, exceptional sets, signed Ramanujan sums, four-corner correlations, Fejér weights, Kuznetsov formula, Voronoi summation, Type III estimates, Lean 4, Mathlib.
 
+## 2026-12-15 · 真实筛权的长步长与三因子变换
+
+[本次综述](notes/attack/README.md) · [步长估计](notes/attack/spectral.md) · [卷积对数](notes/attack/identity.md) · [可变截点](notes/attack/adaptive.md) · [三因子稿](notes/attack/cubic.md) · [复算](notes/attack/run_all.py)
+
+在所列谱输入与非共振变换下，实际筛权的自由余因子估计允许步长 $a\le HN^{-.347}$。用 Dirichlet 卷积对数将 $T$ 换成只含最大素因子小于 $X=\max(R^{.34},R/N^{h-.3475})$ 的带符号合数和。另用三变量估计 (T2)，近端 $v\le N^{.429}$、远端 $v\le N^{.4225}$ 的实际高模数可在新余项中消去全部三素数。更高模数与额外乘子仍须估计。以上均为纸面推导，有限脚本没有核验解析输入。
+
 ## 2026-12-15 · 固定远端窗口的三轮反例测试
 
 [研究报告与复算方法](notes/barrier/README.md) · [有限余类模型](notes/barrier/certificate.py) · [约数恒等式检查](notes/barrier/composite.py) · [运行输出](notes/barrier/RESULTS.txt) · [原始改权构造](PROGRESS-2026-12-14.zh.md#L1734-L1870)

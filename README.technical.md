@@ -10,6 +10,14 @@
 
 **English search terms**　Short-interval Chen theorem, Goldbach, prime plus $P_2$, Rosser weights, switching principle, exceptional sets, signed Ramanujan sums, four-corner correlations, Fejér weights, Kuznetsov formula, Voronoi summation, Type III estimates, Lean 4, Mathlib.
 
+## 2026-12-16 · 经典分布层的逐偶数下界与互补因子分格
+
+[四标记证明稿](notes/windows/classical.md) 在 $H\ge N^{0.930},\ AN^{0.930}\le H^2$ 下给出逐偶数候选下界 $C\ge 0.0013\,\mathfrak S(N)H/(\log N)^2$。按 [短窗乘积引理](notes/windows/wide-reflection.md) 和逐格扣款，主项净余 $0.0056978035B$。这条路线不依赖项目自研谱矩。[固定 68 格的对偶证书](notes/windows/wide-dual.md) 说明同一套逐行计价在 $0.925$ 已无法给出正下界，适用范围受权表和反射费率限制。
+
+回到单标记权，记 $h=\log_N H,\ x=\log_N\max(H,R)$。对 [anchor §4](notes/pointwise/anchor.md) 的三素数裸盒 $\mathcal D$，[互补因子分格](notes/windows/hybrid.md) 的纸面估计给出近端 $h\ge0.838$ 时 $T(\mathcal D)\ge-(0.015809+o(1))B$，远端 $h\ge0.87125,\ 0<x-h\le0.037$ 时 $T(\mathcal D)\ge-(0.015650+o(1))B$。此处仍用到项目的两列和部分三列解析推导。两套权重的余量不能相加，原题全和未闭合。
+
+在仓库根目录运行 `python -B notes/windows/verify.py` 可复算十组有限检查。解析推导尚未通过独立审稿或 Lean 核验。详见[本轮目录](notes/windows/README.md)。
+
 ## 2026-12-15 · 单标记权的逐偶数下界与三阶抵消
 
 固定每个合格窗口，记 $W=|I|$、$B=\mathfrak S(N)W/\log N$，$T$ 为[原单标记高模数和](notes/pointwise/margin.md)。[分层反射估计](notes/pointwise/layers.md)给出一组新的充分条件。若近端 $T\ge-0.0165B$、远端 $T\ge-0.0171B$，则计数下界常数可取 $10^{-4}$。**两个全和下界均未证出。**

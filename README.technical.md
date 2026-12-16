@@ -8,6 +8,8 @@
 
 **状态**　未证明原题，未提交 Jenkins，未经同行评审。下列候选依赖尚待独立核查的解析估计。使用本仓库时请同时保留假设、窗口范围和例外集的量词。
 
+**独立长区间研究 · 2026-12-16**　[候选指数 $.5258$ 的完整推导索引](notes/smooth_primes/README.md)。平方自由 $q\le x^{.5258-\epsilon}$，$P^+(q)\le x^{5\cdot10^{-13}}$，$(a,q)=1$，所有 $q$ 共用任意 $a=a(x)\in\mathbb Z$，计全部素数。[有理指数版本](notes/smooth_primes/epsilon.md) 把范围扩大至 $q\le x^{957/1820-\epsilon}$，对应 $\eta=\min(\epsilon,4\cdot10^{-5})/(8\cdot 10^7)$。新方法见[剪切格估计 (S4)](notes/smooth_primes/shear.md) 和[连续参数复算](notes/smooth_primes/parameters.md)。这是待独立复核的研究稿，未进入短区间证明。
+
 **English search terms**　Short-interval Chen theorem, Goldbach, prime plus $P_2$, Rosser weights, switching principle, exceptional sets, signed Ramanujan sums, four-corner correlations, Fejér weights, Kuznetsov formula, Voronoi summation, Type III estimates, Lean 4, Mathlib.
 
 ## 2026-12-16 · 经典分布层的逐偶数下界与互补因子分格
